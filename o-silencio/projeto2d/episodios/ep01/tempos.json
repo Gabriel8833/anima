@@ -1,0 +1,83 @@
+{
+ "titulo": "Por que o silêncio depois de um término machuca tanto?",
+ "duracao": 59.6,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 0.9,
+   "fim": 4.27,
+   "texto": "Sabe o que é estranho depois de um término?"
+  },
+  {
+   "id": "1b",
+   "cena": 1,
+   "inicio": 4.62,
+   "fim": 10.54,
+   "texto": "É que, de repente, a pessoa que fazia parte de todos os seus dias simplesmente desaparece."
+  },
+  {
+   "id": "2a",
+   "cena": 2,
+   "inicio": 11.14,
+   "fim": 12.7,
+   "texto": "O celular fica quieto."
+  },
+  {
+   "id": "2b",
+   "cena": 2,
+   "inicio": 13.05,
+   "fim": 18.24,
+   "texto": "Ninguém pergunta se você chegou bem, como foi seu dia ou se já comeu."
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 18.84,
+   "fim": 24.01,
+   "texto": "E o pior é que você continua tendo vontade de contar as coisas..."
+  },
+  {
+   "id": "3b",
+   "cena": 3,
+   "inicio": 24.36,
+   "fim": 27.74,
+   "texto": "mas lembra que não tem mais pra quem contar."
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 28.34,
+   "fim": 34.98,
+   "texto": "Você abre uma conversa antiga, relê mensagens e, por alguns segundos, parece que tudo ainda está como antes."
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 35.58,
+   "fim": 36.77,
+   "texto": "Mas não está."
+  },
+  {
+   "id": "5b",
+   "cena": 5,
+   "inicio": 37.12,
+   "fim": 41.94,
+   "texto": "E talvez seja isso que mais machuca: não é apenas perder alguém..."
+  },
+  {
+   "id": "5c",
+   "cena": 5,
+   "inicio": 42.29,
+   "fim": 49.66,
+   "texto": "é ter que se acostumar com a ausência de alguém que antes estava em todos os lugares da sua vida."
+  },
+  {
+   "id": "6a",
+   "cena": 6,
+   "inicio": 50.26,
+   "fim": 56.18,
+   "texto": "Porque, às vezes, o silêncio depois de um término faz mais barulho do que qualquer discussão."
+  }
+ ]
+}
