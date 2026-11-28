@@ -24,7 +24,7 @@ function quartoCena(st, t, desenha, { escuro = 0.6, celular = false } = {}) {
   quarto(st, t, { escuro });
   st.mundo(c => { criadoMudo(c, t, { luz: 0, celular }); cama(c, t); travesseiro(c, 440, 1452); travesseiro(c, 600, 1440, 0.05, 0.9); desenha(c); });
 }
-function pernas(c, R, cobre = true) { for (const s of [-1, 1]) { limb(c, [[R.x + s * 40, Q.colchao + 40], [R.x + s * 44, Q.chao - 20]], 30, R.d.perna); ellipse(c, R.x + s * 52, Q.chao - 10, 30, 15, R.d.sapato, { lw: 4 }); } for (const s of [-1, 1]) { ellipse(c, R.x + s * 38, Q.colchao + 2, 44, 58, R.d.perna, { lw: 6 }); ellipse(c, R.x + s * 32, Q.colchao - 14, 14, 20, 'rgba(255,255,255,0.08)', { stroke: null }); } R.drawArms(c, R.t || 0); }
+function pernas(c, R, cobre = true) { for (const s of [-1, 1]) { limb(c, [[R.x + s * 36, Q.colchao + 30], [R.x + s * 40, Q.chao - 20]], 26, R.d.perna); ellipse(c, R.x + s * 48, Q.chao - 10, 28, 14, R.d.sapato, { lw: 4 }); ellipse(c, R.x + s * 34, Q.colchao + 22, 27, 22, R.d.perna, { lw: 5 }); } R.drawArms(c, R.t || 0); }
 
 // ================= 1. O COMEÇO DO SILÊNCIO =================
 export const c1 = {
