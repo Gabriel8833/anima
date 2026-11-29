@@ -1,0 +1,97 @@
+{
+ "titulo": "A estranha sensação de visitar um lugar da infância",
+ "duracao": 60.7,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 0.7,
+   "fim": 5.49,
+   "texto": "Você já voltou a um lugar da sua infância e sentiu uma coisa estranha?"
+  },
+  {
+   "id": "2a",
+   "cena": 2,
+   "inicio": 6.09,
+   "fim": 11.29,
+   "texto": "Pode ser a rua onde brincava, a escola antiga ou a casa de algum parente."
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 11.89,
+   "fim": 15.37,
+   "texto": "Você olha ao redor e percebe que tudo parece diferente."
+  },
+  {
+   "id": "3b",
+   "cena": 3,
+   "inicio": 15.69,
+   "fim": 17.2,
+   "texto": "A rua parece menor."
+  },
+  {
+   "id": "3c",
+   "cena": 3,
+   "inicio": 17.52,
+   "fim": 19.36,
+   "texto": "O caminho parece mais curto."
+  },
+  {
+   "id": "3d",
+   "cena": 3,
+   "inicio": 19.68,
+   "fim": 23.48,
+   "texto": "E aquele lugar que antes parecia enorme agora parece tão simples."
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 24.08,
+   "fim": 29.69,
+   "texto": "Mas o mais estranho é que, por alguns segundos, sua mente consegue trazer tudo de volta."
+  },
+  {
+   "id": "4b",
+   "cena": 4,
+   "inicio": 30.01,
+   "fim": 35.62,
+   "texto": "As brincadeiras, as vozes, os amigos e até os pequenos detalhes que você nem lembrava mais."
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 36.22,
+   "fim": 39.04,
+   "texto": "E então vem uma sensação difícil de explicar."
+  },
+  {
+   "id": "5b",
+   "cena": 5,
+   "inicio": 39.36,
+   "fim": 44.98,
+   "texto": "Você percebe que aquele lugar continua existindo... mas a época que você viveu ali não."
+  },
+  {
+   "id": "6a",
+   "cena": 6,
+   "inicio": 45.58,
+   "fim": 49.38,
+   "texto": "Talvez seja por isso que voltar à infância dói um pouquinho."
+  },
+  {
+   "id": "6b",
+   "cena": 6,
+   "inicio": 49.7,
+   "fim": 53.34,
+   "texto": "Porque, às vezes, não sentimos saudade apenas de um lugar."
+  },
+  {
+   "id": "6c",
+   "cena": 6,
+   "inicio": 53.66,
+   "fim": 58.12,
+   "texto": "Sentimos saudade de quem éramos quando aquele lugar era o nosso mundo inteiro."
+  }
+ ]
+}
