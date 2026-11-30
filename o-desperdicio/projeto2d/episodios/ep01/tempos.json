@@ -1,0 +1,774 @@
+{
+ "titulo": "Por que às vezes sentimos que estamos desperdiçando nossa própria vida?",
+ "duracao": 605.9,
+ "narracao": [
+  {
+   "id": "p01s1",
+   "cena": 1,
+   "par": 1,
+   "inicio": 3.5,
+   "fim": 8.92,
+   "texto": "Existe uma sensação que talvez você conheça, mas que seja difícil explicar."
+  },
+  {
+   "id": "p02s1",
+   "cena": 1,
+   "par": 2,
+   "inicio": 10.07,
+   "fim": 16.74,
+   "texto": "É quando você acorda, olha para o teto e percebe que mais um dia começou."
+  },
+  {
+   "id": "p02s2",
+   "cena": 1,
+   "par": 2,
+   "inicio": 17.24,
+   "fim": 29.51,
+   "texto": "Você levanta, faz as mesmas coisas, segue a mesma rotina, conversa com as mesmas pessoas e, quando percebe, já está deitado novamente, esperando o próximo dia começar."
+  },
+  {
+   "id": "p03s1",
+   "cena": 1,
+   "par": 3,
+   "inicio": 30.66,
+   "fim": 34.26,
+   "texto": "E então surge um pensamento estranho..."
+  },
+  {
+   "id": "p04s1",
+   "cena": 1,
+   "par": 4,
+   "inicio": 35.41,
+   "fim": 40.96,
+   "texto": "Será que eu estou realmente vivendo ou apenas deixando os dias passarem?"
+  },
+  {
+   "id": "p05s1",
+   "cena": 2,
+   "par": 5,
+   "inicio": 44.16,
+   "fim": 47.79,
+   "texto": "Talvez você tenha planos que ainda não realizou."
+  },
+  {
+   "id": "p05s2",
+   "cena": 2,
+   "par": 5,
+   "inicio": 48.29,
+   "fim": 57.17,
+   "texto": "Lugares que queria conhecer, pessoas com quem gostaria de passar mais tempo, sonhos que pareciam tão importantes alguns anos atrás."
+  },
+  {
+   "id": "p06s1",
+   "cena": 2,
+   "par": 6,
+   "inicio": 58.32,
+   "fim": 62.19,
+   "texto": "Mas, de alguma forma, você continua adiando tudo."
+  },
+  {
+   "id": "p07s1",
+   "cena": 2,
+   "par": 7,
+   "inicio": 63.34,
+   "fim": 66.14,
+   "texto": "Você diz que vai começar amanhã."
+  },
+  {
+   "id": "p07s2",
+   "cena": 2,
+   "par": 7,
+   "inicio": 66.64,
+   "fim": 69.86,
+   "texto": "Que vai aproveitar mais quando tiver dinheiro."
+  },
+  {
+   "id": "p07s3",
+   "cena": 2,
+   "par": 7,
+   "inicio": 70.36,
+   "fim": 73.16,
+   "texto": "Que vai viajar quando tiver tempo."
+  },
+  {
+   "id": "p07s4",
+   "cena": 2,
+   "par": 7,
+   "inicio": 73.66,
+   "fim": 78.96,
+   "texto": "Que vai cuidar de si mesmo quando as coisas estiverem mais tranquilas."
+  },
+  {
+   "id": "p08s1",
+   "cena": 2,
+   "par": 8,
+   "inicio": 80.11,
+   "fim": 84.99,
+   "texto": "E o problema é que a vida raramente fica completamente tranquila."
+  },
+  {
+   "id": "p09s1",
+   "cena": 2,
+   "par": 9,
+   "inicio": 86.14,
+   "fim": 91.98,
+   "texto": "Sempre existe alguma responsabilidade, alguma preocupação ou alguma coisa esperando para ser resolvida."
+  },
+  {
+   "id": "p10s1",
+   "cena": 2,
+   "par": 10,
+   "inicio": 93.13,
+   "fim": 98.25,
+   "texto": "E, enquanto você espera o momento perfeito, o tempo continua passando."
+  },
+  {
+   "id": "p11s1",
+   "cena": 3,
+   "par": 11,
+   "inicio": 101.45,
+   "fim": 108.24,
+   "texto": "O mais estranho é que, quando somos crianças, parece que os dias duram uma eternidade."
+  },
+  {
+   "id": "p12s1",
+   "cena": 3,
+   "par": 12,
+   "inicio": 109.39,
+   "fim": 113.44,
+   "texto": "Uma tarde brincando na rua parecia uma aventura inteira."
+  },
+  {
+   "id": "p12s2",
+   "cena": 3,
+   "par": 12,
+   "inicio": 113.94,
+   "fim": 122.28,
+   "texto": "As férias demoravam para chegar, os aniversários pareciam acontecimentos enormes e cada pequena descoberta tinha alguma coisa de especial."
+  },
+  {
+   "id": "p13s1",
+   "cena": 3,
+   "par": 13,
+   "inicio": 123.43,
+   "fim": 127.72,
+   "texto": "Mas, quando crescemos, parece que tudo começa a acelerar."
+  },
+  {
+   "id": "p14s1",
+   "cena": 3,
+   "par": 14,
+   "inicio": 128.87,
+   "fim": 130.42,
+   "texto": "Janeiro vira março."
+  },
+  {
+   "id": "p14s2",
+   "cena": 3,
+   "par": 14,
+   "inicio": 130.92,
+   "fim": 132.47,
+   "texto": "Março vira julho."
+  },
+  {
+   "id": "p14s3",
+   "cena": 3,
+   "par": 14,
+   "inicio": 132.97,
+   "fim": 135.89,
+   "texto": "Quando percebemos, o ano está acabando."
+  },
+  {
+   "id": "p15s1",
+   "cena": 3,
+   "par": 15,
+   "inicio": 137.04,
+   "fim": 140.67,
+   "texto": "E talvez exista uma explicação para essa sensação."
+  },
+  {
+   "id": "p16s1",
+   "cena": 3,
+   "par": 16,
+   "inicio": 141.82,
+   "fim": 145.16,
+   "texto": "Quando somos crianças, muitas experiências são novas."
+  },
+  {
+   "id": "p16s2",
+   "cena": 3,
+   "par": 16,
+   "inicio": 145.66,
+   "fim": 153.16,
+   "texto": "Nosso cérebro está constantemente descobrindo coisas, formando memórias e prestando atenção em detalhes que nunca tínhamos percebido."
+  },
+  {
+   "id": "p17s1",
+   "cena": 3,
+   "par": 17,
+   "inicio": 154.31,
+   "fim": 158.06,
+   "texto": "Na vida adulta, muitos dias acabam sendo parecidos."
+  },
+  {
+   "id": "p17s2",
+   "cena": 3,
+   "par": 17,
+   "inicio": 158.56,
+   "fim": 162.97,
+   "texto": "Acordamos, trabalhamos, estudamos, resolvemos problemas e repetimos tudo novamente."
+  },
+  {
+   "id": "p18s1",
+   "cena": 3,
+   "par": 18,
+   "inicio": 164.12,
+   "fim": 168.71,
+   "texto": "Quando olhamos para trás, várias dessas experiências parecem se misturar."
+  },
+  {
+   "id": "p19s1",
+   "cena": 3,
+   "par": 19,
+   "inicio": 169.86,
+   "fim": 175.7,
+   "texto": "É como se tivéssemos vivido muitos dias, mas guardado poucas lembranças realmente marcantes."
+  },
+  {
+   "id": "p20s1",
+   "cena": 3,
+   "par": 20,
+   "inicio": 176.85,
+   "fim": 179.23,
+   "texto": "E isso pode ser assustador."
+  },
+  {
+   "id": "p21s1",
+   "cena": 3,
+   "par": 21,
+   "inicio": 180.38,
+   "fim": 185.92,
+   "texto": "Porque, em algum momento, começamos a perceber que não estamos apenas envelhecendo."
+  },
+  {
+   "id": "p21s2",
+   "cena": 3,
+   "par": 21,
+   "inicio": 186.42,
+   "fim": 192.14,
+   "texto": "Estamos deixando para trás versões de nós mesmos que nunca mais vão voltar."
+  },
+  {
+   "id": "p22s1",
+   "cena": 3,
+   "par": 22,
+   "inicio": 193.29,
+   "fim": 197.75,
+   "texto": "A criança que brincava sem se preocupar com o futuro."
+  },
+  {
+   "id": "p22s2",
+   "cena": 3,
+   "par": 22,
+   "inicio": 198.25,
+   "fim": 202.3,
+   "texto": "O adolescente que imaginava como seria sua vida adulta."
+  },
+  {
+   "id": "p22s3",
+   "cena": 3,
+   "par": 22,
+   "inicio": 202.8,
+   "fim": 208.94,
+   "texto": "A pessoa que tinha tantos planos e acreditava que teria tempo para fazer tudo."
+  },
+  {
+   "id": "p23s1",
+   "cena": 4,
+   "par": 23,
+   "inicio": 212.14,
+   "fim": 216.6,
+   "texto": "E então começamos a olhar para a vida dos outros."
+  },
+  {
+   "id": "p24s1",
+   "cena": 4,
+   "par": 24,
+   "inicio": 217.75,
+   "fim": 227.58,
+   "texto": "Abrimos as redes sociais e vemos alguém viajando, comprando uma casa, entrando em um relacionamento, conquistando um emprego ou realizando um sonho."
+  },
+  {
+   "id": "p25s1",
+   "cena": 4,
+   "par": 25,
+   "inicio": 228.73,
+   "fim": 232.19,
+   "texto": "E, mesmo sem perceber, começamos a comparar."
+  },
+  {
+   "id": "p26s1",
+   "cena": 4,
+   "par": 26,
+   "inicio": 233.34,
+   "fim": 237.09,
+   "texto": "Parece que todo mundo está avançando, menos nós."
+  },
+  {
+   "id": "p27s1",
+   "cena": 4,
+   "par": 27,
+   "inicio": 238.24,
+   "fim": 243.54,
+   "texto": "Alguém da nossa idade já conquistou coisas que ainda estamos tentando alcançar."
+  },
+  {
+   "id": "p27s2",
+   "cena": 4,
+   "par": 27,
+   "inicio": 244.04,
+   "fim": 251.96,
+   "texto": "Outra pessoa parece ter encontrado o amor, enquanto nós ainda estamos tentando entender o que queremos da vida."
+  },
+  {
+   "id": "p28s1",
+   "cena": 4,
+   "par": 28,
+   "inicio": 253.11,
+   "fim": 257.16,
+   "texto": "Mas existe algo que esquecemos quando fazemos essas comparações."
+  },
+  {
+   "id": "p29s1",
+   "cena": 4,
+   "par": 29,
+   "inicio": 258.31,
+   "fim": 265.69,
+   "texto": "Nós estamos comparando os bastidores da nossa vida com os melhores momentos da vida de outras pessoas."
+  },
+  {
+   "id": "p30s1",
+   "cena": 4,
+   "par": 30,
+   "inicio": 266.84,
+   "fim": 276.25,
+   "texto": "Não vemos as noites difíceis, as inseguranças, as contas atrasadas, as dúvidas e os problemas que existem por trás daquelas fotografias."
+  },
+  {
+   "id": "p31s1",
+   "cena": 5,
+   "par": 31,
+   "inicio": 279.45,
+   "fim": 281.96,
+   "texto": "Mesmo assim, continuamos nos cobrando."
+  },
+  {
+   "id": "p32s1",
+   "cena": 5,
+   "par": 32,
+   "inicio": 283.11,
+   "fim": 291.27,
+   "texto": "Queremos ter sucesso cedo, encontrar a pessoa certa, ganhar dinheiro, construir um futuro e descobrir quem realmente somos."
+  },
+  {
+   "id": "p33s1",
+   "cena": 5,
+   "par": 33,
+   "inicio": 292.42,
+   "fim": 297.3,
+   "texto": "E parece que existe um relógio invisível dizendo que estamos atrasados."
+  },
+  {
+   "id": "p34s1",
+   "cena": 5,
+   "par": 34,
+   "inicio": 298.45,
+   "fim": 301.5,
+   "texto": "Mas atrasados em relação a quê?"
+  },
+  {
+   "id": "p35s1",
+   "cena": 5,
+   "par": 35,
+   "inicio": 302.65,
+   "fim": 307.78,
+   "texto": "Quem decidiu que você precisa conquistar tudo antes de determinada idade?"
+  },
+  {
+   "id": "p36s1",
+   "cena": 5,
+   "par": 36,
+   "inicio": 308.93,
+   "fim": 313.23,
+   "texto": "Quem estabeleceu que existe uma ordem correta para viver?"
+  },
+  {
+   "id": "p37s1",
+   "cena": 5,
+   "par": 37,
+   "inicio": 314.38,
+   "fim": 319.68,
+   "texto": "Talvez o problema não seja simplesmente sentir que estamos ficando para trás."
+  },
+  {
+   "id": "p38s1",
+   "cena": 5,
+   "par": 38,
+   "inicio": 320.83,
+   "fim": 326.97,
+   "texto": "Talvez seja acreditar que a nossa vida só terá valor quando alcançarmos alguma coisa."
+  },
+  {
+   "id": "p39s1",
+   "cena": 5,
+   "par": 39,
+   "inicio": 328.12,
+   "fim": 330.08,
+   "texto": "Quando tivermos mais dinheiro."
+  },
+  {
+   "id": "p39s2",
+   "cena": 5,
+   "par": 39,
+   "inicio": 330.58,
+   "fim": 333.38,
+   "texto": "Quando tivermos o corpo que desejamos."
+  },
+  {
+   "id": "p39s3",
+   "cena": 5,
+   "par": 39,
+   "inicio": 333.88,
+   "fim": 335.43,
+   "texto": "Quando encontrarmos alguém."
+  },
+  {
+   "id": "p39s4",
+   "cena": 5,
+   "par": 39,
+   "inicio": 335.93,
+   "fim": 341.65,
+   "texto": "Quando finalmente conseguirmos provar alguma coisa para nós mesmos ou para os outros."
+  },
+  {
+   "id": "p40s1",
+   "cena": 5,
+   "par": 40,
+   "inicio": 342.8,
+   "fim": 347.92,
+   "texto": "E, enquanto isso, deixamos de perceber o que já está acontecendo."
+  },
+  {
+   "id": "p41s1",
+   "cena": 6,
+   "par": 41,
+   "inicio": 351.12,
+   "fim": 360.29,
+   "texto": "Às vezes, estamos tão preocupados em construir um futuro perfeito que esquecemos de viver o presente que um dia sentiremos saudade."
+  },
+  {
+   "id": "p42s1",
+   "cena": 6,
+   "par": 42,
+   "inicio": 361.44,
+   "fim": 364.24,
+   "texto": "A conversa com alguém que amamos."
+  },
+  {
+   "id": "p42s2",
+   "cena": 6,
+   "par": 42,
+   "inicio": 364.74,
+   "fim": 367.13,
+   "texto": "Uma tarde sem grandes acontecimentos."
+  },
+  {
+   "id": "p42s3",
+   "cena": 6,
+   "par": 42,
+   "inicio": 367.63,
+   "fim": 369.59,
+   "texto": "Uma refeição em família."
+  },
+  {
+   "id": "p42s4",
+   "cena": 6,
+   "par": 42,
+   "inicio": 370.09,
+   "fim": 372.06,
+   "texto": "Uma caminhada sem destino."
+  },
+  {
+   "id": "p42s5",
+   "cena": 6,
+   "par": 42,
+   "inicio": 372.56,
+   "fim": 374.11,
+   "texto": "Uma risada inesperada."
+  },
+  {
+   "id": "p43s1",
+   "cena": 6,
+   "par": 43,
+   "inicio": 375.26,
+   "fim": 377.76,
+   "texto": "Naquele momento, tudo parece comum."
+  },
+  {
+   "id": "p44s1",
+   "cena": 6,
+   "par": 44,
+   "inicio": 378.91,
+   "fim": 386.95,
+   "texto": "Mas talvez, daqui a alguns anos, você daria qualquer coisa para reviver apenas mais cinco minutos daquela situação."
+  },
+  {
+   "id": "p45s1",
+   "cena": 6,
+   "par": 45,
+   "inicio": 388.1,
+   "fim": 392.99,
+   "texto": "E existe outra coisa que torna esse sentimento ainda mais difícil."
+  },
+  {
+   "id": "p46s1",
+   "cena": 6,
+   "par": 46,
+   "inicio": 394.14,
+   "fim": 396.52,
+   "texto": "O medo de se arrepender."
+  },
+  {
+   "id": "p47s1",
+   "cena": 6,
+   "par": 47,
+   "inicio": 397.67,
+   "fim": 408.39,
+   "texto": "Imagine olhar para trás daqui a vinte anos e perceber que passou boa parte da vida preocupado demais com coisas que nem eram tão importantes."
+  },
+  {
+   "id": "p48s1",
+   "cena": 6,
+   "par": 48,
+   "inicio": 409.54,
+   "fim": 422.16,
+   "texto": "Imagine perceber que deixou de visitar alguém, que adiou uma viagem, que não disse o que sentia ou que passou tempo demais esperando ter coragem para começar alguma coisa."
+  },
+  {
+   "id": "p49s1",
+   "cena": 6,
+   "par": 49,
+   "inicio": 423.31,
+   "fim": 426.94,
+   "texto": "É claro que nem tudo depende de nós."
+  },
+  {
+   "id": "p50s1",
+   "cena": 6,
+   "par": 50,
+   "inicio": 428.09,
+   "fim": 434.05,
+   "texto": "Existem dificuldades financeiras, responsabilidades, problemas familiares e circunstâncias que simplesmente não podemos controlar."
+  },
+  {
+   "id": "p51s1",
+   "cena": 6,
+   "par": 51,
+   "inicio": 435.2,
+   "fim": 438.42,
+   "texto": "Nem todo mundo tem as mesmas oportunidades."
+  },
+  {
+   "id": "p52s1",
+   "cena": 6,
+   "par": 52,
+   "inicio": 439.57,
+   "fim": 446.24,
+   "texto": "Por isso, não faz sentido dizer que basta querer para conseguir viver todos os sonhos."
+  },
+  {
+   "id": "p53s1",
+   "cena": 6,
+   "par": 53,
+   "inicio": 447.39,
+   "fim": 456.44,
+   "texto": "Mas talvez exista uma diferença entre reconhecer os limites da nossa realidade e abandonar completamente aquilo que nos faz sentir vivos."
+  },
+  {
+   "id": "p54s1",
+   "cena": 7,
+   "par": 54,
+   "inicio": 459.64,
+   "fim": 463.69,
+   "texto": "Você não precisa mudar toda a sua vida amanhã."
+  },
+  {
+   "id": "p55s1",
+   "cena": 7,
+   "par": 55,
+   "inicio": 464.84,
+   "fim": 470.67,
+   "texto": "Não precisa pedir demissão, comprar uma passagem ou abandonar todas as suas responsabilidades."
+  },
+  {
+   "id": "p56s1",
+   "cena": 7,
+   "par": 56,
+   "inicio": 471.82,
+   "fim": 474.62,
+   "texto": "Talvez começar seja algo muito menor."
+  },
+  {
+   "id": "p57s1",
+   "cena": 7,
+   "par": 57,
+   "inicio": 475.77,
+   "fim": 478.99,
+   "texto": "Ligar para alguém de quem sente saudade."
+  },
+  {
+   "id": "p57s2",
+   "cena": 7,
+   "par": 57,
+   "inicio": 479.49,
+   "fim": 482.71,
+   "texto": "Voltar a fazer alguma coisa que gostava."
+  },
+  {
+   "id": "p57s3",
+   "cena": 7,
+   "par": 57,
+   "inicio": 483.21,
+   "fim": 487.26,
+   "texto": "Sair um pouco sem ficar olhando para o celular."
+  },
+  {
+   "id": "p57s4",
+   "cena": 7,
+   "par": 57,
+   "inicio": 487.76,
+   "fim": 492.22,
+   "texto": "Dar atenção a uma pessoa que está ao seu lado."
+  },
+  {
+   "id": "p58s1",
+   "cena": 7,
+   "par": 58,
+   "inicio": 493.37,
+   "fim": 501.83,
+   "texto": "Ou simplesmente perceber que você está aqui, neste momento, e que esse momento também faz parte da sua vida."
+  },
+  {
+   "id": "p59s1",
+   "cena": 7,
+   "par": 59,
+   "inicio": 502.98,
+   "fim": 515.19,
+   "texto": "Porque existe uma ironia muito triste em passar a vida inteira esperando o futuro chegar e, depois, sentir saudade justamente do passado que um dia você estava vivendo."
+  },
+  {
+   "id": "p60s1",
+   "cena": 7,
+   "par": 60,
+   "inicio": 516.34,
+   "fim": 519.55,
+   "texto": "Talvez você não esteja desperdiçando sua vida."
+  },
+  {
+   "id": "p61s1",
+   "cena": 7,
+   "par": 61,
+   "inicio": 520.7,
+   "fim": 529.99,
+   "texto": "Talvez esteja apenas cansado, sobrecarregado, confuso ou tentando encontrar seu próprio caminho em um mundo que parece exigir respostas para tudo."
+  },
+  {
+   "id": "p62s1",
+   "cena": 7,
+   "par": 62,
+   "inicio": 531.14,
+   "fim": 534.36,
+   "texto": "E tudo bem não ter tudo resolvido."
+  },
+  {
+   "id": "p63s1",
+   "cena": 7,
+   "par": 63,
+   "inicio": 535.51,
+   "fim": 538.31,
+   "texto": "Você ainda pode mudar de direção."
+  },
+  {
+   "id": "p63s2",
+   "cena": 7,
+   "par": 63,
+   "inicio": 538.81,
+   "fim": 540.78,
+   "texto": "Pode começar de novo."
+  },
+  {
+   "id": "p63s3",
+   "cena": 7,
+   "par": 63,
+   "inicio": 541.28,
+   "fim": 546.58,
+   "texto": "Pode descobrir novos sonhos e abandonar outros que já não fazem sentido."
+  },
+  {
+   "id": "p64s1",
+   "cena": 7,
+   "par": 64,
+   "inicio": 547.73,
+   "fim": 553.03,
+   "texto": "A vida não precisa seguir um roteiro perfeito para valer a pena."
+  },
+  {
+   "id": "p65s1",
+   "cena": 7,
+   "par": 65,
+   "inicio": 554.18,
+   "fim": 565.73,
+   "texto": "Mas existe uma coisa que merece sua atenção: não deixe que a preocupação com tudo aquilo que ainda falta faça você ignorar tudo aquilo que já existe."
+  },
+  {
+   "id": "p66s1",
+   "cena": 7,
+   "par": 66,
+   "inicio": 566.88,
+   "fim": 573.25,
+   "texto": "Porque, no final, talvez a pergunta mais importante não seja quantas coisas você conquistou."
+  },
+  {
+   "id": "p67s1",
+   "cena": 7,
+   "par": 67,
+   "inicio": 574.4,
+   "fim": 578.45,
+   "texto": "Mas quantos momentos você realmente esteve presente para viver."
+  },
+  {
+   "id": "p68s1",
+   "cena": 7,
+   "par": 68,
+   "inicio": 579.6,
+   "fim": 589.31,
+   "texto": "E, se hoje você sente que o tempo está passando rápido demais, talvez seja um bom momento para parar por alguns instantes."
+  },
+  {
+   "id": "p69s1",
+   "cena": 7,
+   "par": 69,
+   "inicio": 590.46,
+   "fim": 592.01,
+   "texto": "Olhar ao redor."
+  },
+  {
+   "id": "p70s1",
+   "cena": 7,
+   "par": 70,
+   "inicio": 593.16,
+   "fim": 598.87,
+   "texto": "E começar a viver um pouco mais a vida que está acontecendo agora."
+  }
+ ]
+}
