@@ -1,0 +1,97 @@
+{
+ "titulo": "Por que fingimos estar dormindo quando alguém entra no quarto?",
+ "duracao": 59.0,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 0.8,
+   "fim": 7.35,
+   "texto": "Você já estava deitado, mexendo no celular, quando alguém abriu a porta do seu quarto e você simplesmente fingiu estar dormindo?"
+  },
+  {
+   "id": "2a",
+   "cena": 2,
+   "inicio": 7.9,
+   "fim": 11.66,
+   "texto": "O mais engraçado é que você nem estava fazendo nada de errado!"
+  },
+  {
+   "id": "2b",
+   "cena": 2,
+   "inicio": 11.94,
+   "fim": 14.91,
+   "texto": "Mas, de repente, seu cérebro ativa o modo sobrevivência:"
+  },
+  {
+   "id": "2c",
+   "cena": 2,
+   "inicio": 15.19,
+   "fim": 20.84,
+   "texto": "você bloqueia o celular, fecha os olhos, vira para o lado e começa até a controlar a respiração."
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 21.39,
+   "fim": 23.96,
+   "texto": "E se a pessoa chega perto da cama?"
+  },
+  {
+   "id": "3b",
+   "cena": 3,
+   "inicio": 24.24,
+   "fim": 25.91,
+   "texto": "Aí o negócio fica sério."
+  },
+  {
+   "id": "3c",
+   "cena": 3,
+   "inicio": 26.19,
+   "fim": 31.2,
+   "texto": "Você não pode se mexer, não pode coçar o nariz e muito menos abrir um olho."
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 31.75,
+   "fim": 33.42,
+   "texto": "Mas por que fazemos isso?"
+  },
+  {
+   "id": "4b",
+   "cena": 4,
+   "inicio": 33.7,
+   "fim": 37.21,
+   "texto": "Uma das explicações é que queremos evitar interações, perguntas ou interrupções."
+  },
+  {
+   "id": "4c",
+   "cena": 4,
+   "inicio": 37.49,
+   "fim": 43.05,
+   "texto": "Fingir que estamos dormindo parece uma maneira fácil de escapar de uma situação social sem precisar dar explicações."
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 43.6,
+   "fim": 45.87,
+   "texto": "É uma pequena estratégia de evitação social."
+  },
+  {
+   "id": "5b",
+   "cena": 5,
+   "inicio": 46.15,
+   "fim": 51.45,
+   "texto": "E o mais engraçado? Às vezes, a pessoa só entrou no quarto para pegar uma roupa."
+  },
+  {
+   "id": "5c",
+   "cena": 5,
+   "inicio": 51.73,
+   "fim": 55.54,
+   "texto": "E você ali, atuando como se estivesse em coma há três dias."
+  }
+ ]
+}
