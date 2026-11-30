@@ -1,0 +1,55 @@
+{
+ "titulo": "Por que nossa pele fica arrepiada quando ouvimos uma música emocionante?",
+ "duracao": 52.3,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 1.0,
+   "fim": 8.62,
+   "texto": "Você já ouviu uma música tão emocionante que começou a sentir arrepios pelo corpo inteiro, mesmo sem estar com frio?"
+  },
+  {
+   "id": "2a",
+   "cena": 2,
+   "inicio": 9.72,
+   "fim": 11.79,
+   "texto": "Isso não é impressão sua."
+  },
+  {
+   "id": "2b",
+   "cena": 2,
+   "inicio": 12.24,
+   "fim": 16.84,
+   "texto": "Essa reação tem até nome: arrepios musicais, também conhecidos como frisson."
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 17.94,
+   "fim": 26.75,
+   "texto": "Quando uma música mexe profundamente com você, seu cérebro pode ativar circuitos ligados à emoção e à recompensa, liberando substâncias como a dopamina."
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 27.85,
+   "fim": 36.3,
+   "texto": "Em algumas pessoas, essa emoção também ativa o sistema nervoso simpático, fazendo pequenos músculos da pele se contraírem e levantarem os pelos."
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 37.4,
+   "fim": 44.93,
+   "texto": "Essa reação também é um vestígio evolutivo que ajudava nossos ancestrais a conservar calor e parecer maiores diante de ameaças."
+  },
+  {
+   "id": "5b",
+   "cena": 5,
+   "inicio": 45.38,
+   "fim": 48.9,
+   "texto": "Mas hoje uma simples música pode provocar tudo isso."
+  }
+ ]
+}
