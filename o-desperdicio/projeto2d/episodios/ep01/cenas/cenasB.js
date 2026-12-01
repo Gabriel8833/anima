@@ -38,7 +38,7 @@ export const capitulo4 = () => [
   // 4.3 — começamos a comparar: todo mundo sobe a escada, menos nós
   cena('p25s1', st => { const P = theo(), G = [1, 2, 3, 4, 5, 6].map(figurante); return { desenhar(t) { const u = t - ini('p25s1');
     st.setCam(lerp(900, 1050, ease(u, 0, 9)), lerp(640, 560, ease(u, 0, 9)), lerp(1.0, 1.1, ease(u, 0, 9))); escadaria(st, t);
-    st.mundo(c => { G.forEach((Q, i) => { const f = ((u * 0.9 + i * 2.2) % 13), k = Math.floor(f), fr = f - k, [x0, y0] = degrau(k), [x1, y1] = degrau(k + 1), x = lerp(x0, x1, fr), y = lerp(y0, y1, fr) - Math.sin(fr * Math.PI) * 20; pose(Q, x, y, t, i); anda(Q, t + i, 8); Q.olhar = [1, -0.3]; Q.boca = 'sorriso'; c.save(); c.filter = 'saturate(0.5) brightness(0.8)'; Q.draw(c, t); c.restore(); });
+    st.mundo(c => { G.forEach((Q, i) => { const f = ((u * 0.9 + i * 2.2) % 13), k = Math.floor(f), fr = f - k, [x0, y0] = degrau(k), [x1, y1] = degrau(k + 1), x = lerp(x0, x1, fr), y = lerp(y0, y1, fr) - Math.sin(fr * Math.PI) * 20; pose(Q, x, y, t, i); anda(Q, t + i, 8); Q.olhar = [1, -0.3]; Q.boca = 'sorriso'; silhueta(c, cc => Q.draw(cc, t), 'saturate(0.5) brightness(0.8)'); });
       pose(P, 240, 0, t); P.ik(-1, -100, -140); P.ik(1, 100, -140); cansado(P, t); P.olhar = [0.8, -0.6]; sentado(c, P, FL - 90, FL + 60, t); neblina(c, t, 0.5, 700); });
     noite(st, 0.6); } }; }),
   // 4.4 — alguém da nossa idade já conquistou... outra pessoa encontrou o amor
@@ -80,7 +80,7 @@ export const capitulo5 = () => [
   // 5.1 — continuamos nos cobrando: sucesso, a pessoa certa, dinheiro, futuro, quem somos
   cena('p31s1', st => { const P = theo(), G = [1, 2, 3, 4, 5, 6, 1, 3].map(figurante), marcas = ['sucesso', 'pessoa certa', 'dinheiro', 'futuro', 'quem'].map(w => tP('p32s1', w)), nomes = ['trofeu', 'coracao', 'dinheiro', 'casa', 'pergunta']; return { desenhar(t) { const u = t - ini('p31s1'), x = mov(u, 0, 5, 300, 960);
     st.setCam(lerp(700, 960, ease(u, 0, 5)), lerp(640, 560, ease(u, 3, 9)), lerp(1.2, 1.5, ease(u, 3, 10))); estacao(st, t);
-    st.mundo(c => { G.forEach((Q, i) => { const sp = (i % 2 ? 1 : -1) * (520 + i * 40), xx = ((t * sp + i * 600) % 3600 + 3600) % 3600 - 900; pose(Q, xx, 960 + (i % 3) * 40, t, i); anda(Q, t * 1.6 + i, 9); Q.olhar = [sp > 0 ? 1 : -1, 0]; c.save(); c.filter = 'blur(2px) saturate(0.4) brightness(0.6)'; Q.draw(c, t); c.restore(); });
+    st.mundo(c => { G.forEach((Q, i) => { const sp = (i % 2 ? 1 : -1) * (520 + i * 40), xx = ((t * sp + i * 600) % 3600 + 3600) % 3600 - 900; pose(Q, xx, 960 + (i % 3) * 40, t, i); anda(Q, t * 1.6 + i, 9); Q.olhar = [sp > 0 ? 1 : -1, 0]; silhueta(c, cc => Q.draw(cc, t), 'blur(2px) saturate(0.4) brightness(0.6)'); });
       pose(P, x, 980, t); if (u < 5) anda(P, t, 4.5, 14); else baixo(P); cansado(P, t); P.olhar = [0, 0.3]; P.draw(c, t); const [hx, hy] = P.cabeca();
       marcas.forEach((m, i) => { const a = ease(t, m - 0.2, m + 0.4), an = -Math.PI / 2 + (i - 2) * 0.62 + Math.sin(t * 0.6 + i) * 0.05; icone(c, nomes[i], hx + Math.cos(an) * 230, hy - 30 + Math.sin(an) * 170, 0.75, a); }); });
     noite(st, 0.6); } }; }),
@@ -88,14 +88,14 @@ export const capitulo5 = () => [
   cena('p33s1', st => { const P = theo(), G = [1, 2, 3, 4, 5, 6].map(figurante), tQ = S('p34s1')[0]; return { desenhar(t) { const u = t - ini('p33s1'), apar = ease(u, 0.5, 2.5) * (1 - 0.7 * ease(t, tQ + 1.2, tQ + 3));
     st.setCam(960, lerp(560, 460, ease(u, 0, 6)), lerp(1.2, 0.95, ease(u, 0, 6))); estacao(st, t);
     st.camada(0.6, c => { c.save(); c.globalAlpha = 0.55 * apar; const gl = t > tQ ? Math.sin(t * 40) * 6 * (1 - ease(t, tQ, tQ + 2)) : 0; relogio(c, 960 + gl, 200, 260, u * 0.9, { cor: '#3a4058', tic: u * 30 }); c.restore(); });
-    st.mundo(c => { G.forEach((Q, i) => { const sp = (i % 2 ? 1 : -1) * (600 + i * 50), xx = ((t * sp + i * 600) % 3600 + 3600) % 3600 - 900; pose(Q, xx, 960 + (i % 3) * 40, t, i); anda(Q, t * 1.8 + i, 10); c.save(); c.filter = 'blur(2px) saturate(0.4) brightness(0.6)'; Q.draw(c, t); c.restore(); });
+    st.mundo(c => { G.forEach((Q, i) => { const sp = (i % 2 ? 1 : -1) * (600 + i * 50), xx = ((t * sp + i * 600) % 3600 + 3600) % 3600 - 900; pose(Q, xx, 960 + (i % 3) * 40, t, i); anda(Q, t * 1.8 + i, 10); silhueta(c, cc => Q.draw(cc, t), 'blur(2px) saturate(0.4) brightness(0.6)'); });
       pose(P, 960, 980, t); baixo(P); cansado(P, t); P.olhar = [0, -1]; P.headY = -6; if (t > tQ) { P.headTilt = 0.12 * ease(t, tQ, tQ + 0.8); P.olhar = [0.2, -0.6]; } P.draw(c, t); });
     noite(st, 0.6); } }; }),
   // 5.3 — quem decidiu? quem estabeleceu a ordem correta? — portas: todos atravessam, ele hesita
   cena('p35s1', st => { const P = theo(), G = [1, 2, 3, 4, 5].map(figurante); return { desenhar(t) { const u = t - ini('p35s1'), ab = [0, 0, 0, 0, 0, 0, 0];
     G.forEach((Q, i) => { const t0 = 0.6 + i * 2.0; ab[[0, 2, 4, 5, 1][i]] = win(u, t0 + 0.8, t0 + 1.2, t0 + 1.8, t0 + 2.2); });
     st.setCam(lerp(900, 1100, ease(u, 0, 10)), 600, lerp(1.0, 1.2, ease(u, 0, 10))); corredorPortas(st, t, ab);
-    st.mundo(c => { G.forEach((Q, i) => { const t0 = 0.6 + i * 2.0, porta = [0, 2, 4, 5, 1][i], px = -60 + porta * 340 + 100, q = clamp((u - t0) / 1.6); if (q <= 0 || q >= 1) return; pose(Q, lerp(px - 500, px, Math.min(1, q * 1.3)), FL + 20, t, i); anda(Q, t, 8); Q.alpha = 1 - ease(q, 0.8, 1); Q.olhar = [1, 0]; c.save(); c.filter = 'saturate(0.4) brightness(0.75)'; Q.draw(c, t); c.restore(); });
+    st.mundo(c => { G.forEach((Q, i) => { const t0 = 0.6 + i * 2.0, porta = [0, 2, 4, 5, 1][i], px = -60 + porta * 340 + 100, q = clamp((u - t0) / 1.6); if (q <= 0 || q >= 1) return; pose(Q, lerp(px - 500, px, Math.min(1, q * 1.3)), FL + 20, t, i); anda(Q, t, 8); Q.alpha = 1 - ease(q, 0.8, 1); Q.olhar = [1, 0]; silhueta(c, cc => Q.draw(cc, t), 'saturate(0.4) brightness(0.75)'); });
       pose(P, -60 + 3 * 340 + 100, FL + 20, t); baixo(P); cansado(P, t); P.olhar = [0, -0.2]; const mao = win(u % 5, 1, 2, 3, 4); P.ik(1, lerp(58, 150, mao), lerp(-86, -230, mao)); P.draw(c, t); neblina(c, t, 0.6, 760); });
     noite(st, 0.6); } }; }),
   // 5.4 — talvez o problema seja acreditar que a vida só terá valor quando... (trens partindo)
@@ -113,7 +113,7 @@ export const capitulo5 = () => [
   cena('p40s1', st => { const P = theo(), A = figurante(2), K = [figurante(5), figurante(6)]; return { desenhar(t) { const u = t - ini('p40s1'), x = lerp(200, 1500, u / 9);
     st.setCam(x + 100, 680, 1.3); parque(st, t, { fase: 'por', folhas: 0.6 });
     st.mundo(c => { pose(A, x - 520, 1060, t, 2); baixo(A); A.ik(1, 140, -390 + Math.sin(t * 8) * 20); A.exp = 'feliz'; A.boca = 'aberta'; A.olhar = [1, -0.2]; A.draw(c, t); K.forEach((Q, i) => { pose(Q, x + 500 + i * 160, 1080, t, i); ri(Q, t, i); Q.ik(-1, -80, -260); Q.ik(1, 80, -260); Q.draw(c, t); });
-      c.save(); c.filter = 'saturate(0.15) brightness(0.8)'; pose(P, x, 1060, t); anda(P, t, 4.2, 10); P.maoD = celular2(1); P.frente = [false, true]; P.ik(1, 40, -170); cansado(P, t); P.olhar = [0, 1]; P.draw(c, t); c.restore(); glow(c, x, 760, 160, '#8ab8ff', 0.3); });
+      pose(P, x, 1060, t); anda(P, t, 4.2, 10); P.maoD = celular2(1); P.frente = [false, true]; P.ik(1, 40, -170); cansado(P, t); P.olhar = [0, 1]; silhueta(c, cc => P.draw(cc, t), 'saturate(0.15) brightness(0.8)'); glow(c, x, 760, 160, '#8ab8ff', 0.3); });
     noite(st, 0.25); } }; }),
 ];
 function estradaNeb(st, t) { st.camada(0.2, c => vgrad(c, -1600, -800, 5200, 1900, [[0, '#262a3c'], [0.7, '#545a72'], [1, '#727890']])); st.mundo(c => { vgrad(c, -1600, 980, 6000, 900, [[0, '#4a4e60'], [1, '#2a2c38']]); for (let x = -1600; x < 6000; x += 220) rrect(c, x, 1030, 110, 10, 4, 'rgba(220,220,230,0.4)', { stroke: null }); }); }

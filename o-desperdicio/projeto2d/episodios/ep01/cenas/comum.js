@@ -23,7 +23,13 @@ export function sentado(c, P, assento, chao, t) {
   for (const k of [-1, 1]) { const pe = chao == null ? [P.x + k * 40 * s, assento + 300 * s] : [P.x + k * 40 * s, chao - 20 * s]; limb(c, [[P.x + k * 36 * s, assento + 30 * s], pe], 26 * s, P.d.perna); ellipse(c, pe[0] + k * 8 * s, pe[1] + 10 * s, 28 * s, 14 * s, P.d.sapato, { lw: 4 }); ellipse(c, P.x + k * 34 * s, assento + 22 * s, 27 * s, 22 * s, P.d.perna, { lw: 5 }); }
   P.drawArms(c, t);
 }
-export function silhueta(c, fn, f = 'brightness(0.12)') { c.save(); c.filter = f; fn(); c.restore(); }
+// desenha num canvas auxiliar e aplica o filtro uma única vez (filtros por forma são lentíssimos)
+let OFF = null;
+export function silhueta(c, fn, f = 'brightness(0.12)', alpha = 1) {
+  const cv = c.canvas; if (!OFF || OFF.width !== cv.width || OFF.height !== cv.height) { OFF = document.createElement('canvas'); OFF.width = cv.width; OFF.height = cv.height; }
+  const o = OFF.getContext('2d'); o.setTransform(1, 0, 0, 1, 0, 0); o.clearRect(0, 0, OFF.width, OFF.height); o.setTransform(c.getTransform()); o.globalAlpha = 1; fn(o);
+  c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.filter = f; c.globalAlpha *= alpha; c.drawImage(OFF, 0, 0); c.restore();
+}
 export function tomadas(t, lista) { let k = 0; for (let i = 0; i < lista.length; i++) if (t >= lista[i][0]) k = i; const [t0, fn] = lista[k]; return fn(t - t0, t, k); }
 export const ease = (t, a, b) => easeInOut(clamp((t - a) / (b - a)));
 export const mov = (t, a, b, v0, v1) => lerp(v0, v1, ease(t, a, b));

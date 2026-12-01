@@ -37,7 +37,7 @@ export const capitulo6 = () => [
   // 6.4 — o medo de se arrepender: a sombra na parede envelhece
   cena('p45s1', st => { const P = theo(), V = theoVelho(); return { desenhar(t) { const u = t - ini('p45s1'), vira = ease(t, S('p46s1')[0] - 0.4, S('p46s1')[0] + 1.6);
     st.setCam(lerp(960, 900, ease(u, 0, 8)), lerp(560, 520, ease(u, 0, 8)), lerp(1.2, 1.5, ease(u, 0, 8))); quartoNoite(st, t, { relogioH: 3.8, farol: false });
-    st.mundo(c => { c.save(); c.globalAlpha = 0.55; c.translate(260, 0); c.scale(1.35, 1.35); c.translate(-760, -320); c.filter = 'brightness(0) blur(3px)'; pose(V, 960, FL, t); V.ik(-1, -58, -86); V.ik(1, 58, -86); V.lean = -0.06; c.globalAlpha = 0.55 * vira; V.draw(c, t); c.globalAlpha = 0.55 * (1 - vira); pose(P, 960, FL, t); baixo(P); P.draw(c, t); c.restore();
+    st.mundo(c => { c.save(); c.translate(260, 0); c.scale(1.35, 1.35); c.translate(-760, -320); silhueta(c, cc => { pose(V, 960, FL, t); V.ik(-1, -58, -86); V.ik(1, 58, -86); V.lean = -0.06; cc.globalAlpha = vira; V.draw(cc, t); cc.globalAlpha = 1 - vira; pose(P, 960, FL, t); baixo(P); P.draw(cc, t); }, 'brightness(0) blur(3px)', 0.55); c.restore();
       cama(c, 1100); theoCama(c, P, t, 1100, { olhar: [-0.7, -0.2], palp: 0.35 }); glow(c, 1700, 400, 600, '#8aa0d8', 0.12); });
     noite(st, 0.8); } }; }),
   // 6.5 — daqui a vinte anos: preocupado demais com coisas que nem eram tão importantes
@@ -55,7 +55,7 @@ export const capitulo6 = () => [
     noite(st, 0.6); } }; }),
   // 6.7 — nem tudo depende de nós: dificuldades financeiras, responsabilidades, problemas familiares
   cena('p49s1', st => { const A = figurante(1), B = figurante(3), C = figurante(4), D = maeFam(true), [b0] = S('p50s1'); return { desenhar(t) { const u = t - ini('p49s1'), c = st.c;
-    if (t < b0 - 0.3) { st.setCam(960, 560, lerp(1.0, 1.15, u / 5)); ruaCidade(st, t, { fase: 'chuva' }); st.mundo(cc => { for (let i = 0; i < 5; i++) { const Q = figurante(i + 1); pose(Q, 400 + i * 280, 1000 + (i % 2) * 20, t, i); baixo(Q); Q.palp = 0.4; Q.olhar = [0, 0.6]; cc.save(); cc.filter = 'saturate(0.3)'; Q.draw(cc, t); cc.restore(); } }); chuvaAr(c, t, 0.8); noite(st, 0.6); return; }
+    if (t < b0 - 0.3) { st.setCam(960, 560, lerp(1.0, 1.15, u / 5)); ruaCidade(st, t, { fase: 'chuva' }); st.mundo(cc => { for (let i = 0; i < 5; i++) { const Q = figurante(i + 1); pose(Q, 400 + i * 280, 1000 + (i % 2) * 20, t, i); baixo(Q); Q.palp = 0.4; Q.olhar = [0, 0.6]; silhueta(cc, c3 => Q.draw(c3, t), 'saturate(0.3)'); } }); chuvaAr(c, t, 0.8); noite(st, 0.6); return; }
     st.setCam(960, 540, 1);
     const quadro = (i, fn) => { const x = 20 + i * 633; c.save(); c.beginPath(); c.roundRect(x, 140, 613, 800, 14); c.clip(); c.translate(x + 306, 540); c.scale(0.62, 0.62); c.translate(-960, -620); fn(); c.restore(); rrect(c, x, 140, 613, 800, 14, null, { stroke: '#4a4e60', lw: 4 }); };
     vgrad(c, 0, 0, W, H, [[0, '#0c0e16'], [1, '#161a26']]);
@@ -66,7 +66,7 @@ export const capitulo6 = () => [
   // 6.8 — nem todo mundo tem as mesmas oportunidades: largadas diferentes, obstáculos diferentes
   cena('p51s1', st => { const R = [1, 2, 3, 4].map(figurante), P = theo(); return { desenhar(t) { const u = t - ini('p51s1');
     st.setCam(lerp(700, 1100, ease(u, 0, 11)), 600, 1.0); pista(st, t);
-    st.mundo(c => { R.forEach((Q, i) => { const y = 720 + i * 90 + 40, start = [600, 300, 100, -100][i], bar = [0, 1, 2, 3][i]; for (let k = 0; k < bar; k++) barreira(c, 700 + k * 380, y, 90); const x = start + u * 70 * (1 + (3 - i) * 0.12); pose(Q, x, y, t, i); Q.s = 0.62; anda(Q, t, 8); Q.olhar = [1, 0]; Q.boca = 'reta'; c.save(); c.filter = 'saturate(0.4)'; Q.draw(c, t); c.restore(); });
+    st.mundo(c => { R.forEach((Q, i) => { const y = 720 + i * 90 + 40, start = [600, 300, 100, -100][i], bar = [0, 1, 2, 3][i]; for (let k = 0; k < bar; k++) barreira(c, 700 + k * 380, y, 90); const x = start + u * 70 * (1 + (3 - i) * 0.12); pose(Q, x, y, t, i); Q.s = 0.62; anda(Q, t, 8); Q.olhar = [1, 0]; Q.boca = 'reta'; silhueta(c, cc => Q.draw(cc, t), 'saturate(0.4)'); });
       pose(P, 1500, 640, t); P.s = 0.75; baixo(P); cansado(P, t); P.olhar = [-1, 0.4]; P.draw(c, t); });
     noite(st, 0.5); } }; }),
   // 6.9 — reconhecer os limites × abandonar o que nos faz sentir vivos (o violão empoeirado)
@@ -119,7 +119,7 @@ export const capitulo7 = () => [
   // 7.6 — tudo bem não ter tudo resolvido: ele abre a janela; o sol nasce; um novo caminho
   cena('p62s1', st => { const P = theo(), [b0] = S('p63s1'), m = b0 - 0.3; return { desenhar(t) { tomadas(t, [
     [ini('p62s1'), u => { const ab = ease(u, 0.8, 2.4); pose(P, 1460, FL, t); baixo(P); P.ik(-1, lerp(-58, -130, ab), lerp(-86, -380, ab)); P.ik(1, lerp(58, 130, ab), lerp(-86, -380, ab)); P.olhar = [0, -0.6]; P.palp = 0.1; P.boca = u > 2.5 ? 'sorriso' : 'reta'; P.vento = ab;
-      st.setCam(lerp(1300, 1460, ease(u, 0, 4)), lerp(520, 480, ease(u, 0, 4)), lerp(1.2, 1.5, ease(u, 0, 4))); quartoC(st, t, { luz: lerp(0.45, 0.9, ab), fora: 'nascer' }); st.mundo(c => { silhueta(c, () => P.draw(c, t), `brightness(${lerp(0.4, 0.9, ab)})`); glow(c, 1460, 380, 600, '#ffe0a0', 0.4 * ab); }); noite(st, 0.15); }],
+      st.setCam(lerp(1300, 1460, ease(u, 0, 4)), lerp(520, 480, ease(u, 0, 4)), lerp(1.2, 1.5, ease(u, 0, 4))); quartoC(st, t, { luz: lerp(0.45, 0.9, ab), fora: 'nascer' }); st.mundo(c => { silhueta(c, cc => P.draw(cc, t), `brightness(${lerp(0.4, 0.9, ab)})`); glow(c, 1460, 380, 600, '#ffe0a0', 0.4 * ab); }); noite(st, 0.15); }],
     [m, u => { const T = ini('p64s1') - m, x = lerp(200, 1200, u / T), vira = ease(u, T * 0.55, T * 0.75); st.setCam(x + 200, 560, 1.15); ceu(st, t, { fase: 'nascer', sol: 0.35, base: 760, passaros: 0.8 });
       st.mundo(c => { vgrad(c, -1600, 760, 5200, 900, [[0, '#7a8a7a'], [1, '#4a5a4a']]); shape(c, cc => { cc.moveTo(-1600, 1000); cc.lineTo(1100, 1000); cc.lineTo(2600, 1000); cc.lineTo(2600, 1080); cc.lineTo(-1600, 1080); cc.closePath(); }, '#b8aa90', { lw: 4 }); shape(c, cc => { cc.moveTo(1100, 1000); cc.quadraticCurveTo(1500, 900, 2400, 820); cc.lineTo(2440, 860); cc.quadraticCurveTo(1560, 950, 1160, 1040); cc.closePath(); }, '#c8ba9a', { lw: 4 });
         pose(P, x, 1040 - vira * 80, t); anda(P, t, 4.5, 14); P.olhar = [1, -0.3 - vira * 0.3]; P.palp = 0.05; P.boca = 'reta'; P.vento = 0.7; P.draw(c, t); });
