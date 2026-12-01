@@ -1,0 +1,83 @@
+{
+ "titulo": "Por que uma música consegue trazer uma lembrança de muitos anos atrás?",
+ "duracao": 58.4,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 0.8,
+   "fim": 6.79,
+   "texto": "Você já ouviu uma música e, de repente, sentiu como se tivesse voltado vários anos no passado?"
+  },
+  {
+   "id": "2a",
+   "cena": 2,
+   "inicio": 7.34,
+   "fim": 8.93,
+   "texto": "É estranho, não é?"
+  },
+  {
+   "id": "2b",
+   "cena": 2,
+   "inicio": 9.25,
+   "fim": 12.51,
+   "texto": "Por alguns segundos, você não está mais no presente."
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 13.06,
+   "fim": 20.71,
+   "texto": "Está naquele quarto antigo, naquela viagem, naquela escola ou ao lado de alguém que talvez nem faça mais parte da sua vida."
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 21.26,
+   "fim": 26.46,
+   "texto": "Isso acontece porque a música está profundamente conectada à nossa memória e às nossas emoções."
+  },
+  {
+   "id": "4b",
+   "cena": 4,
+   "inicio": 26.78,
+   "fim": 34.83,
+   "texto": "Quando vivemos momentos marcantes, nosso cérebro registra não apenas o que aconteceu, mas também os sons, os sentimentos e o ambiente daquela época."
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 35.38,
+   "fim": 41.03,
+   "texto": "E quando ouvimos novamente aquela música, essas conexões podem ser reativadas, trazendo lembranças que pareciam esquecidas."
+  },
+  {
+   "id": "5b",
+   "cena": 5,
+   "inicio": 41.35,
+   "fim": 46.61,
+   "texto": "O mais curioso é que, às vezes, nem sentimos tanta saudade da música..."
+  },
+  {
+   "id": "6a",
+   "cena": 6,
+   "inicio": 47.16,
+   "fim": 50.02,
+   "texto": "Sentimos saudade de quem éramos quando ela tocava."
+  },
+  {
+   "id": "6b",
+   "cena": 6,
+   "inicio": 50.34,
+   "fim": 52.88,
+   "texto": "Porque algumas músicas não guardam apenas melodias."
+  },
+  {
+   "id": "6c",
+   "cena": 6,
+   "inicio": 53.2,
+   "fim": 55.4,
+   "texto": "Elas guardam pedaços da nossa vida."
+  }
+ ]
+}
