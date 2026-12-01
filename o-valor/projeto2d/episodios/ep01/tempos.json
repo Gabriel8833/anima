@@ -1,0 +1,90 @@
+{
+ "titulo": "Por que algumas pessoas só percebem nosso valor quando nos perdem?",
+ "duracao": 59.8,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 0.7,
+   "fim": 6.95,
+   "texto": "Você já percebeu que algumas pessoas só reconhecem o quanto você era importante depois que você vai embora?"
+  },
+  {
+   "id": "2a",
+   "cena": 2,
+   "inicio": 7.45,
+   "fim": 12.97,
+   "texto": "Enquanto você estava ali, respondendo mensagens, demonstrando carinho e fazendo de tudo para permanecer..."
+  },
+  {
+   "id": "2b",
+   "cena": 2,
+   "inicio": 13.27,
+   "fim": 16.13,
+   "texto": "parecia que sua presença não fazia tanta diferença."
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 16.63,
+   "fim": 18.81,
+   "texto": "Elas se acostumaram com sua atenção."
+  },
+  {
+   "id": "3b",
+   "cena": 3,
+   "inicio": 19.11,
+   "fim": 20.28,
+   "texto": "Com suas mensagens."
+  },
+  {
+   "id": "3c",
+   "cena": 3,
+   "inicio": 20.58,
+   "fim": 23.78,
+   "texto": "Com a certeza de que você estaria sempre disponível."
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 24.28,
+   "fim": 26.92,
+   "texto": "Mas então, um dia, você se cansa."
+  },
+  {
+   "id": "4b",
+   "cena": 4,
+   "inicio": 27.22,
+   "fim": 30.82,
+   "texto": "Para de insistir, para de procurar e simplesmente vai embora."
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 31.32,
+   "fim": 35.88,
+   "texto": "E é nesse silêncio que algumas pessoas começam a perceber o que perderam."
+  },
+  {
+   "id": "6a",
+   "cena": 6,
+   "inicio": 36.38,
+   "fim": 42.35,
+   "texto": "Não sentem falta apenas das suas palavras, mas de todos aqueles pequenos gestos que antes pareciam insignificantes."
+  },
+  {
+   "id": "6b",
+   "cena": 6,
+   "inicio": 42.65,
+   "fim": 49.02,
+   "texto": "Porque, às vezes, a presença de alguém se torna tão comum que esquecemos que ela não é permanente."
+  },
+  {
+   "id": "7a",
+   "cena": 7,
+   "inicio": 49.52,
+   "fim": 56.79,
+   "texto": "E talvez a parte mais triste seja perceber que você precisou partir para que alguém entendesse o quanto sua presença significava."
+  }
+ ]
+}
