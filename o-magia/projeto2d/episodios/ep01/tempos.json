@@ -1,0 +1,846 @@
+{
+ "titulo": "O garoto que nasceu com a magia proibida",
+ "duracao": 597.0,
+ "narracao": [
+  {
+   "id": "p01s1",
+   "cena": 1,
+   "par": 1,
+   "inicio": 3.0,
+   "fim": 12.06,
+   "texto": "Há mil anos, existiu um tipo de magia tão poderoso que os maiores feiticeiros do mundo decidiram apagá-lo da história."
+  },
+  {
+   "id": "p02s1",
+   "cena": 1,
+   "par": 2,
+   "inicio": 12.81,
+   "fim": 16.54,
+   "texto": "Não era magia de fogo, água ou vento."
+  },
+  {
+   "id": "p02s2",
+   "cena": 1,
+   "par": 2,
+   "inicio": 16.92,
+   "fim": 19.26,
+   "texto": "Era algo muito mais perigoso."
+  },
+  {
+   "id": "p03s1",
+   "cena": 1,
+   "par": 3,
+   "inicio": 20.01,
+   "fim": 28.19,
+   "texto": "Uma força capaz de alterar qualquer feitiço, destruir barreiras e até mesmo controlar a essência da própria magia."
+  },
+  {
+   "id": "p04s1",
+   "cena": 1,
+   "par": 4,
+   "inicio": 28.94,
+   "fim": 33.05,
+   "texto": "Aqueles que tentavam dominá-la acabavam consumidos pelo próprio poder."
+  },
+  {
+   "id": "p05s1",
+   "cena": 1,
+   "par": 5,
+   "inicio": 33.8,
+   "fim": 43.01,
+   "texto": "Depois de uma guerra que destruiu reinos inteiros, os sobreviventes fizeram um juramento: ninguém jamais deveria utilizar aquela magia novamente."
+  },
+  {
+   "id": "p06s1",
+   "cena": 1,
+   "par": 6,
+   "inicio": 43.76,
+   "fim": 46.1,
+   "texto": "Todos os livros foram queimados."
+  },
+  {
+   "id": "p06s2",
+   "cena": 1,
+   "par": 6,
+   "inicio": 46.48,
+   "fim": 48.38,
+   "texto": "Os símbolos foram apagados."
+  },
+  {
+   "id": "p06s3",
+   "cena": 1,
+   "par": 6,
+   "inicio": 48.76,
+   "fim": 53.32,
+   "texto": "E qualquer pessoa suspeita de conhecer aquele poder seria condenada."
+  },
+  {
+   "id": "p07s1",
+   "cena": 1,
+   "par": 7,
+   "inicio": 54.07,
+   "fim": 63.25,
+   "texto": "Mas, muitos séculos depois, em um pequeno vilarejo cercado por montanhas, uma criança nasceu com aquela magia dentro de si."
+  },
+  {
+   "id": "p08s1",
+   "cena": 1,
+   "par": 8,
+   "inicio": 64.0,
+   "fim": 67.29,
+   "texto": "Naquela noite, uma tempestade cobriu o céu."
+  },
+  {
+   "id": "p08s2",
+   "cena": 1,
+   "par": 8,
+   "inicio": 67.67,
+   "fim": 73.12,
+   "texto": "Os ventos ficaram violentos e os animais começaram a fugir da floresta."
+  },
+  {
+   "id": "p09s1",
+   "cena": 1,
+   "par": 9,
+   "inicio": 73.87,
+   "fim": 79.82,
+   "texto": "Quando o bebê abriu os olhos, uma luz roxa iluminou todo o quarto."
+  },
+  {
+   "id": "p10s1",
+   "cena": 1,
+   "par": 10,
+   "inicio": 80.57,
+   "fim": 82.47,
+   "texto": "As velas se apagaram."
+  },
+  {
+   "id": "p10s2",
+   "cena": 1,
+   "par": 10,
+   "inicio": 82.85,
+   "fim": 88.3,
+   "texto": "Os móveis começaram a flutuar e um símbolo desconhecido apareceu no teto."
+  },
+  {
+   "id": "p11s1",
+   "cena": 1,
+   "par": 11,
+   "inicio": 89.05,
+   "fim": 92.72,
+   "texto": "Seus pais não entenderam o que estava acontecendo."
+  },
+  {
+   "id": "p12s1",
+   "cena": 1,
+   "par": 12,
+   "inicio": 93.47,
+   "fim": 97.14,
+   "texto": "Eles apenas sabiam que aquela criança era diferente."
+  },
+  {
+   "id": "p13s1",
+   "cena": 2,
+   "par": 13,
+   "inicio": 98.94,
+   "fim": 100.84,
+   "texto": "Dezesseis anos se passaram."
+  },
+  {
+   "id": "p14s1",
+   "cena": 2,
+   "par": 14,
+   "inicio": 101.59,
+   "fim": 103.93,
+   "texto": "O garoto se chamava Kael."
+  },
+  {
+   "id": "p15s1",
+   "cena": 2,
+   "par": 15,
+   "inicio": 104.68,
+   "fim": 110.18,
+   "texto": "Ele vivia uma vida simples, ajudando seus pais e trabalhando no vilarejo."
+  },
+  {
+   "id": "p15s2",
+   "cena": 2,
+   "par": 15,
+   "inicio": 110.56,
+   "fim": 117.41,
+   "texto": "Enquanto outros jovens aprendiam a controlar pequenos feitiços, Kael não conseguia sequer produzir uma faísca."
+  },
+  {
+   "id": "p16s1",
+   "cena": 2,
+   "par": 16,
+   "inicio": 118.16,
+   "fim": 124.55,
+   "texto": "Naquele reino, possuir magia era considerado uma das maiores bênçãos que alguém poderia receber."
+  },
+  {
+   "id": "p17s1",
+   "cena": 2,
+   "par": 17,
+   "inicio": 125.3,
+   "fim": 135.31,
+   "texto": "Existiam pessoas capazes de controlar o fogo, outras dominavam a água, algumas conseguiam curar ferimentos e os mais talentosos manipulavam o vento."
+  },
+  {
+   "id": "p18s1",
+   "cena": 2,
+   "par": 18,
+   "inicio": 136.06,
+   "fim": 139.41,
+   "texto": "Kael, entretanto, parecia não possuir absolutamente nada."
+  },
+  {
+   "id": "p19s1",
+   "cena": 3,
+   "par": 19,
+   "inicio": 141.21,
+   "fim": 148.49,
+   "texto": "Tudo mudou durante a cerimônia de classificação mágica, realizada uma vez por ano no grande castelo."
+  },
+  {
+   "id": "p20s1",
+   "cena": 3,
+   "par": 20,
+   "inicio": 149.24,
+   "fim": 154.25,
+   "texto": "Jovens de todas as regiões eram reunidos diante de cristais encantados."
+  },
+  {
+   "id": "p20s2",
+   "cena": 3,
+   "par": 20,
+   "inicio": 154.63,
+   "fim": 158.74,
+   "texto": "Bastava tocar um deles para revelar sua afinidade mágica."
+  },
+  {
+   "id": "p21s1",
+   "cena": 3,
+   "par": 21,
+   "inicio": 159.49,
+   "fim": 163.23,
+   "texto": "Quando chegou a vez de Kael, nada aconteceu."
+  },
+  {
+   "id": "p22s1",
+   "cena": 3,
+   "par": 22,
+   "inicio": 163.98,
+   "fim": 166.32,
+   "texto": "O cristal permaneceu completamente apagado."
+  },
+  {
+   "id": "p23s1",
+   "cena": 3,
+   "par": 23,
+   "inicio": 167.07,
+   "fim": 169.41,
+   "texto": "Algumas pessoas começaram a rir."
+  },
+  {
+   "id": "p23s2",
+   "cena": 3,
+   "par": 23,
+   "inicio": 169.79,
+   "fim": 174.79,
+   "texto": "Outras disseram que ele era apenas mais um garoto sem talento."
+  },
+  {
+   "id": "p24s1",
+   "cena": 3,
+   "par": 24,
+   "inicio": 175.54,
+   "fim": 179.33,
+   "texto": "Mas, segundos depois, o chão começou a tremer."
+  },
+  {
+   "id": "p25s1",
+   "cena": 3,
+   "par": 25,
+   "inicio": 180.08,
+   "fim": 182.87,
+   "texto": "Uma pequena rachadura apareceu no cristal."
+  },
+  {
+   "id": "p26s1",
+   "cena": 3,
+   "par": 26,
+   "inicio": 183.62,
+   "fim": 184.63,
+   "texto": "Depois outra."
+  },
+  {
+   "id": "p27s1",
+   "cena": 3,
+   "par": 27,
+   "inicio": 185.38,
+   "fim": 190.38,
+   "texto": "Até que uma explosão de energia roxa tomou conta do salão."
+  },
+  {
+   "id": "p28s1",
+   "cena": 3,
+   "par": 28,
+   "inicio": 191.13,
+   "fim": 199.3,
+   "texto": "As janelas se partiram, os guardas foram derrubados e todos os cristais começaram a brilhar ao mesmo tempo."
+  },
+  {
+   "id": "p29s1",
+   "cena": 3,
+   "par": 29,
+   "inicio": 200.05,
+   "fim": 205.18,
+   "texto": "O responsável pela cerimônia, um antigo feiticeiro chamado Edric, ficou imóvel."
+  },
+  {
+   "id": "p30s1",
+   "cena": 3,
+   "par": 30,
+   "inicio": 205.93,
+   "fim": 207.82,
+   "texto": "Ele conhecia aquele símbolo."
+  },
+  {
+   "id": "p31s1",
+   "cena": 3,
+   "par": 31,
+   "inicio": 208.57,
+   "fim": 214.91,
+   "texto": "Era o mesmo que havia sido encontrado nos registros proibidos de mil anos atrás."
+  },
+  {
+   "id": "p32s1",
+   "cena": 4,
+   "par": 32,
+   "inicio": 216.71,
+   "fim": 223.55,
+   "texto": "Sem perder tempo, Edric retirou Kael do salão e o levou para uma sala escondida."
+  },
+  {
+   "id": "p33s1",
+   "cena": 4,
+   "par": 33,
+   "inicio": 224.3,
+   "fim": 228.92,
+   "texto": "Lá, revelou algo que mudaria completamente a vida do garoto."
+  },
+  {
+   "id": "p34s1",
+   "cena": 4,
+   "par": 34,
+   "inicio": 229.67,
+   "fim": 232.9,
+   "texto": "Ele não era incapaz de utilizar magia."
+  },
+  {
+   "id": "p35s1",
+   "cena": 4,
+   "par": 35,
+   "inicio": 233.65,
+   "fim": 240.49,
+   "texto": "Na verdade, possuía uma das formas mais raras e perigosas de poder que já existiram."
+  },
+  {
+   "id": "p36s1",
+   "cena": 4,
+   "par": 36,
+   "inicio": 241.24,
+   "fim": 242.69,
+   "texto": "A magia proibida."
+  },
+  {
+   "id": "p37s1",
+   "cena": 4,
+   "par": 37,
+   "inicio": 243.44,
+   "fim": 244.9,
+   "texto": "Kael ficou confuso."
+  },
+  {
+   "id": "p37s2",
+   "cena": 4,
+   "par": 37,
+   "inicio": 245.28,
+   "fim": 249.84,
+   "texto": "Não entendia por que algo tão extraordinário precisava ser escondido."
+  },
+  {
+   "id": "p38s1",
+   "cena": 4,
+   "par": 38,
+   "inicio": 250.59,
+   "fim": 255.59,
+   "texto": "Edric explicou que aquela energia era diferente de todas as outras."
+  },
+  {
+   "id": "p39s1",
+   "cena": 4,
+   "par": 39,
+   "inicio": 256.34,
+   "fim": 260.01,
+   "texto": "Ela não obedecia às regras naturais da magia."
+  },
+  {
+   "id": "p39s2",
+   "cena": 4,
+   "par": 39,
+   "inicio": 260.39,
+   "fim": 267.68,
+   "texto": "Conseguia absorver feitiços, modificar suas propriedades e transformar o poder dos inimigos em sua própria força."
+  },
+  {
+   "id": "p40s1",
+   "cena": 4,
+   "par": 40,
+   "inicio": 268.43,
+   "fim": 270.32,
+   "texto": "Mas existia um problema."
+  },
+  {
+   "id": "p41s1",
+   "cena": 4,
+   "par": 41,
+   "inicio": 271.07,
+   "fim": 276.58,
+   "texto": "Quanto mais Kael utilizava aquela habilidade, mais difícil ficava controlar suas emoções."
+  },
+  {
+   "id": "p42s1",
+   "cena": 4,
+   "par": 42,
+   "inicio": 277.33,
+   "fim": 281.45,
+   "texto": "O garoto decidiu aprender a dominar o próprio poder."
+  },
+  {
+   "id": "p43s1",
+   "cena": 4,
+   "par": 43,
+   "inicio": 282.2,
+   "fim": 286.38,
+   "texto": "Durante semanas, treinou em uma floresta distante do reino."
+  },
+  {
+   "id": "p44s1",
+   "cena": 4,
+   "par": 44,
+   "inicio": 287.13,
+   "fim": 290.41,
+   "texto": "No início, conseguia apenas movimentar pequenas pedras."
+  },
+  {
+   "id": "p44s2",
+   "cena": 4,
+   "par": 44,
+   "inicio": 290.79,
+   "fim": 295.86,
+   "texto": "Depois, começou a levantar árvores inteiras e criar barreiras de energia."
+  },
+  {
+   "id": "p45s1",
+   "cena": 4,
+   "par": 45,
+   "inicio": 296.61,
+   "fim": 301.73,
+   "texto": "Mas, sempre que sentia raiva ou medo, a magia reagia violentamente."
+  },
+  {
+   "id": "p46s1",
+   "cena": 4,
+   "par": 46,
+   "inicio": 302.48,
+   "fim": 309.26,
+   "texto": "Edric percebeu que o garoto precisava aprender algo muito mais importante do que lançar feitiços."
+  },
+  {
+   "id": "p47s1",
+   "cena": 4,
+   "par": 47,
+   "inicio": 310.01,
+   "fim": 313.24,
+   "texto": "Precisava aprender a controlar a si mesmo."
+  },
+  {
+   "id": "p48s1",
+   "cena": 5,
+   "par": 48,
+   "inicio": 315.04,
+   "fim": 319.22,
+   "texto": "Entretanto, o segredo não permaneceu escondido por muito tempo."
+  },
+  {
+   "id": "p49s1",
+   "cena": 5,
+   "par": 49,
+   "inicio": 319.97,
+   "fim": 329.98,
+   "texto": "O príncipe Aldran, herdeiro do trono e um dos maiores usuários de magia de fogo do reino, descobriu a existência de Kael."
+  },
+  {
+   "id": "p50s1",
+   "cena": 5,
+   "par": 50,
+   "inicio": 330.73,
+   "fim": 334.01,
+   "texto": "Para ele, aquele garoto representava uma ameaça."
+  },
+  {
+   "id": "p51s1",
+   "cena": 5,
+   "par": 51,
+   "inicio": 334.76,
+   "fim": 341.61,
+   "texto": "Se a magia proibida realmente havia retornado, o reino poderia entrar em uma nova guerra."
+  },
+  {
+   "id": "p52s1",
+   "cena": 5,
+   "par": 52,
+   "inicio": 342.36,
+   "fim": 346.03,
+   "texto": "Aldran decidiu capturá-lo antes que fosse tarde demais."
+  },
+  {
+   "id": "p53s1",
+   "cena": 5,
+   "par": 53,
+   "inicio": 346.78,
+   "fim": 350.07,
+   "texto": "Naquela mesma noite, soldados invadiram o vilarejo."
+  },
+  {
+   "id": "p54s1",
+   "cena": 5,
+   "par": 54,
+   "inicio": 350.82,
+   "fim": 357.66,
+   "texto": "Casas foram incendiadas, moradores fugiram pelas ruas e os guardas começaram a procurar o garoto."
+  },
+  {
+   "id": "p55s1",
+   "cena": 5,
+   "par": 55,
+   "inicio": 358.41,
+   "fim": 364.36,
+   "texto": "Kael tentou escapar, mas acabou encontrando o próprio príncipe no centro da praça."
+  },
+  {
+   "id": "p56s1",
+   "cena": 5,
+   "par": 56,
+   "inicio": 365.11,
+   "fim": 370.11,
+   "texto": "Aldran ergueu as mãos e criou uma enorme esfera de fogo."
+  },
+  {
+   "id": "p57s1",
+   "cena": 5,
+   "par": 57,
+   "inicio": 370.86,
+   "fim": 375.42,
+   "texto": "O ataque foi tão poderoso que iluminou toda a região."
+  },
+  {
+   "id": "p58s1",
+   "cena": 5,
+   "par": 58,
+   "inicio": 376.17,
+   "fim": 381.68,
+   "texto": "Kael tentou se defender, mas não conseguiu conjurar nenhum feitiço a tempo."
+  },
+  {
+   "id": "p59s1",
+   "cena": 5,
+   "par": 59,
+   "inicio": 382.43,
+   "fim": 387.94,
+   "texto": "Quando a explosão estava prestes a atingi-lo, alguma coisa despertou dentro dele."
+  },
+  {
+   "id": "p60s1",
+   "cena": 6,
+   "par": 60,
+   "inicio": 389.74,
+   "fim": 392.08,
+   "texto": "Seus olhos ficaram completamente roxos."
+  },
+  {
+   "id": "p61s1",
+   "cena": 6,
+   "par": 61,
+   "inicio": 392.83,
+   "fim": 400.06,
+   "texto": "Marcas brilhantes apareceram em seus braços e o fogo do príncipe começou a desaparecer no ar."
+  },
+  {
+   "id": "p62s1",
+   "cena": 6,
+   "par": 62,
+   "inicio": 400.81,
+   "fim": 404.98,
+   "texto": "Em poucos segundos, toda aquela energia havia sido absorvida."
+  },
+  {
+   "id": "p63s1",
+   "cena": 6,
+   "par": 63,
+   "inicio": 405.73,
+   "fim": 407.63,
+   "texto": "Kael levantou a mão."
+  },
+  {
+   "id": "p64s1",
+   "cena": 6,
+   "par": 64,
+   "inicio": 408.38,
+   "fim": 416.11,
+   "texto": "Uma onda de magia roxa atravessou a praça, destruindo o chão e lançando os soldados para longe."
+  },
+  {
+   "id": "p65s1",
+   "cena": 6,
+   "par": 65,
+   "inicio": 416.86,
+   "fim": 418.75,
+   "texto": "Todos ficaram em silêncio."
+  },
+  {
+   "id": "p66s1",
+   "cena": 6,
+   "par": 66,
+   "inicio": 419.5,
+   "fim": 424.51,
+   "texto": "O garoto finalmente havia descoberto o verdadeiro alcance de seu poder."
+  },
+  {
+   "id": "p67s1",
+   "cena": 6,
+   "par": 67,
+   "inicio": 425.26,
+   "fim": 427.15,
+   "texto": "Mas não conseguia controlá-lo."
+  },
+  {
+   "id": "p68s1",
+   "cena": 6,
+   "par": 68,
+   "inicio": 427.9,
+   "fim": 430.24,
+   "texto": "As pedras começaram a flutuar."
+  },
+  {
+   "id": "p68s2",
+   "cena": 6,
+   "par": 68,
+   "inicio": 430.62,
+   "fim": 437.41,
+   "texto": "As construções tremiam e uma enorme concentração de energia crescia ao redor de seu corpo."
+  },
+  {
+   "id": "p69s1",
+   "cena": 6,
+   "par": 69,
+   "inicio": 438.16,
+   "fim": 441.89,
+   "texto": "Se aquilo continuasse, o vilarejo inteiro seria destruído."
+  },
+  {
+   "id": "p70s1",
+   "cena": 6,
+   "par": 70,
+   "inicio": 442.64,
+   "fim": 448.97,
+   "texto": "Edric correu até ele e utilizou toda a sua magia para conter a explosão."
+  },
+  {
+   "id": "p71s1",
+   "cena": 6,
+   "par": 71,
+   "inicio": 449.72,
+   "fim": 454.34,
+   "texto": "Depois de muito esforço, conseguiu fazer Kael recuperar a consciência."
+  },
+  {
+   "id": "p72s1",
+   "cena": 6,
+   "par": 72,
+   "inicio": 455.09,
+   "fim": 459.72,
+   "texto": "O garoto caiu de joelhos, olhando para as próprias mãos."
+  },
+  {
+   "id": "p73s1",
+   "cena": 6,
+   "par": 73,
+   "inicio": 460.47,
+   "fim": 466.42,
+   "texto": "Ele havia salvado a si mesmo, mas quase destruiu tudo ao seu redor."
+  },
+  {
+   "id": "p74s1",
+   "cena": 7,
+   "par": 74,
+   "inicio": 468.22,
+   "fim": 472.78,
+   "texto": "Foi então que Edric revelou a verdadeira história daquela magia."
+  },
+  {
+   "id": "p75s1",
+   "cena": 7,
+   "par": 75,
+   "inicio": 473.53,
+   "fim": 478.15,
+   "texto": "Mil anos atrás, seu primeiro usuário não era um vilão."
+  },
+  {
+   "id": "p76s1",
+   "cena": 7,
+   "par": 76,
+   "inicio": 478.9,
+   "fim": 484.35,
+   "texto": "Era um feiticeiro que tentou acabar com todas as guerras do mundo."
+  },
+  {
+   "id": "p77s1",
+   "cena": 7,
+   "par": 77,
+   "inicio": 485.1,
+   "fim": 490.67,
+   "texto": "Ele acreditava que, se possuísse poder suficiente, conseguiria proteger todas as pessoas."
+  },
+  {
+   "id": "p78s1",
+   "cena": 7,
+   "par": 78,
+   "inicio": 491.42,
+   "fim": 496.54,
+   "texto": "Mas, ao tentar controlar tudo, acabou destruindo aquilo que desejava salvar."
+  },
+  {
+   "id": "p79s1",
+   "cena": 7,
+   "par": 79,
+   "inicio": 497.29,
+   "fim": 500.96,
+   "texto": "A magia não era necessariamente boa ou má."
+  },
+  {
+   "id": "p80s1",
+   "cena": 7,
+   "par": 80,
+   "inicio": 501.71,
+   "fim": 506.72,
+   "texto": "Ela apenas amplificava aquilo que existia dentro de quem a utilizava."
+  },
+  {
+   "id": "p81s1",
+   "cena": 7,
+   "par": 81,
+   "inicio": 507.47,
+   "fim": 514.31,
+   "texto": "E agora, aquela mesma força estava nas mãos de um garoto de apenas dezesseis anos."
+  },
+  {
+   "id": "p82s1",
+   "cena": 7,
+   "par": 82,
+   "inicio": 515.06,
+   "fim": 519.17,
+   "texto": "Kael entendeu que não poderia simplesmente abandonar aquele poder."
+  },
+  {
+   "id": "p83s1",
+   "cena": 7,
+   "par": 83,
+   "inicio": 519.92,
+   "fim": 525.43,
+   "texto": "Se não aprendesse a controlá-lo, outras pessoas poderiam sofrer por sua causa."
+  },
+  {
+   "id": "p84s1",
+   "cena": 8,
+   "par": 84,
+   "inicio": 527.23,
+   "fim": 530.52,
+   "texto": "Na manhã seguinte, decidiu deixar o vilarejo."
+  },
+  {
+   "id": "p85s1",
+   "cena": 8,
+   "par": 85,
+   "inicio": 531.27,
+   "fim": 541.22,
+   "texto": "Edric o acompanharia em uma jornada até as antigas ruínas dos primeiros feiticeiros, onde talvez existissem respostas sobre a origem daquela magia."
+  },
+  {
+   "id": "p86s1",
+   "cena": 8,
+   "par": 86,
+   "inicio": 541.97,
+   "fim": 547.03,
+   "texto": "Antes de partir, Kael olhou uma última vez para sua casa."
+  },
+  {
+   "id": "p87s1",
+   "cena": 8,
+   "par": 87,
+   "inicio": 547.78,
+   "fim": 551.46,
+   "texto": "Ele não sabia o que encontraria pelo caminho."
+  },
+  {
+   "id": "p88s1",
+   "cena": 8,
+   "par": 88,
+   "inicio": 552.21,
+   "fim": 558.99,
+   "texto": "Não sabia se conseguiria dominar aquele poder ou se acabaria repetindo os erros do passado."
+  },
+  {
+   "id": "p89s1",
+   "cena": 8,
+   "par": 89,
+   "inicio": 559.74,
+   "fim": 562.08,
+   "texto": "Mas uma coisa era certa."
+  },
+  {
+   "id": "p90s1",
+   "cena": 8,
+   "par": 90,
+   "inicio": 562.83,
+   "fim": 571.38,
+   "texto": "O garoto que todos consideravam incapaz de fazer magia agora carregava o poder mais temido de toda a história."
+  },
+  {
+   "id": "p91s1",
+   "cena": 8,
+   "par": 91,
+   "inicio": 572.13,
+   "fim": 582.71,
+   "texto": "E, enquanto ele caminhava em direção às montanhas, muito longe dali, em um castelo esquecido, alguém observava o símbolo roxo brilhando no céu."
+  },
+  {
+   "id": "p92s1",
+   "cena": 8,
+   "par": 92,
+   "inicio": 583.46,
+   "fim": 587.57,
+   "texto": "Aquela pessoa esperava por seu retorno havia mil anos."
+  },
+  {
+   "id": "p93s1",
+   "cena": 8,
+   "par": 93,
+   "inicio": 588.32,
+   "fim": 592.5,
+   "texto": "E finalmente, o herdeiro da magia proibida havia despertado."
+  }
+ ]
+}
