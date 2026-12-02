@@ -1,0 +1,146 @@
+{
+ "titulo": "O pior momento do corredor",
+ "duracao": 56.7,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 0.4,
+   "fim": 8.35,
+   "texto": "Mano, eu não sei quem inventou essa porra, mas não existe situação mais constrangedora do que tentar passar por alguém no corredor e os dois irem para o mesmo lado."
+  },
+  {
+   "id": "1b",
+   "cena": 1,
+   "inicio": 8.49,
+   "fim": 11.71,
+   "texto": "Eu tava andando tranquilamente quando apareceu um sujeito vindo na direção contrária."
+  },
+  {
+   "id": "2a",
+   "cena": 2,
+   "inicio": 11.99,
+   "fim": 13.13,
+   "texto": "Fui para a direita."
+  },
+  {
+   "id": "2b",
+   "cena": 2,
+   "inicio": 13.27,
+   "fim": 14.41,
+   "texto": "O desgraçado também foi."
+  },
+  {
+   "id": "2c",
+   "cena": 2,
+   "inicio": 14.55,
+   "fim": 15.69,
+   "texto": "Fui para a esquerda."
+  },
+  {
+   "id": "2d",
+   "cena": 2,
+   "inicio": 15.83,
+   "fim": 16.65,
+   "texto": "Ele também!"
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 16.93,
+   "fim": 18.06,
+   "texto": "Voltei para a direita."
+  },
+  {
+   "id": "3b",
+   "cena": 3,
+   "inicio": 18.6,
+   "fim": 20.98,
+   "texto": "O FILHO DA PUTA ME ACOMPANHOU DE NOVO!"
+  },
+  {
+   "id": "3c",
+   "cena": 3,
+   "inicio": 21.12,
+   "fim": 24.05,
+   "texto": "Irmão, parecia que a gente tava dançando valsa sem música!"
+  },
+  {
+   "id": "3d",
+   "cena": 3,
+   "inicio": 24.19,
+   "fim": 29.25,
+   "texto": "Na quarta tentativa, eu já tava olhando pra cara dele com vontade de perguntar se ele queria casar comigo."
+  },
+  {
+   "id": "3e",
+   "cena": 3,
+   "inicio": 29.39,
+   "fim": 32.35,
+   "texto": "E o pior é que nenhum dos dois falava absolutamente nada."
+  },
+  {
+   "id": "3f",
+   "cena": 3,
+   "inicio": 32.49,
+   "fim": 36.49,
+   "texto": "Só ficávamos fazendo aquela coreografia de dois idiotas tentando atravessar um corredor de três metros."
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 36.77,
+   "fim": 38.69,
+   "texto": "Até que eu resolvi parar e falar:"
+  },
+  {
+   "id": "4b",
+   "cena": 4,
+   "inicio": 38.98,
+   "fim": 40.09,
+   "texto": "\"Vai você, porra!\""
+  },
+  {
+   "id": "4c",
+   "cena": 4,
+   "inicio": 40.23,
+   "fim": 41.36,
+   "texto": "E o infeliz respondeu:"
+  },
+  {
+   "id": "4d",
+   "cena": 4,
+   "inicio": 41.5,
+   "fim": 42.87,
+   "texto": "\"Não, pode ir você!\""
+  },
+  {
+   "id": "4e",
+   "cena": 4,
+   "inicio": 43.46,
+   "fim": 44.83,
+   "texto": "CARALHO! ENTÃO VAI, DESGRAÇA!"
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 45.11,
+   "fim": 46.28,
+   "texto": "No final, eu passei."
+  },
+  {
+   "id": "5b",
+   "cena": 5,
+   "inicio": 46.42,
+   "fim": 49.38,
+   "texto": "Mas saí daquela situação com menos dignidade do que quando entrei."
+  },
+  {
+   "id": "5c",
+   "cena": 5,
+   "inicio": 49.82,
+   "fim": 54.13,
+   "texto": "E até hoje, quando vejo alguém vindo na minha direção, eu já considero atravessar a parede."
+  }
+ ]
+}
