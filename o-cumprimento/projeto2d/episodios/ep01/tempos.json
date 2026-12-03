@@ -1,0 +1,132 @@
+{
+ "titulo": "O cumprimento",
+ "duracao": 57.27,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 0.4,
+   "fim": 4.73,
+   "texto": "Sabe quando você encontra uma pessoa conhecida na rua, mas nenhum dos dois quer cumprimentar?"
+  },
+  {
+   "id": "2a",
+   "cena": 1,
+   "inicio": 5.18,
+   "fim": 7.18,
+   "texto": "Você vê o desgraçado de longe..."
+  },
+  {
+   "id": "2b",
+   "cena": 1,
+   "inicio": 7.33,
+   "fim": 8.4,
+   "texto": "ele te vê também."
+  },
+  {
+   "id": "2c",
+   "cena": 2,
+   "inicio": 8.85,
+   "fim": 10.98,
+   "texto": "Aí começa aquela atuação de filho da puta."
+  },
+  {
+   "id": "2d",
+   "cena": 2,
+   "inicio": 11.28,
+   "fim": 18.53,
+   "texto": "Você olha pro celular, finge que recebeu uma mensagem urgente, olha pro céu, pro chão, pra qualquer porra... menos pra cara da pessoa."
+  },
+  {
+   "id": "2e",
+   "cena": 2,
+   "inicio": 18.83,
+   "fim": 22.18,
+   "texto": "E o pior é que ela tá fazendo exatamente a mesma coisa!"
+  },
+  {
+   "id": "2f",
+   "cena": 2,
+   "inicio": 22.48,
+   "fim": 25.68,
+   "texto": "Vocês passam um pelo outro como dois agentes secretos numa missão confidencial."
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 26.13,
+   "fim": 28.27,
+   "texto": "Só que Deus não deixa ninguém em paz."
+  },
+  {
+   "id": "3b",
+   "cena": 3,
+   "inicio": 28.57,
+   "fim": 31.01,
+   "texto": "Cinco minutos depois, você entra no mercado..."
+  },
+  {
+   "id": "3c",
+   "cena": 3,
+   "inicio": 31.56,
+   "fim": 32.93,
+   "texto": "E QUEM TÁ LÁ?"
+  },
+  {
+   "id": "3d",
+   "cena": 3,
+   "inicio": 33.23,
+   "fim": 34.89,
+   "texto": "O MESMO FILHO DA PUTA!"
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 35.49,
+   "fim": 36.55,
+   "texto": "Agora não tem escapatória."
+  },
+  {
+   "id": "4b",
+   "cena": 4,
+   "inicio": 36.85,
+   "fim": 39.7,
+   "texto": "Vocês se olham, dão aquele sorriso completamente falso e soltam:"
+  },
+  {
+   "id": "4c",
+   "cena": 4,
+   "inicio": 40.0,
+   "fim": 41.63,
+   "texto": "\"Ôôô, quanto tempo!\""
+  },
+  {
+   "id": "4d",
+   "cena": 4,
+   "inicio": 41.98,
+   "fim": 44.44,
+   "texto": "IRMÃO, EU TE VI HÁ CINCO MINUTOS!"
+  },
+  {
+   "id": "4e",
+   "cena": 4,
+   "inicio": 44.79,
+   "fim": 48.44,
+   "texto": "E pra piorar, vocês ainda precisam fingir que estão felizes em se encontrar."
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 48.89,
+   "fim": 50.93,
+   "texto": "No final, você sai do mercado pensando:"
+  },
+  {
+   "id": "5b",
+   "cena": 5,
+   "inicio": 51.53,
+   "fim": 54.97,
+   "texto": "CARALHO... ERA MAIS FÁCIL TER DADO OI NA PRIMEIRA VEZ."
+  }
+ ]
+}
