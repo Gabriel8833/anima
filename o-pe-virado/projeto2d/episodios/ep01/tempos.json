@@ -1,0 +1,104 @@
+{
+ "titulo": "O pé virado",
+ "duracao": 60.44,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 0.4,
+   "fim": 4.31,
+   "texto": "Você está andando tranquilamente, vivendo sua vida, pensando em absolutamente nada..."
+  },
+  {
+   "id": "2a",
+   "cena": 2,
+   "inicio": 4.66,
+   "fim": 6.14,
+   "texto": "Até que, do nada,"
+  },
+  {
+   "id": "2b",
+   "cena": 2,
+   "inicio": 6.24,
+   "fim": 7.86,
+   "texto": "SEU PÉ VIRA UMA DESGRAÇA."
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 8.21,
+   "fim": 11.4,
+   "texto": "Você pisa em falso e seu corpo simplesmente esquece como funciona."
+  },
+  {
+   "id": "3b",
+   "cena": 3,
+   "inicio": 11.6,
+   "fim": 19.01,
+   "texto": "Uma perna vai pra um lado, o braço parece uma hélice de helicóptero e você começa a fazer uns movimentos que nem o Neymar faria."
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 19.46,
+   "fim": 22.17,
+   "texto": "E o pior não é nem quase cair..."
+  },
+  {
+   "id": "4b",
+   "cena": 4,
+   "inicio": 22.52,
+   "fim": 26.29,
+   "texto": "É quando você olha pros lados pra ver se alguém viu essa porra."
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 26.74,
+   "fim": 29.51,
+   "texto": "Aí você continua andando normalmente, fingindo que nada aconteceu."
+  },
+  {
+   "id": "6a",
+   "cena": 6,
+   "inicio": 29.81,
+   "fim": 36.8,
+   "texto": "Mas por dentro, seu coração está a 200 por hora, sua alma saiu do corpo e você está questionando todas as suas escolhas."
+  },
+  {
+   "id": "5b",
+   "cena": 5,
+   "inicio": 37.2,
+   "fim": 41.55,
+   "texto": "E tem aquele momento em que você dá mais três passos tortos só pra disfarçar."
+  },
+  {
+   "id": "5c",
+   "cena": 5,
+   "inicio": 41.85,
+   "fim": 44.73,
+   "texto": "Como se alguém fosse pensar: \"Nossa, que caminhada diferente!\""
+  },
+  {
+   "id": "5d",
+   "cena": 5,
+   "inicio": 45.08,
+   "fim": 48.64,
+   "texto": "IRMÃO, VOCÊ QUASE FOI DE BASE NO MEIO DA CALÇADA!"
+  },
+  {
+   "id": "7a",
+   "cena": 7,
+   "inicio": 49.14,
+   "fim": 53.34,
+   "texto": "E o mais humilhante é que, cinco minutos depois, você já esqueceu..."
+  },
+  {
+   "id": "7b",
+   "cena": 7,
+   "inicio": 53.64,
+   "fim": 58.44,
+   "texto": "Até pisar em falso de novo, porque aparentemente o chão tem alguma coisa pessoal contra você."
+  }
+ ]
+}
