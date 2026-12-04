@@ -1,0 +1,118 @@
+{
+ "titulo": "A última mensagem",
+ "duracao": 72.37,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 0.6,
+   "fim": 6.19,
+   "texto": "Lucas tinha apenas 19 anos quando passou seu primeiro Natal servindo no Exército, longe da família."
+  },
+  {
+   "id": "2a",
+   "cena": 2,
+   "inicio": 6.62,
+   "fim": 9.85,
+   "texto": "Naquela noite, recebeu uma mensagem de um número desconhecido:"
+  },
+  {
+   "id": "2b",
+   "cena": 2,
+   "inicio": 10.15,
+   "fim": 14.63,
+   "texto": "\"Feliz Natal, meu filho. Olhe para o céu. Estou com saudades.\""
+  },
+  {
+   "id": "2c",
+   "cena": 2,
+   "inicio": 15.01,
+   "fim": 19.06,
+   "texto": "Lucas reconheceu aquelas palavras. Era o jeito de seu pai escrever."
+  },
+  {
+   "id": "2d",
+   "cena": 2,
+   "inicio": 19.4,
+   "fim": 23.99,
+   "texto": "Mas havia algo estranho: fazia semanas que ele não conseguia falar com ele."
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 24.41,
+   "fim": 26.36,
+   "texto": "Dias depois, recebeu outra mensagem:"
+  },
+  {
+   "id": "3b",
+   "cena": 3,
+   "inicio": 26.61,
+   "fim": 29.8,
+   "texto": "\"Quando voltar, vamos consertar aquela bicicleta, como prometi.\""
+  },
+  {
+   "id": "3c",
+   "cena": 3,
+   "inicio": 30.14,
+   "fim": 33.15,
+   "texto": "Lucas sorriu, sem imaginar o que estava acontecendo."
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 33.58,
+   "fim": 38.38,
+   "texto": "Até que sua mãe ligou, chorando, e pediu que ele voltasse para casa."
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 38.81,
+   "fim": 43.11,
+   "texto": "Quando chegou, encontrou uma fotografia do pai ao lado de uma vela."
+  },
+  {
+   "id": "5b",
+   "cena": 5,
+   "inicio": 43.58,
+   "fim": 47.52,
+   "texto": "Foi então que descobriu: seu pai havia falecido antes do Natal."
+  },
+  {
+   "id": "5c",
+   "cena": 5,
+   "inicio": 47.91,
+   "fim": 51.71,
+   "texto": "As mensagens tinham sido programadas para chegar depois de sua partida."
+  },
+  {
+   "id": "6a",
+   "cena": 6,
+   "inicio": 52.13,
+   "fim": 54.4,
+   "texto": "E junto delas, havia uma carta:"
+  },
+  {
+   "id": "6b",
+   "cena": 6,
+   "inicio": 54.69,
+   "fim": 60.86,
+   "texto": "\"Meu filho, não se culpe por estar longe. Eu só queria que você continuasse vivendo seus sonhos.\""
+  },
+  {
+   "id": "6c",
+   "cena": 6,
+   "inicio": 61.28,
+   "fim": 63.47,
+   "texto": "Lucas abraçou a carta e chorou."
+  },
+  {
+   "id": "7a",
+   "cena": 7,
+   "inicio": 63.98,
+   "fim": 69.57,
+   "texto": "Naquele Natal, ele entendeu que algumas despedidas acontecem antes mesmo de sabermos que são as últimas."
+  }
+ ]
+}
