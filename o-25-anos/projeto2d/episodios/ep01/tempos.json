@@ -1,0 +1,90 @@
+{
+ "titulo": "25 anos",
+ "duracao": 65.41,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 0.6,
+   "fim": 4.92,
+   "texto": "Existe um medo que muita gente tem, mas quase ninguém admite..."
+  },
+  {
+   "id": "1b",
+   "cena": 1,
+   "inicio": 5.34,
+   "fim": 10.01,
+   "texto": "O medo de chegar aos 25 anos e perceber que não conquistou absolutamente nada."
+  },
+  {
+   "id": "1c",
+   "cena": 1,
+   "inicio": 10.48,
+   "fim": 17.33,
+   "texto": "Você tem 18, 19, 20 anos... e parece que o tempo está correndo mais rápido do que deveria."
+  },
+  {
+   "id": "2a",
+   "cena": 2,
+   "inicio": 17.75,
+   "fim": 22.8,
+   "texto": "Você olha para outras pessoas comprando carros, conquistando empregos, viajando, construindo famílias..."
+  },
+  {
+   "id": "2b",
+   "cena": 2,
+   "inicio": 23.14,
+   "fim": 27.62,
+   "texto": "E começa a se perguntar: \"O que eu estou fazendo da minha vida?\""
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 28.09,
+   "fim": 34.14,
+   "texto": "Você tenta estudar, trabalhar, juntar dinheiro, encontrar seu caminho... mas parece que nunca é suficiente."
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 34.61,
+   "fim": 41.28,
+   "texto": "E o pior é quando você deita na cama à noite e começa a pensar que está ficando para trás."
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 41.87,
+   "fim": 44.99,
+   "texto": "Mas existe algo que quase ninguém te conta..."
+  },
+  {
+   "id": "5b",
+   "cena": 5,
+   "inicio": 45.5,
+   "fim": 47.16,
+   "texto": "Talvez você não esteja atrasado."
+  },
+  {
+   "id": "5c",
+   "cena": 5,
+   "inicio": 47.55,
+   "fim": 52.88,
+   "texto": "Talvez esteja tentando viver uma vida inteira antes mesmo de terminar de descobrir quem você é."
+  },
+  {
+   "id": "6a",
+   "cena": 6,
+   "inicio": 53.39,
+   "fim": 58.39,
+   "texto": "E um dia você vai perceber que não precisava ter vencido tudo aos 25 anos."
+  },
+  {
+   "id": "6b",
+   "cena": 6,
+   "inicio": 58.81,
+   "fim": 62.81,
+   "texto": "Só precisava não ter desistido de si mesmo antes de chegar lá."
+  }
+ ]
+}
