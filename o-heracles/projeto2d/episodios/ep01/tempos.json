@@ -1,0 +1,118 @@
+{
+ "titulo": "Héracles",
+ "duracao": 65.32,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 0.6,
+   "fim": 4.33,
+   "texto": "Ele não nasceu como um deus. Nasceu como um homem…"
+  },
+  {
+   "id": "1b",
+   "cena": 1,
+   "inicio": 4.58,
+   "fim": 9.53,
+   "texto": "filho de Zeus com uma mortal, e por isso odiado pela rainha do Olimpo."
+  },
+  {
+   "id": "1c",
+   "cena": 1,
+   "inicio": 9.95,
+   "fim": 11.49,
+   "texto": "Seu nome era Héracles."
+  },
+  {
+   "id": "2a",
+   "cena": 2,
+   "inicio": 11.92,
+   "fim": 16.08,
+   "texto": "Hera, a esposa de Zeus, lançou sobre ele uma loucura terrível."
+  },
+  {
+   "id": "2b",
+   "cena": 2,
+   "inicio": 16.37,
+   "fim": 21.96,
+   "texto": "Sem saber o que fazia, Héracles tirou a vida da própria esposa e dos próprios filhos."
+  },
+  {
+   "id": "2c",
+   "cena": 2,
+   "inicio": 22.35,
+   "fim": 25.36,
+   "texto": "Quando a loucura passou, restou apenas a dor."
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 25.83,
+   "fim": 28.01,
+   "texto": "Mas sua história não terminou ali."
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 28.44,
+   "fim": 32.09,
+   "texto": "Para pagar pelo que fez, ele enfrentou doze trabalhos impossíveis."
+  },
+  {
+   "id": "4b",
+   "cena": 4,
+   "inicio": 32.39,
+   "fim": 35.4,
+   "texto": "Matou o Leão de Nemeia, de pele invulnerável;"
+  },
+  {
+   "id": "4c",
+   "cena": 4,
+   "inicio": 35.61,
+   "fim": 38.3,
+   "texto": "a Hidra de Lerna, de muitas cabeças;"
+  },
+  {
+   "id": "4d",
+   "cena": 4,
+   "inicio": 38.51,
+   "fim": 40.88,
+   "texto": "dominou Cérbero, o cão do submundo;"
+  },
+  {
+   "id": "4e",
+   "cena": 4,
+   "inicio": 41.09,
+   "fim": 45.86,
+   "texto": "e chegou a segurar o próprio céu nas costas no lugar do titã Atlas."
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 46.24,
+   "fim": 50.22,
+   "texto": "Ele venceu monstros, gigantes e tudo que ficou em seu caminho."
+  },
+  {
+   "id": "6a",
+   "cena": 6,
+   "inicio": 50.69,
+   "fim": 52.87,
+   "texto": "Mas existe uma ironia nessa história…"
+  },
+  {
+   "id": "6b",
+   "cena": 6,
+   "inicio": 53.3,
+   "fim": 57.09,
+   "texto": "Héracles passou a vida tentando se livrar da culpa que carregava."
+  },
+  {
+   "id": "6c",
+   "cena": 6,
+   "inicio": 57.43,
+   "fim": 62.52,
+   "texto": "E descobriu que vencer monstros era muito mais fácil do que perdoar a si mesmo."
+  }
+ ]
+}
