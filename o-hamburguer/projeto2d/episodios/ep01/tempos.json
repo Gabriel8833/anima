@@ -1,0 +1,111 @@
+{
+ "titulo": "Zero dignidade",
+ "duracao": 64.7,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 0.4,
+   "fim": 5.34,
+   "texto": "Sabe quando você tá andando pelo shopping, comendo tranquilamente, até que sua mão resolve simplesmente parar de funcionar?"
+  },
+  {
+   "id": "1b",
+   "cena": 1,
+   "inicio": 5.64,
+   "fim": 11.7,
+   "texto": "O cara tava lá, com seu hambúrguer numa mão e refrigerante na outra, andando todo feliz, sem preocupação nenhuma com a vida."
+  },
+  {
+   "id": "2a",
+   "cena": 2,
+   "inicio": 11.97,
+   "fim": 15.91,
+   "texto": "Até que, do nada, o hambúrguer escorrega e cai bem no meio do shopping."
+  },
+  {
+   "id": "2b",
+   "cena": 2,
+   "inicio": 16.15,
+   "fim": 18.95,
+   "texto": "E claro... cai com o molho virado pra baixo."
+  },
+  {
+   "id": "2c",
+   "cena": 2,
+   "inicio": 19.1,
+   "fim": 20.0,
+   "texto": "PUTA QUE PARIU!"
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 20.42,
+   "fim": 24.49,
+   "texto": "O cidadão fica parado olhando pro chão, sem acreditar na merda que acabou de acontecer."
+  },
+  {
+   "id": "3b",
+   "cena": 3,
+   "inicio": 24.73,
+   "fim": 27.68,
+   "texto": "Aí ele percebe que tem umas quinze pessoas olhando pra ele."
+  },
+  {
+   "id": "3c",
+   "cena": 3,
+   "inicio": 27.89,
+   "fim": 32.71,
+   "texto": "Uma criança começa a rir, um casal fica encarando e uma senhora ainda faz aquela cara de julgamento."
+  },
+  {
+   "id": "3d",
+   "cena": 3,
+   "inicio": 32.92,
+   "fim": 36.61,
+   "texto": "CARALHO, NÃO BASTA PERDER O LANCHE, AINDA TEM QUE PASSAR VERGONHA DE GRAÇA?"
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 36.91,
+   "fim": 41.73,
+   "texto": "O pior é que ele tenta disfarçar, dá uma risadinha e continua andando como se nada tivesse acontecido."
+  },
+  {
+   "id": "4b",
+   "cena": 4,
+   "inicio": 41.94,
+   "fim": 46.11,
+   "texto": "Mas por dentro tá pensando: \"VAI TOMAR NO CU, EU SÓ QUERIA COMER EM PAZ!\""
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 46.77,
+   "fim": 51.09,
+   "texto": "E quando finalmente consegue sair dali, percebe que o refrigerante também caiu e molhou o tênis."
+  },
+  {
+   "id": "5b",
+   "cena": 5,
+   "inicio": 51.27,
+   "fim": 53.72,
+   "texto": "PRONTO! FODEU! O DIA JÁ FOI PRO CARALHO!"
+  },
+  {
+   "id": "6a",
+   "cena": 6,
+   "inicio": 54.5,
+   "fim": 57.32,
+   "texto": "Trinta reais de hambúrguer, dez de refrigerante e zero dignidade."
+  },
+  {
+   "id": "6b",
+   "cena": 6,
+   "inicio": 57.68,
+   "fim": 61.7,
+   "texto": "E você? Já passou por uma vergonha dessas, ou ainda não teve esse privilégio?"
+  }
+ ]
+}
