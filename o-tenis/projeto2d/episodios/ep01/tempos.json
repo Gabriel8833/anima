@@ -1,0 +1,90 @@
+{
+ "titulo": "Tênis no fio",
+ "duracao": 59.93,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 0.6,
+   "fim": 6.23,
+   "texto": "Você já passou por uma rua e viu um par de tênis pendurado nos fios elétricos?"
+  },
+  {
+   "id": "1b",
+   "cena": 1,
+   "inicio": 6.62,
+   "fim": 9.58,
+   "texto": "Mas você sabe por que alguém faria isso?"
+  },
+  {
+   "id": "1c",
+   "cena": 1,
+   "inicio": 9.92,
+   "fim": 12.17,
+   "texto": "Existem várias teorias sobre esse costume."
+  },
+  {
+   "id": "2a",
+   "cena": 2,
+   "inicio": 12.55,
+   "fim": 17.14,
+   "texto": "Uma delas diz que os tênis eram usados por gangues para marcar território."
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 17.52,
+   "fim": 21.77,
+   "texto": "Outra teoria afirma que eles poderiam indicar lugares onde drogas eram vendidas."
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 22.2,
+   "fim": 25.01,
+   "texto": "Mas também existe uma explicação muito mais simples:"
+  },
+  {
+   "id": "4b",
+   "cena": 4,
+   "inicio": 25.22,
+   "fim": 31.99,
+   "texto": "algumas pessoas fazem isso por brincadeira, depois de perder uma aposta ou simplesmente para deixar uma marca no bairro."
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 32.41,
+   "fim": 37.51,
+   "texto": "Em alguns lugares, os tênis também são colocados em homenagem a alguém que morreu."
+  },
+  {
+   "id": "6a",
+   "cena": 6,
+   "inicio": 37.93,
+   "fim": 39.9,
+   "texto": "E sabe o mais curioso?"
+  },
+  {
+   "id": "6b",
+   "cena": 6,
+   "inicio": 40.2,
+   "fim": 44.96,
+   "texto": "Apesar de tantas histórias, não existe um significado universal comprovado para esses tênis."
+  },
+  {
+   "id": "6c",
+   "cena": 6,
+   "inicio": 45.3,
+   "fim": 52.32,
+   "texto": "Ou seja, aquele par que você viu pendurado pode esconder uma história… ou simplesmente ser resultado de uma brincadeira."
+  },
+  {
+   "id": "6d",
+   "cena": 6,
+   "inicio": 52.7,
+   "fim": 57.13,
+   "texto": "Da próxima vez que passar por um, você vai olhar duas vezes."
+  }
+ ]
+}
