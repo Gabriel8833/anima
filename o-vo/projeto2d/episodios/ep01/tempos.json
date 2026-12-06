@@ -1,0 +1,125 @@
+{
+ "titulo": "Vó",
+ "duracao": 66.03,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 0.4,
+   "fim": 4.64,
+   "texto": "Na casa da vó, você nunca está com fome... porque ela simplesmente não aceita isso!"
+  },
+  {
+   "id": "1b",
+   "cena": 1,
+   "inicio": 4.88,
+   "fim": 8.84,
+   "texto": "Você acabou de almoçar, está quase passando mal de tanto comer, mas ela aparece na cozinha:"
+  },
+  {
+   "id": "1c",
+   "cena": 1,
+   "inicio": 9.0,
+   "fim": 10.9,
+   "texto": "\"Meu filho, quer comer alguma coisa?\""
+  },
+  {
+   "id": "2a",
+   "cena": 2,
+   "inicio": 11.22,
+   "fim": 13.42,
+   "texto": "Você fala que não, que já está cheio."
+  },
+  {
+   "id": "2b",
+   "cena": 2,
+   "inicio": 13.58,
+   "fim": 15.38,
+   "texto": "Ela olha pra sua cara e pergunta:"
+  },
+  {
+   "id": "2c",
+   "cena": 2,
+   "inicio": 15.54,
+   "fim": 17.49,
+   "texto": "\"Mas você comeu pouco hoje, né?\""
+  },
+  {
+   "id": "2d",
+   "cena": 2,
+   "inicio": 17.73,
+   "fim": 18.96,
+   "texto": "Aí começa o interrogatório!"
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 19.28,
+   "fim": 24.73,
+   "texto": "Ela abre a geladeira, tira um pote que ninguém sabe há quantos dias está lá e fala: \"Olha, fiz especialmente pra você!\""
+  },
+  {
+   "id": "3b",
+   "cena": 3,
+   "inicio": 25.05,
+   "fim": 27.67,
+   "texto": "E se você diz que não quer, ela fica ofendida!"
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 27.99,
+   "fim": 35.44,
+   "texto": "Tem também aquele clássico: você vai embora e ela aparece com três sacolas de comida, um pote de feijão, bolo, frutas e alguma coisa que você nem sabe o que é."
+  },
+  {
+   "id": "4b",
+   "cena": 4,
+   "inicio": 35.6,
+   "fim": 37.44,
+   "texto": "E não adianta falar que não precisa!"
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 37.84,
+   "fim": 41.74,
+   "texto": "Na casa da vó, você sempre vai ser uma criança que precisa comer mais."
+  },
+  {
+   "id": "5b",
+   "cena": 5,
+   "inicio": 42.14,
+   "fim": 44.44,
+   "texto": "Mas sabe o que é mais bonito?"
+  },
+  {
+   "id": "6a",
+   "cena": 6,
+   "inicio": 44.84,
+   "fim": 52.89,
+   "texto": "Um dia você cresce, começa a ter sua própria rotina e percebe que aquelas comidas, aquelas perguntas e até aquela insistência eram o jeito dela de demonstrar amor."
+  },
+  {
+   "id": "6b",
+   "cena": 6,
+   "inicio": 53.21,
+   "fim": 56.8,
+   "texto": "Porque, para sua vó, não importa quantos anos você tenha..."
+  },
+  {
+   "id": "7a",
+   "cena": 7,
+   "inicio": 57.12,
+   "fim": 59.57,
+   "texto": "Você sempre vai ser o netinho dela."
+  },
+  {
+   "id": "7b",
+   "cena": 7,
+   "inicio": 60.05,
+   "fim": 62.83,
+   "texto": "Então aproveita enquanto ainda pode sentar naquela mesa."
+  }
+ ]
+}
