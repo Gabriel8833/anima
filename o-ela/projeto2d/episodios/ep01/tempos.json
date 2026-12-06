@@ -1,0 +1,76 @@
+{
+ "titulo": "Ela",
+ "duracao": 60.08,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 1.0,
+   "fim": 5.7,
+   "texto": "Ela tinha um jeito estranho de deixar qualquer lugar mais bonito."
+  },
+  {
+   "id": "1b",
+   "cena": 1,
+   "inicio": 6.5,
+   "fim": 8.97,
+   "texto": "Não precisava fazer nada especial."
+  },
+  {
+   "id": "1c",
+   "cena": 1,
+   "inicio": 9.47,
+   "fim": 15.48,
+   "texto": "Às vezes, só o jeito que ela sorria já era suficiente para mudar meu dia."
+  },
+  {
+   "id": "2a",
+   "cena": 2,
+   "inicio": 16.28,
+   "fim": 26.93,
+   "texto": "Eu gostava de observar seus pequenos detalhes: o jeito que mexia no cabelo, como ria das próprias piadas e como conseguia chamar minha atenção mesmo sem dizer uma palavra."
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 27.73,
+   "fim": 30.03,
+   "texto": "Ela não era perfeita."
+  },
+  {
+   "id": "3b",
+   "cena": 3,
+   "inicio": 30.53,
+   "fim": 34.73,
+   "texto": "Mas, de alguma forma, tudo nela parecia combinar comigo."
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 35.63,
+   "fim": 40.88,
+   "texto": "E eu poderia passar horas ao lado dela, falando sobre absolutamente nada."
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 41.78,
+   "fim": 47.28,
+   "texto": "Engraçado como algumas pessoas conseguem fazer você se sentir exatamente onde deveria estar."
+  },
+  {
+   "id": "6a",
+   "cena": 6,
+   "inicio": 48.18,
+   "fim": 53.43,
+   "texto": "E se alguém me perguntasse o que eu procurava em uma pessoa..."
+  },
+  {
+   "id": "6b",
+   "cena": 6,
+   "inicio": 54.03,
+   "fim": 56.58,
+   "texto": "Provavelmente, eu descreveria ela."
+  }
+ ]
+}
