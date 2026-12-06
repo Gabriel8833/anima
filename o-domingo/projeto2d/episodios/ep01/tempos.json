@@ -1,0 +1,104 @@
+{
+ "titulo": "Domingo à noite",
+ "duracao": 75.89,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 0.9,
+   "fim": 4.77,
+   "texto": "Existe uma sensação que só aparece no domingo à noite..."
+  },
+  {
+   "id": "2a",
+   "cena": 2,
+   "inicio": 5.29,
+   "fim": 9.23,
+   "texto": "Não sei explicar direito, mas parece que o mundo fica diferente."
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 9.75,
+   "fim": 16.25,
+   "texto": "A rua fica mais silenciosa, as casas começam a acender as luzes, o céu escurece e aquela sensação estranha aparece."
+  },
+  {
+   "id": "3b",
+   "cena": 3,
+   "inicio": 16.77,
+   "fim": 21.94,
+   "texto": "Você está tranquilo, talvez deitado na cama, olhando para o teto, ouvindo uma música..."
+  },
+  {
+   "id": "3c",
+   "cena": 3,
+   "inicio": 22.17,
+   "fim": 26.88,
+   "texto": "mas, ao mesmo tempo, sente um vazio que não sabe de onde vem."
+  },
+  {
+   "id": "3d",
+   "cena": 3,
+   "inicio": 27.33,
+   "fim": 31.05,
+   "texto": "É como se o domingo estivesse se despedindo de você."
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 31.65,
+   "fim": 37.63,
+   "texto": "Você lembra de coisas antigas, de pessoas que não vê mais, de momentos que gostaria de reviver."
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 38.16,
+   "fim": 41.94,
+   "texto": "E o mais estranho é que nem sempre isso é ruim."
+  },
+  {
+   "id": "5b",
+   "cena": 5,
+   "inicio": 42.32,
+   "fim": 46.26,
+   "texto": "Existe uma beleza nessa tristeza. Uma paz nesse silêncio."
+  },
+  {
+   "id": "6a",
+   "cena": 6,
+   "inicio": 46.86,
+   "fim": 52.23,
+   "texto": "Talvez seja porque o domingo à noite faz a gente perceber que o tempo está passando."
+  },
+  {
+   "id": "7a",
+   "cena": 7,
+   "inicio": 52.75,
+   "fim": 57.28,
+   "texto": "Amanhã começa tudo de novo. Os compromissos, as responsabilidades, a correria..."
+  },
+  {
+   "id": "8a",
+   "cena": 8,
+   "inicio": 57.88,
+   "fim": 62.39,
+   "texto": "Mas, por enquanto, é só você, seus pensamentos e essa noite."
+  },
+  {
+   "id": "8b",
+   "cena": 8,
+   "inicio": 62.84,
+   "fim": 67.42,
+   "texto": "E talvez seja por isso que o domingo à noite seja tão especial."
+  },
+  {
+   "id": "8c",
+   "cena": 8,
+   "inicio": 67.94,
+   "fim": 71.89,
+   "texto": "Porque, por algumas horas, até a solidão parece confortável."
+  }
+ ]
+}
