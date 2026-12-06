@@ -1,0 +1,139 @@
+{
+ "titulo": "Mãe",
+ "duracao": 79.82,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 0.4,
+   "fim": 2.27,
+   "texto": "Mãe é um negócio inexplicável, velho!"
+  },
+  {
+   "id": "1b",
+   "cena": 1,
+   "inicio": 2.57,
+   "fim": 4.89,
+   "texto": "Principalmente quando ela manda você pegar alguma coisa..."
+  },
+  {
+   "id": "1c",
+   "cena": 1,
+   "inicio": 5.19,
+   "fim": 10.05,
+   "texto": "Você procura na gaveta, olha em cima do armário, revira a casa inteira e fala: \"Mãe, não tem!\""
+  },
+  {
+   "id": "1d",
+   "cena": 1,
+   "inicio": 10.4,
+   "fim": 14.21,
+   "texto": "Aí ela aparece, coloca a mão exatamente onde você procurou e encontra em dois segundos."
+  },
+  {
+   "id": "1e",
+   "cena": 1,
+   "inicio": 14.46,
+   "fim": 16.8,
+   "texto": "E ainda solta: \"Você é cego, menino?\""
+  },
+  {
+   "id": "2a",
+   "cena": 2,
+   "inicio": 17.3,
+   "fim": 21.7,
+   "texto": "Mas o pior é quando sua mãe fala pra você não sair porque está com um pressentimento ruim."
+  },
+  {
+   "id": "2b",
+   "cena": 2,
+   "inicio": 22.0,
+   "fim": 26.62,
+   "texto": "Você vai mesmo assim... e, de alguma forma, acontece exatamente alguma coisa que ela tinha avisado."
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 27.12,
+   "fim": 31.05,
+   "texto": "E tem aquelas mães que sabem que você está mentindo só de olhar pra sua cara."
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 31.4,
+   "fim": 35.25,
+   "texto": "Que percebem quando você está triste, mesmo quando você diz que está tudo bem."
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 35.6,
+   "fim": 39.51,
+   "texto": "Que mandam levar uma blusa porque vai esfriar, mesmo com um sol de 40 graus."
+  },
+  {
+   "id": "6a",
+   "cena": 6,
+   "inicio": 39.86,
+   "fim": 44.38,
+   "texto": "Que perguntam se você já comeu umas cinco vezes, mesmo depois de você dizer que acabou de almoçar."
+  },
+  {
+   "id": "7a",
+   "cena": 7,
+   "inicio": 44.98,
+   "fim": 46.69,
+   "texto": "E sabe o mais incrível?"
+  },
+  {
+   "id": "7b",
+   "cena": 7,
+   "inicio": 47.09,
+   "fim": 50.42,
+   "texto": "Muitas mães fazem tudo isso enquanto carregam o mundo nas costas."
+  },
+  {
+   "id": "7c",
+   "cena": 7,
+   "inicio": 50.77,
+   "fim": 57.94,
+   "texto": "Principalmente aquelas que criaram seus filhos sozinhas, que foram mãe e pai, que trabalharam cansadas, esconderam as próprias lágrimas e nunca deixaram faltar amor."
+  },
+  {
+   "id": "7d",
+   "cena": 7,
+   "inicio": 58.44,
+   "fim": 61.21,
+   "texto": "A verdade é que mãe não tem superpoderes..."
+  },
+  {
+   "id": "7e",
+   "cena": 7,
+   "inicio": 61.51,
+   "fim": 64.3,
+   "texto": "Mas, se tivesse, a gente provavelmente nem perceberia."
+  },
+  {
+   "id": "7f",
+   "cena": 7,
+   "inicio": 64.6,
+   "fim": 67.22,
+   "texto": "Porque ela sempre fez parecer que era fácil."
+  },
+  {
+   "id": "8a",
+   "cena": 8,
+   "inicio": 67.82,
+   "fim": 71.71,
+   "texto": "Então, se você ainda pode, dê um abraço na sua mãe."
+  },
+  {
+   "id": "8b",
+   "cena": 8,
+   "inicio": 72.11,
+   "fim": 76.82,
+   "texto": "Porque por trás de todas aquelas broncas, existe um amor que não se explica."
+  }
+ ]
+}

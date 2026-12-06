@@ -1,0 +1,544 @@
+// Elenco original de "Por que olhamos para cima quando tentamos lembrar?"
+// RAFA (protagonista, ~20 anos): cabelo castanho-escuro com topete, camiseta azul, calça escura, tênis branco, olhos grandes.
+import { TAU, clamp, lerp, mix } from '../motor/base.js';
+import { OUT, shape, circle, ellipse, poly, line, rrect, glow } from '../motor/desenho.js';
+import { Personagem, ARM } from '../motor/personagem.js';
+
+// Personagem com olhos grandes (esclera + íris + pupila que se move), pálpebras e sobrancelhas independentes.
+export class Cartoon extends Personagem {
+  reset() {
+    super.reset();
+    Object.assign(this, { sob: [0, 0], sobA: [0, 0], palp: 0, aperta: 0, pupila: 1, blush: 0.22, rostoX: 0, rostoY: 0, frente: [false, false], olhoTam: 1, veia: 0, sorrisoW: 1, tremeSorriso: 0, vermelho: 0, mareja: 0 });
+    return this;
+  }
+  // cinemática inversa do braço: leva a mão até (x, y) em coordenadas locais do corpo (pés em 0,0; cabeça em 0,-300)
+  ik(side, tx, ty, dentro = false) {
+    const S = [side * 46, -212];
+    const X = (tx - S[0]) * side, Y = ty - S[1];
+    const U = ARM.up, Lw = ARM.low, d = clamp(Math.hypot(X, Y), 6, U + Lw - 1.5);
+    const phi = Math.atan2(X, Y);
+    const al = Math.acos(clamp((U * U + d * d - Lw * Lw) / (2 * U * d), -1, 1));
+    const op = [phi + al, phi - al].sort((p, q) => Math.sin(q) - Math.sin(p));
+    const a = dentro ? op[1] : op[0];
+    const Ex = Math.sin(a) * U, Ey = Math.cos(a) * U, Tx = Math.sin(phi) * d, Ty = Math.cos(phi) * d;
+    const a2 = Math.atan2(Tx - Ex, Ty - Ey);
+    const o = { a, b: a - a2 };
+    if (side < 0) this.bracoE = o; else this.bracoD = o;
+    return this;
+  }
+  // posição de um olho no mundo (para a câmera mergulhar nele)
+  olhoMundo(side = 1) { return this.toWorld(side * 28 + this.rostoX, -300 - 8 + this.headY + this.rostoY); }
+  rosto(c, t) {
+    const d = this.d, [lx, ly] = this.olhar, e = this.exp, k = this.olhoTam;
+    const fx = lx * 7 + this.rostoX, fy = ly * 6 + this.rostoY;
+    if (this.blush > 0) { c.save(); c.globalAlpha *= this.blush; c.fillStyle = '#ff8f9a'; for (const s of [-1, 1]) { c.beginPath(); c.ellipse(s * 46 + fx * 0.7, 22 + fy, 14, 8, 0, 0, TAU); c.fill(); } c.restore(); }
+    for (const s of [-1, 1]) {
+      const i = s < 0 ? 0 : 1, x = s * 28 + fx, y = -8 + fy, rx = 21 * k, ry = 25 * k;
+      if (this.piscar > 0.5 || e === 'fechado') { shape(c, c => { c.moveTo(x - 17, y + 2); c.quadraticCurveTo(x, y + 12, x + 17, y + 2); }, null, { lw: 5 }); continue; }
+      if (e === 'feliz') { shape(c, c => { c.moveTo(x - 16, y + 6); c.quadraticCurveTo(x, y - 14, x + 16, y + 6); }, null, { lw: 6 }); continue; }
+      ellipse(c, x, y, rx, ry, '#ffffff', { lw: 4.5 });
+      c.save(); c.beginPath(); c.ellipse(x, y, rx - 2, ry - 2, 0, 0, TAU); c.clip();
+      const px = x + lx * 11 * k, py = y + ly * 13 * k, ir = 12.5 * k;
+      circle(c, px, py, ir, d.olhos || '#6a4428', { stroke: null });
+      circle(c, px, py, 6.5 * k * this.pupila, '#140c10', { stroke: null });
+      circle(c, px + 4 * k, py - 5 * k, 3.6 * k, '#ffffff', { stroke: null });
+      const pal = clamp(this.palp), ap = clamp(this.aperta);
+      c.fillStyle = d.pele;
+      const yTop = y - ry + 2 * ry * pal * 0.92, yBot = y + ry - 2 * ry * ap * 0.42;
+      if (pal > 0.01) c.fillRect(x - rx - 3, y - ry - 3, 2 * rx + 6, yTop - (y - ry - 3));
+      if (ap > 0.01) c.fillRect(x - rx - 3, yBot, 2 * rx + 6, y + ry + 3 - yBot);
+      c.restore();
+      const hw = yy => rx * Math.sqrt(Math.max(0, 1 - ((yy - y) / ry) ** 2));
+      if (pal > 0.01) line(c, [[x - hw(yTop) - 1, yTop], [x + hw(yTop) + 1, yTop]], OUT, 5);
+      if (ap > 0.01) line(c, [[x - hw(yBot), yBot], [x + hw(yBot), yBot]], OUT, 4);
+    }
+    if (this.mareja > 0) { c.save(); c.globalAlpha *= this.mareja; for (const s of [-1, 1]) { const x = s * 28 + fx, y = -8 + fy, rx = 21 * k, ry = 25 * k; shape(c, cc => cc.ellipse(x, y + ry * 0.55, rx * 0.85, ry * 0.32, 0, 0.1, Math.PI - 0.1), 'rgba(150,200,255,0.55)', { stroke: null }); circle(c, x - 7 * k, y + 8 * k, 4 * k, '#ffffff', { stroke: null }); line(c, [[x - rx * 0.7, y + ry * 0.82], [x + rx * 0.7, y + ry * 0.82]], 'rgba(120,180,240,0.9)', 3); } c.restore(); }
+    // sobrancelhas
+    const sb = d.sobrancelha || OUT;
+    for (const s of [-1, 1]) {
+      const i = s < 0 ? 0 : 1, x = s * 28 + fx;
+      let a = 0, dy = 0;
+      if (e === 'raiva') a = s * 0.4;
+      if (e === 'preocupado' || e === 'medo') { a = -s * 0.35; dy = -6; }
+      if (e === 'choque') dy = -12;
+      c.save(); c.translate(x, -42 * k + fy + dy + this.sob[i]); c.rotate(a + this.sobA[i]); line(c, [[-14, 0], [14, 0]], sb, d.sobrancelhaW || 8); c.restore();
+    }
+    // nariz
+    shape(c, c => { c.moveTo(fx * 1.15 - 6, 16 + fy); c.quadraticCurveTo(fx * 1.15, 22 + fy, fx * 1.15 + 6, 16 + fy); }, null, { lw: 4 });
+    // boca
+    const m = this.boca, mx = fx * 0.9, my = 36 + fy * 0.8;
+    if (m === 'sorriso') shape(c, c => { c.moveTo(mx - 17, my - 2); c.quadraticCurveTo(mx, my + 15, mx + 17, my - 2); }, null, { lw: 5 });
+    else if (m === 'reta') line(c, [[mx - 10, my + 2], [mx + 10, my + 2]], OUT, 5);
+    else if (m === 'lado') shape(c, c => { c.moveTo(mx + 2, my + 4); c.quadraticCurveTo(mx + 12, my + 1, mx + 20, my - 4); }, null, { lw: 5 });
+    else if (m === 'torto') line(c, [[mx - 18, my + 4], [mx - 8, my + 7], [mx + 2, my + 2], [mx + 12, my + 5], [mx + 18, my - 2]], OUT, 5);
+    else if (m === 'tremendo') line(c, [[mx - 16, my + 4], [mx - 8, my], [mx, my + 4], [mx + 8, my], [mx + 16, my + 4]], OUT, 4);
+    else if (m === 'triste') shape(c, c => { c.moveTo(mx - 14, my + 8); c.quadraticCurveTo(mx, my - 4, mx + 14, my + 8); }, null, { lw: 5 });
+    else if (m === 'forcado') { const w = 30 * (this.sorrisoW || 1), tr = this.tremeSorriso ? Math.sin(t * 40) * 2 : 0;
+      shape(c, c => { c.moveTo(mx - w, my - 6 + tr); c.quadraticCurveTo(mx, my + 34, mx + w, my - 6 - tr); c.quadraticCurveTo(mx, my + 4, mx - w, my - 6 + tr); c.closePath(); }, '#ffffff', { lw: 5 });
+      line(c, [[mx - w + 6, my + 1], [mx + w - 6, my + 1]], OUT, 3); for (let k = -2; k <= 2; k++) line(c, [[mx + k * w / 3.2, my - 2], [mx + k * w / 3.2, my + 14 - Math.abs(k) * 3]], OUT, 2.5);
+      for (const s of [-1, 1]) line(c, [[mx + s * (w + 2), my - 10], [mx + s * (w + 8), my - 16]], OUT, 3); }
+    else if (m === 'bico') { ellipse(c, mx - 2, my + 3, 6, 5, '#b3262f', { lw: 4 }); }
+    else {
+      const big = { aberta: [15, 16], o: [8, 10], grito: [20, 24], meia: [12, 7] }[m] || [12, 12];
+      ellipse(c, mx, my + 6, big[0], big[1], '#8e1f2a', { lw: 5 });
+      c.save(); c.beginPath(); c.ellipse(mx, my + 6, big[0] - 2, big[1] - 2, 0, 0, TAU); c.clip();
+      c.fillStyle = '#ff7a86'; c.beginPath(); c.ellipse(mx, my + 6 + big[1] * 0.8, big[0] * 0.8, big[1] * 0.55, 0, 0, TAU); c.fill();
+      c.restore();
+    }
+    if (this.veia > 0) { c.save(); c.globalAlpha *= this.veia; c.translate(70, -40); const k = 0.8 + 0.12 * Math.sin(t * 18); c.scale(k, k); for (let q = 0; q < 4; q++) { const ax = (q % 2 ? 1 : -1) * 14, ay = (q < 2 ? 1 : -1) * 14, d = Math.atan2(-ay, -ax); shape(c, cc => cc.arc(ax, ay, 11, d - 0.9, d + 0.9), null, { stroke: '#d8202a', lw: 6 }); } c.restore(); }
+    if (this.suor > 0) { c.save(); c.globalAlpha *= this.suor; shape(c, c => { c.moveTo(64, -46); c.quadraticCurveTo(78, -20, 64, -14); c.quadraticCurveTo(52, -20, 64, -46); }, '#8fd8ff', { lw: 4 }); c.restore(); }
+  }
+}
+
+// ---------- cabelos ----------
+const CAB_RAFA = '#3b2417';
+function topete(c) {
+  shape(c, c => { c.moveTo(-78, 8); c.quadraticCurveTo(-94, -78, -32, -98); c.quadraticCurveTo(38, -116, 78, -62); c.quadraticCurveTo(92, -30, 78, 8); c.quadraticCurveTo(72, -34, 48, -46); c.quadraticCurveTo(22, -30, -2, -54); c.quadraticCurveTo(-26, -34, -52, -44); c.quadraticCurveTo(-70, -26, -78, 8); c.closePath(); }, CAB_RAFA);
+  shape(c, c => { c.moveTo(-40, -92); c.quadraticCurveTo(0, -150, 76, -118); c.quadraticCurveTo(46, -110, 40, -84); c.closePath(); }, CAB_RAFA, { lw: 5 });
+  ellipse(c, -20, -80, 22, 6, 'rgba(255,255,255,0.18)', { stroke: null }, -0.3);
+}
+function cacheado(cor) { return (c) => { for (let i = 0; i < 11; i++) { const a = Math.PI * (1.0 + i * 0.1); circle(c, Math.cos(a) * 78, -6 + Math.sin(a) * 78, 25, cor, { lw: 4 }); } for (const [x, y] of [[-34, -64], [0, -76], [34, -64]]) circle(c, x, y, 24, cor, { lw: 4 }); }; }
+function rabo(cor) {
+  return {
+    tras: (c, p, t) => { c.save(); c.translate(0, -360); c.rotate(Math.sin(t * 3) * 0.12); shape(c, c => { c.moveTo(-26, -40); c.quadraticCurveTo(-60, 40, -14, 110); c.quadraticCurveTo(14, 60, 26, -40); c.closePath(); }, cor); c.restore(); },
+    frente: (c) => { shape(c, c => { c.moveTo(-80, 6); c.quadraticCurveTo(-90, -92, 0, -96); c.quadraticCurveTo(90, -92, 80, 6); c.quadraticCurveTo(54, -56, 4, -58); c.quadraticCurveTo(-46, -50, -80, 6); c.closePath(); }, cor); circle(c, 0, -94, 14, '#e8504a', { lw: 4 }); },
+  };
+}
+function grisalho(c) {
+  shape(c, c => { c.moveTo(-80, 10); c.quadraticCurveTo(-84, -40, -60, -56); c.quadraticCurveTo(-56, -20, -66, 12); c.closePath(); }, '#c8c8cc');
+  shape(c, c => { c.moveTo(80, 10); c.quadraticCurveTo(84, -40, 60, -56); c.quadraticCurveTo(56, -20, 66, 12); c.closePath(); }, '#c8c8cc');
+  ellipse(c, -18, -56, 22, 9, '#ffffff', { stroke: null, alpha: 0.3 });
+}
+function tigela(cor) { return (c) => shape(c, c => { c.moveTo(-82, -4); c.quadraticCurveTo(-86, -100, 0, -100); c.quadraticCurveTo(86, -100, 82, -4); c.lineTo(60, -28); c.lineTo(-60, -28); c.closePath(); }, cor); }
+
+export function base({ pele, roupa, perna, sapato, olhos = '#6a4428', sob = '#2a1a10', barra = -126, largura = 56, curta = true, cabeloFrente, cabeloTras, extra, extraFrente }) {
+  const sombra = mix(roupa, '#000000', 0.25);
+  return new Cartoon({ pele, olhos, sobrancelha: sob, sobrancelhaW: 9, roupa, roupaSombra: sombra, manga: curta ? pele : roupa, mangaCurta: curta, semPunho: true, semFaixa: true, barra, larguraBarra: largura, perna, sapato, cabeloFrente, cabeloTras, extraTras: extra, extraFrente });
+}
+
+// RAFA — protagonista (design fixo em todas as cenas)
+export const rafa = () => base({ pele: '#f0c39c', roupa: '#2f7fe0', perna: '#2a2f45', sapato: '#f7f7f2', olhos: '#7a4a24', sob: CAB_RAFA, cabeloFrente: topete,
+  extra: (c) => { shape(c, c => { c.moveTo(-26, -236); c.quadraticCurveTo(0, -214, 26, -236); }, null, { stroke: '#1d5cb0', lw: 6 }); } });
+// DAVI — amigo: cabelo cacheado, camiseta verde
+export const davi = () => base({ pele: '#a8714a', roupa: '#35a868', perna: '#3a4a7a', sapato: '#e84a3a', olhos: '#3a2214', sob: '#1a1210', cabeloFrente: cacheado('#1e1410') });
+// BIA — rabo de cavalo ruivo, blusa amarela
+export const bia = () => { const r = rabo('#b4542a'); return base({ pele: '#f3d0b0', roupa: '#f4c430', perna: '#5a6a9a', sapato: '#f7f7f2', olhos: '#4a7a3a', sob: '#8a3a1a', barra: -96, largura: 80, cabeloFrente: r.frente, cabeloTras: r.tras }); };
+// SEU JORGE — grisalho, bigode, óculos, cardigã laranja
+export const jorge = () => base({ pele: '#d9a27c', roupa: '#e0773a', perna: '#5a4a3a', sapato: '#4a3020', olhos: '#4a3020', sob: '#9a9aa0', curta: false, cabeloFrente: grisalho,
+  extraFrente: null });
+// LÉO — cabelo tigela loiro, moletom roxo
+export const leo = () => base({ pele: '#e6b48c', roupa: '#8a5cc7', perna: '#3a3a44', sapato: '#f2c230', olhos: '#3a5a9a', sob: '#b8902a', curta: false, cabeloFrente: tigela('#e8c25a') });
+
+// bigode e óculos do Seu Jorge (desenhados por cima do rosto)
+export function acessoriosJorge(P) {
+  const rosto = P.rosto.bind(P);
+  P.rosto = (c, t) => {
+    rosto(c, t);
+    const fx = P.olhar[0] * 7, fy = P.olhar[1] * 6;
+    shape(c, c => { c.moveTo(fx - 26, 34 + fy); c.quadraticCurveTo(fx - 14, 18 + fy, fx, 28 + fy); c.quadraticCurveTo(fx + 14, 18 + fy, fx + 26, 34 + fy); c.quadraticCurveTo(fx, 30 + fy, fx - 26, 34 + fy); c.closePath(); }, '#b8b8bc', { lw: 4 });
+    for (const s of [-1, 1]) circle(c, s * 28 + fx, -8 + fy, 28, null, { stroke: '#3a2a20', lw: 5 });
+    line(c, [[fx - 2, -10 + fy], [fx + 2, -10 + fy]], '#3a2a20', 5);
+  };
+  return P;
+}
+
+// ---------- objetos ----------
+export const copo = (pele) => (c, s, t) => {
+  c.save(); c.translate(s * 4, -6);
+  shape(c, c => { c.moveTo(-22, -74); c.lineTo(22, -74); c.lineTo(16, 10); c.lineTo(-16, 10); c.closePath(); }, 'rgba(210,240,255,0.65)', { lw: 4 });
+  c.save(); c.beginPath(); c.moveTo(-21, -74); c.lineTo(21, -74); c.lineTo(15, 9); c.lineTo(-15, 9); c.closePath(); c.clip();
+  c.fillStyle = '#ff9a3a'; c.beginPath(); c.moveTo(-30, -36 + Math.sin(t * 6) * 3); c.quadraticCurveTo(0, -36 - Math.sin(t * 6) * 4, 30, -36 + Math.sin(t * 6 + 1) * 3); c.lineTo(30, 20); c.lineTo(-30, 20); c.closePath(); c.fill();
+  for (let i = 0; i < 3; i++) { const u = (t * 0.6 + i / 3) % 1; circle(c, -8 + i * 8, 4 - u * 40, 3, 'rgba(255,255,255,0.7)', { stroke: null }); }
+  c.restore();
+  line(c, [[-12, -66], [-9, -10]], '#ffffff', 4, 0.6);
+  c.restore();
+  circle(c, s * -8, 2, 11, pele, { lw: 4 });
+};
+export const papel = (rot = 0) => (c) => { c.save(); c.rotate(rot); rrect(c, -34, -88, 68, 88, 4, '#fff8e6', { lw: 4 }); for (let i = 0; i < 5; i++) line(c, [[-24, -74 + i * 14], [i === 4 ? 0 : 24, -74 + i * 14]], '#9aa0b8', 3); c.restore(); };
+export const pasta = (aberta = 0) => (c) => { c.save(); rrect(c, -46, -70, 92, 66, 6, '#f2b84a', { lw: 4 }); if (aberta < 0.5) rrect(c, -46, -78, 40, 14, 4, '#f2b84a', { lw: 4 }); c.restore(); };
+
+// ================== "Coçar a cabeça" ==================
+// CAIO — protagonista: cabelo castanho-escuro bagunçado, camiseta azul, calça preta, tênis branco
+const CAB_CAIO = '#3a2416';
+export function bagunca(c, p, t) {
+  const v = p.vento || 0, w = Math.sin(t * 9) * 4 * v;
+  shape(c, c => { c.moveTo(-80, 6); c.lineTo(-94, -40); c.lineTo(-76, -48); c.lineTo(-90, -86); c.lineTo(-48, -78); c.lineTo(-44 + w, -122); c.lineTo(-10, -92); c.lineTo(14 - w, -132); c.lineTo(30, -92); c.lineTo(72 + w, -112); c.lineTo(62, -66); c.lineTo(96, -54); c.lineTo(80, 6); c.lineTo(60, -36); c.lineTo(34, -50); c.lineTo(8, -34); c.lineTo(-18, -52); c.lineTo(-46, -32); c.lineTo(-62, -40); c.closePath(); }, CAB_CAIO);
+  ellipse(c, -26, -84, 18, 5, 'rgba(255,255,255,0.16)', { stroke: null }, -0.4);
+}
+export const caio = () => base({ pele: '#eebd96', roupa: '#2c78dc', perna: '#1e1e24', sapato: '#f7f7f2', olhos: '#6a3e1e', sob: CAB_CAIO, cabeloFrente: bagunca,
+  extra: (c) => { shape(c, c => { c.moveTo(-26, -236); c.quadraticCurveTo(0, -214, 26, -236); }, null, { stroke: '#1b56a8', lw: 6 }); } });
+// BETO — barba cheia, camisa xadrez vermelha
+export const beto = () => { const P = base({ pele: '#d39a72', roupa: '#c8443a', perna: '#3a3a44', sapato: '#3a2a20', olhos: '#3a2214', sob: '#2a1a10', curta: false, cabeloFrente: (c) => shape(c, c => { c.moveTo(-78, -6); c.quadraticCurveTo(-80, -92, 0, -94); c.quadraticCurveTo(80, -92, 78, -6); c.quadraticCurveTo(50, -58, 0, -56); c.quadraticCurveTo(-50, -58, -78, -6); c.closePath(); }, '#2a1a10'),
+  extra: (c) => { for (let i = -1; i <= 1; i++) line(c, [[i * 30, -236], [i * 30, -130]], '#9a2a24', 5); line(c, [[-50, -190], [50, -190]], '#9a2a24', 5); } });
+  const r = P.rosto.bind(P); P.rosto = (c, t) => { r(c, t); const fx = P.olhar[0] * 7, fy = P.olhar[1] * 6; shape(c, c => { c.moveTo(-70, 0); c.quadraticCurveTo(-66, 92, 0, 100); c.quadraticCurveTo(66, 92, 70, 0); c.quadraticCurveTo(50, 30, 34, 26); c.quadraticCurveTo(fx, 60 + fy, -34, 26); c.quadraticCurveTo(-50, 30, -70, 0); c.closePath(); }, '#2a1a10', { lw: 4 }); shape(c, c => { c.moveTo(fx - 14, 44 + fy); c.quadraticCurveTo(fx, 52 + fy, fx + 14, 44 + fy); }, null, { stroke: '#f0a0a0', lw: 4 }); }; return P; };
+// ANA — coque cacheado, blusa verde-água
+export const ana = () => base({ pele: '#8d5a3c', roupa: '#2fb5a5', perna: '#3a4a7a', sapato: '#f7f7f2', olhos: '#2a1610', sob: '#1a0e08', cabeloFrente: (c) => { for (let i = 0; i < 9; i++) { const a = Math.PI * (1.05 + i * 0.11); circle(c, Math.cos(a) * 76, -4 + Math.sin(a) * 76, 22, '#1e120c', { lw: 4 }); } for (const [x, y] of [[-20, -110], [10, -122], [30, -104]]) circle(c, x, y, 22, '#1e120c', { lw: 4 }); } });
+// DONA LU — coque grisalho, óculos, cardigã roxo
+export const lu = () => { const P = base({ pele: '#f0cfb2', roupa: '#8a5cc7', perna: '#4a4050', sapato: '#5a3a2a', olhos: '#4a6a8a', sob: '#a8a8b0', curta: false, cabeloFrente: (c) => { shape(c, c => { c.moveTo(-78, 0); c.quadraticCurveTo(-88, -90, 0, -92); c.quadraticCurveTo(88, -90, 78, 0); c.quadraticCurveTo(60, -50, 0, -56); c.quadraticCurveTo(-60, -50, -78, 0); c.closePath(); }, '#cfcfd6'); circle(c, 0, -104, 28, '#cfcfd6'); } });
+  const r = P.rosto.bind(P); P.rosto = (c, t) => { r(c, t); const fx = P.olhar[0] * 7, fy = P.olhar[1] * 6; for (const s of [-1, 1]) circle(c, s * 28 + fx, -8 + fy, 29, null, { stroke: '#a83a5a', lw: 5 }); line(c, [[fx - 2, -10 + fy], [fx + 2, -10 + fy]], '#a83a5a', 5); }; return P; };
+
+// dedos que coçam (desenhados na mão): ang = direção para onde os dedos apontam
+export const dedos = (pele, ang = Math.PI * 0.75, mexe = 1, vel = 22) => (c, s, t) => {
+  for (let k = 0; k < 4; k++) {
+    const a = ang + (k - 1.5) * 0.32, w = Math.sin(t * vel + k * 1.4) * 5 * mexe;
+    c.save(); c.rotate(s > 0 ? a : Math.PI - a); ellipse(c, 0, 18 + w, 6.5, 11, pele, { lw: 3.5 }); c.restore();
+  }
+  circle(c, 0, 0, 15, pele, { lw: 4 });
+};
+// dedos batucando na mesa
+export const batuca = (pele) => (c, s, t) => {
+  for (let k = 0; k < 4; k++) { const up = Math.max(0, Math.sin(t * 14 - k * 0.9)) * 10; ellipse(c, -15 + k * 10 * s, 12 - up, 5.5, 10, pele, { lw: 3 }); }
+  circle(c, 0, 0, 15, pele, { lw: 4 });
+};
+export const lapis = () => (c, s) => { c.save(); c.rotate(0.5 * s); rrect(c, -4, -46, 8, 44, 2, '#f4c430', { lw: 3 }); shape(c, c => { c.moveTo(-4, -2); c.lineTo(4, -2); c.lineTo(0, 10); c.closePath(); }, '#f2d7b0', { lw: 2.5 }); rrect(c, -4, -52, 8, 8, 2, '#e2575c', { lw: 2.5 }); c.restore(); };
+
+// ================== "Pensar demais antes de dormir" ==================
+// GUI — protagonista (~22 anos): cabelo castanho-escuro bagunçado, camiseta azul-escura, calça de pijama cinza, chinelo
+export const gui = () => base({ pele: '#eab894', roupa: '#1f3a6e', perna: '#9aa0aa', sapato: '#5a7ab0', olhos: '#5a3a1e', sob: '#3a2416', cabeloFrente: bagunca,
+  extra: (c) => { shape(c, c => { c.moveTo(-26, -236); c.quadraticCurveTo(0, -214, 26, -236); }, null, { stroke: '#142a52', lw: 6 }); } });
+
+// ================== "Café com leite" (2D) ==================
+function cabeloMenino(cor) { return (c, p, t) => { const w = Math.sin(t * 10) * 3 * (p.vento || 0); shape(c, c => { c.moveTo(-80, 4); c.quadraticCurveTo(-92, -70, -52, -90); c.lineTo(-40 + w, -108); c.lineTo(-18, -94); c.lineTo(4 - w, -112); c.lineTo(20, -94); c.lineTo(48 + w, -104); c.lineTo(54, -84); c.quadraticCurveTo(92, -66, 80, 4); c.quadraticCurveTo(66, -44, 36, -48); c.lineTo(14, -34); c.lineTo(-6, -50); c.lineTo(-30, -36); c.quadraticCurveTo(-60, -48, -80, 4); c.closePath(); }, cor); ellipse(c, -30, -76, 16, 5, 'rgba(255,255,255,0.18)', { stroke: null }, -0.4); }; }
+const bermuda = (cor) => (c) => { rrect(c, -62, -134, 124, 50, 12, cor, { lw: 5 }); line(c, [[0, -126], [0, -90]], mix(cor, '#000000', 0.3), 4); };
+function menino({ pele, roupa, bermudaCor, chinelo = '#2c78dc', cabelo, extra = null, s = 0.75, olhos = '#3a2214' }) {
+  const P = base({ pele, roupa, perna: pele, sapato: chinelo, olhos, sob: '#1a1210', barra: -116, largura: 62, cabeloFrente: cabelo, extra: (c, p, t) => { bermuda(bermudaCor)(c); extra?.(c, p, t); } });
+  P.s = s; const r = P.reset.bind(P); P.reset = () => { r(); P.s = s; return P; }; return P;
+}
+// JUNINHO — protagonista (~10 anos): cabelo escuro, camiseta vermelha simples, bermuda jeans, chinelo azul
+export const juninho = () => menino({ pele: '#e0a878', roupa: '#e2473a', bermudaCor: '#3a6ab0', chinelo: '#2c78dc', cabelo: cabeloMenino('#1e140e') });
+// MARCÃO — o dono da bola: maior, boné virado, camiseta verde
+export const marcao = () => menino({ s: 0.84, pele: '#c8906a', roupa: '#2aa060', bermudaCor: '#2a2a30', chinelo: '#f2f2ea', olhos: '#2a1610', cabelo: (c) => { shape(c, c => { c.moveTo(-82, -20); c.quadraticCurveTo(-84, -100, 0, -104); c.quadraticCurveTo(84, -100, 82, -20); c.closePath(); }, '#e2473a'); rrect(c, -120, -40, 70, 20, 10, '#b8302a', { lw: 4 }); } });
+// TIAGO — cacheado, camiseta amarela de gola verde
+export const tiago = () => menino({ s: 0.76, pele: '#8a5a3c', roupa: '#f4d03a', bermudaCor: '#2a5ab0', chinelo: '#f4c430', olhos: '#1a0e08', cabelo: cacheado('#1a0e08'), extra: (c) => shape(c, c => { c.moveTo(-26, -236); c.quadraticCurveTo(0, -214, 26, -236); }, null, { stroke: '#2aa060', lw: 8 }) });
+// LUCAS — loiro tigela, camiseta azul-clara
+export const lucasK = () => menino({ s: 0.72, pele: '#f2cdb0', roupa: '#5ab0e8', bermudaCor: '#e2a040', chinelo: '#e2473a', olhos: '#3a6a9a', cabelo: tigela('#e8c25a') });
+// BRUNO — cabelo arrepiado, camiseta laranja
+export const bruno = () => menino({ s: 0.74, pele: '#d8a07a', roupa: '#f07a2a', bermudaCor: '#5a5a62', chinelo: '#35a868', cabelo: cabeloMenino('#2a1a10') });
+// MÃE — coque, avental, chinelo na mão
+export const mae = () => base({ pele: '#d8a07a', roupa: '#8a5ab0', perna: '#3a4a6a', sapato: '#5a3a2a', olhos: '#2a1610', sob: '#2a1610', curta: true,
+  cabeloFrente: (c) => { shape(c, c => { c.moveTo(-80, 6); c.quadraticCurveTo(-90, -92, 0, -94); c.quadraticCurveTo(90, -92, 80, 6); c.quadraticCurveTo(60, -50, 0, -56); c.quadraticCurveTo(-60, -50, -80, 6); c.closePath(); }, '#2a1a10'); circle(c, 0, -106, 30, '#2a1a10'); },
+  extra: (c) => { rrect(c, -56, -200, 112, 150, 14, '#f6f2ea', { lw: 5 }); rrect(c, -30, -150, 60, 34, 6, '#f6f2ea', { lw: 4 }); } });
+export const chinelo = (cor = '#2c78dc') => (c, s, t) => { c.save(); c.rotate(-0.4 * s); rrect(c, -18, -78, 36, 80, 16, cor, { lw: 4 }); line(c, [[-10, -58], [0, -46], [10, -58]], '#f6f2ea', 5); c.restore(); };
+export const bolaMao = (c) => { circle(c, 0, -30, 30, '#f6f2ea', { lw: 4 }); for (let k = 0; k < 5; k++) { const a = k / 5 * TAU; circle(c, Math.cos(a) * 16, -30 + Math.sin(a) * 16, 6, '#1a1a1e', { stroke: null }); } };
+
+// ================== "O pior Natal da minha vida" — cartoon adulto ==================
+// detalhes de rosto adulto: olheiras, nariz marcado, rugas, barba por fazer, bigode, batom, brincos
+function rostoAdulto(P, o = {}) {
+  const r = P.rosto.bind(P);
+  P.rosto = (c, t) => {
+    const fx = P.olhar[0] * 7 + P.rostoX, fy = P.olhar[1] * 6 + P.rostoY;
+    if (o.barba) { c.save(); c.globalAlpha = 0.28; c.fillStyle = o.barba; c.beginPath(); c.moveTo(-64, 10); c.quadraticCurveTo(-58, 70, 0, 76); c.quadraticCurveTo(58, 70, 64, 10); c.quadraticCurveTo(30, 34, 0, 30); c.quadraticCurveTo(-30, 34, -64, 10); c.fill(); c.restore(); }
+    if (P.vermelho > 0) { c.save(); c.globalAlpha = 0.55 * P.vermelho; c.fillStyle = '#e0302a'; c.beginPath(); c.arc(0, 0, 70, 0, TAU); c.fill(); c.restore(); for (const s of [-1, 1]) { c.save(); c.globalAlpha = P.vermelho; c.translate(s * 44, -56); line(c, [[-8, -6], [0, 0], [8, -6]], '#a01a1a', 4); line(c, [[0, 0], [0, 8]], '#a01a1a', 4); c.restore(); } }
+    r(c, t);
+    if (P.wink) { const k = P.olhoTam, x = 28 + fx, y = -8 + fy; ellipse(c, x, y, 23 * k, 28 * k, P.d.pele, { stroke: null }); shape(c, c => { c.moveTo(x - 16, y + 2); c.quadraticCurveTo(x, y + 12, x + 16, y + 2); }, null, { lw: 5 }); }
+    if (o.olheira) for (const s of [-1, 1]) shape(c, c => { c.moveTo(s * 28 + fx - 16, 18 + fy); c.quadraticCurveTo(s * 28 + fx, 26 + fy, s * 28 + fx + 16, 18 + fy); }, null, { stroke: o.olheira, lw: 4 });
+    if (o.rugas) { for (const s of [-1, 1]) line(c, [[s * 54 + fx, -6 + fy], [s * 60 + fx, 2 + fy]], 'rgba(60,30,20,0.5)', 3); line(c, [[fx - 18, -58 + fy], [fx + 18, -58 + fy]], 'rgba(60,30,20,0.35)', 3); }
+    // nariz adulto maior
+    shape(c, c => { c.moveTo(fx * 1.15 - 4, -2 + fy); c.quadraticCurveTo(fx * 1.15 + 12, 18 + fy, fx * 1.15 + 2, 24 + fy); c.quadraticCurveTo(fx * 1.15 - 6, 26 + fy, fx * 1.15 - 12, 21 + fy); }, null, { lw: 4 });
+    if (o.bigode) shape(c, c => { c.moveTo(fx - 30, 34 + fy); c.quadraticCurveTo(fx - 14, 18 + fy, fx, 27 + fy); c.quadraticCurveTo(fx + 14, 18 + fy, fx + 30, 34 + fy); c.quadraticCurveTo(fx, 30 + fy, fx - 30, 34 + fy); c.closePath(); }, o.bigode, { lw: 4 });
+    if (o.batom && !['aberta', 'grito', 'meia', 'o'].includes(P.boca)) shape(c, c => { c.moveTo(fx * 0.9 - 16, 36 + fy * 0.8); c.quadraticCurveTo(fx * 0.9, 46 + fy * 0.8, fx * 0.9 + 16, 36 + fy * 0.8); }, null, { stroke: o.batom, lw: 7 });
+    if (o.oculos) { for (const s of [-1, 1]) rrect(c, s * 28 + fx - 26, -26 + fy, 52, 38, 10, null, { stroke: o.oculos, lw: 5 }); line(c, [[fx - 2, -10 + fy], [fx + 2, -10 + fy]], o.oculos, 5); }
+    if (o.brincos) for (const s of [-1, 1]) circle(c, s * 74, 30, 9, o.brincos, { lw: 3 });
+  };
+  return P;
+}
+function adulto(opts, ex = {}) { const P = base(opts); P.d.cab = ex.cab ?? 0.74; P.olhoTamBase = ex.olho ?? 0.8; const r = P.reset.bind(P); P.reset = () => { r(); P.olhoTam = P.olhoTamBase; P.blush = ex.blush ?? 0.12; if (ex.s) P.s = ex.s; return P; }; P.reset(); return rostoAdulto(P, ex); }
+const cabBag = (cor) => (c, p, t) => { shape(c, c => { c.moveTo(-82, 10); c.lineTo(-96, -36); c.lineTo(-80, -46); c.lineTo(-94, -84); c.lineTo(-54, -80); c.lineTo(-52, -118); c.lineTo(-18, -92); c.lineTo(6, -126); c.lineTo(26, -92); c.lineTo(66, -110); c.lineTo(60, -70); c.lineTo(96, -60); c.lineTo(82, 10); c.lineTo(66, -34); c.lineTo(40, -40); c.lineTo(28, -60); c.lineTo(8, -40); c.lineTo(-14, -60); c.lineTo(-30, -38); c.lineTo(-58, -50); c.closePath(); }, cor); };
+// VINI — protagonista (~20 anos): cabelo escuro bagunçado, olheiras, camiseta escura, jeans
+export const vini = () => adulto({ pele: '#e2b08c', roupa: '#2a2c34', perna: '#3a5480', sapato: '#e8e4dc', olhos: '#3a2a1e', sob: '#1a1210', cabeloFrente: cabBag('#1c140e'),
+  extra: (c) => { shape(c, c => { c.moveTo(-26, -236); c.quadraticCurveTo(0, -214, 26, -236); }, null, { stroke: '#18181e', lw: 6 }); } }, { olheira: 'rgba(90,60,90,0.55)', barba: '#2a1a10', s: 1.05 });
+// TIO DO PAVÊ (~50): careca no topo, bigode, barriga, camisa polo vermelha, bermuda e chinelo
+export const tio = () => adulto({ pele: '#d39a72', roupa: '#a8343a', perna: '#d39a72', sapato: '#2a2a30', olhos: '#2a1a10', sob: '#4a3a30', largura: 92, barra: -118,
+  cabeloFrente: (c) => { ellipse(c, -20, -56, 24, 9, '#ffffff', { stroke: null, alpha: 0.3 }); for (const s of [-1, 1]) shape(c, c => { c.moveTo(s * 80, 14); c.quadraticCurveTo(s * 86, -36, s * 62, -50); c.quadraticCurveTo(s * 58, -12, s * 68, 16); c.closePath(); }, '#5a4a40'); },
+  extra: (c) => { rrect(c, -64, -138, 128, 50, 12, '#c8b48a', { lw: 5 }); ellipse(c, 0, -170, 70, 54, '#a8343a', { lw: 5 }); line(c, [[-8, -236], [-8, -206]], '#7a2228', 4); } }, { bigode: '#4a3a30', rugas: true, s: 1.1, olho: 0.74, blush: 0.25 });
+// TIA: cabelo volumoso com luzes, brincos, batom, vestido verde-petróleo
+export const tia = () => adulto({ pele: '#eac0a0', roupa: '#1f7a74', perna: '#eac0a0', sapato: '#8a2a3a', olhos: '#3a2a1e', sob: '#5a3a1a', barra: -70, largura: 84,
+  cabeloFrente: (c) => { shape(c, c => { c.moveTo(-96, 50); c.quadraticCurveTo(-120, -110, 0, -112); c.quadraticCurveTo(120, -110, 96, 50); c.quadraticCurveTo(84, -30, 30, -60); c.quadraticCurveTo(-20, -40, -70, -50); c.quadraticCurveTo(-90, 0, -96, 50); c.closePath(); }, '#8a5a2a'); for (const [x, y] of [[-50, -80], [10, -96], [60, -74]]) line(c, [[x, y], [x + 16, y + 30]], '#d8a85a', 6); } },
+  { batom: '#c02a40', brincos: '#e8c040', rugas: true, s: 1.02 });
+// A VELHA DA UVA-PASSA: coque grisalho, óculos, xale roxo
+export const velha = () => adulto({ pele: '#e8c4a8', roupa: '#5a3a6a', perna: '#e8c4a8', sapato: '#3a2a20', olhos: '#4a3a3a', sob: '#b8b8c0', barra: -60, largura: 86,
+  cabeloFrente: (c) => { shape(c, c => { c.moveTo(-80, 0); c.quadraticCurveTo(-88, -92, 0, -94); c.quadraticCurveTo(88, -92, 80, 0); c.quadraticCurveTo(60, -50, 0, -58); c.quadraticCurveTo(-60, -50, -80, 0); c.closePath(); }, '#c8c8d0'); circle(c, 0, -104, 30, '#c8c8d0'); },
+  extra: (c) => { shape(c, c => { c.moveTo(-58, -236); c.quadraticCurveTo(0, -150, 58, -236); c.lineTo(70, -150); c.quadraticCurveTo(0, -110, -70, -150); c.closePath(); }, '#7a5a8a', { lw: 5 }); } }, { oculos: '#3a2a2a', rugas: true, s: 0.95 });
+// MÃE: coque, avental
+export const maeN = () => adulto({ pele: '#d8a07a', roupa: '#7a3a5a', perna: '#3a4060', sapato: '#3a2a20', olhos: '#2a1610', sob: '#2a1610', barra: -96, largura: 74,
+  cabeloFrente: (c) => { shape(c, c => { c.moveTo(-82, 10); c.quadraticCurveTo(-92, -94, 0, -96); c.quadraticCurveTo(92, -94, 82, 10); c.quadraticCurveTo(60, -50, 0, -58); c.quadraticCurveTo(-60, -50, -82, 10); c.closePath(); }, '#2a1a10'); circle(c, 30, -100, 28, '#2a1a10'); },
+  extra: (c) => { rrect(c, -54, -206, 108, 150, 14, '#efe6d6', { lw: 5 }); } }, { rugas: true, s: 1.0 });
+// AVÔ: careca, bigode branco, cardigã marrom
+export const avo = () => adulto({ pele: '#e0b090', roupa: '#7a5a3a', perna: '#4a4a52', sapato: '#2a2020', olhos: '#3a2a2a', sob: '#e8e8ec', curta: false,
+  cabeloFrente: (c) => { ellipse(c, -20, -56, 24, 9, '#ffffff', { stroke: null, alpha: 0.3 }); for (const s of [-1, 1]) shape(c, c => { c.moveTo(s * 80, 12); c.quadraticCurveTo(s * 84, -30, s * 64, -44); c.quadraticCurveTo(s * 60, -10, s * 68, 14); c.closePath(); }, '#e8e8ec'); } }, { bigode: '#f2f2f4', rugas: true, s: 1.0, olho: 0.74 });
+// PRIMO (~8 anos): cabelo espetado, camiseta com rena
+export const primo = () => { const P = base({ pele: '#e2b08c', roupa: '#2f8f4a', perna: '#e2b08c', sapato: '#e2473a', olhos: '#3a2a1e', sob: '#3a2414', barra: -116, largura: 62, cabeloFrente: cabBag('#5a3a1a'), extra: (c) => { rrect(c, -62, -134, 124, 50, 12, '#3a3a44', { lw: 5 }); circle(c, 0, -180, 18, '#a8743a', { lw: 3 }); circle(c, 0, -170, 6, '#e2473a', { stroke: null }); } }); P.d.cab = 0.92; const r = P.reset.bind(P); P.reset = () => { r(); P.s = 0.72; P.olhoTam = 0.95; return P; }; P.reset(); return P; };
+// PAPAI NOEL (design próprio)
+export const noel = () => adulto({ pele: '#f0c4a4', roupa: '#b81e2a', perna: '#b81e2a', sapato: '#1a1a1e', olhos: '#2a3a5a', sob: '#f4f4f6', largura: 96, barra: -110, curta: false,
+  cabeloFrente: (c) => { shape(c, c => { c.moveTo(-84, -20); c.quadraticCurveTo(-60, -150, 40, -130); c.quadraticCurveTo(110, -120, 130, -40); c.lineTo(84, -30); c.closePath(); }, '#b81e2a'); rrect(c, -92, -40, 184, 30, 14, '#f4f4f6', { lw: 5 }); circle(c, 132, -36, 20, '#f4f4f6', { lw: 4 }); },
+  extra: (c) => { rrect(c, -70, -150, 140, 22, 4, '#1a1a1e', { lw: 4 }); rrect(c, -16, -152, 32, 26, 4, '#e8c040', { lw: 3 }); } }, { s: 1.08, olho: 0.72, blush: 0.4 });
+export function barbaNoel(P) { const r = P.rosto.bind(P); P.rosto = (c, t) => { r(c, t); const fx = P.olhar[0] * 7, fy = P.olhar[1] * 6; shape(c, c => { c.moveTo(-74, 0); c.quadraticCurveTo(-80, 120, 0, 150); c.quadraticCurveTo(80, 120, 74, 0); c.quadraticCurveTo(50, 30, 30, 26); c.quadraticCurveTo(fx, 60 + fy, -30, 26); c.quadraticCurveTo(-50, 30, -74, 0); c.closePath(); }, '#f4f4f6', { lw: 5 }); shape(c, c => { c.moveTo(fx - 30, 34 + fy); c.quadraticCurveTo(fx - 14, 20 + fy, fx, 28 + fy); c.quadraticCurveTo(fx + 14, 20 + fy, fx + 30, 34 + fy); c.closePath(); }, '#ffffff', { lw: 4 }); if (['aberta', 'grito', 'meia', 'o', 'triste'].includes(P.boca)) ellipse(c, fx * 0.9, 50 + fy, 12, 8, '#8e1f2a', { lw: 4 }); }; return P; }
+// objetos nas mãos
+export const travessa = (tipo) => (c, s, t) => {
+  c.save(); c.translate(-s * 30, -8);
+  ellipse(c, 0, 0, 90, 26, '#f2efe8', { lw: 5 });
+  if (tipo === 'pave') { rrect(c, -70, -50, 140, 50, 10, '#f2e2b8', { lw: 5 }); for (let i = 0; i < 3; i++) line(c, [[-64, -38 + i * 14], [64, -38 + i * 14]], ['#8a5a2a', '#f8f0d8', '#c89a5a'][i], 6); for (let i = 0; i < 5; i++) circle(c, -50 + i * 25, -54, 7, '#5a3218', { lw: 2 }); }
+  if (tipo === 'arroz') { shape(c, c => { c.moveTo(-80, -4); c.quadraticCurveTo(0, -70, 80, -4); c.closePath(); }, '#f6f2e6', { lw: 5 }); for (let i = 0; i < 14; i++) { const r = Math.sin(i * 12.9) * 0.5 + 0.5, q = Math.sin(i * 7.3) * 0.5 + 0.5; ellipse(c, -60 + r * 120, -8 - q * 34 * (1 - Math.abs(r - 0.5) * 1.6), 6, 4.5, '#3a1a2a', { stroke: null }); } }
+  c.restore();
+};
+export const pratoMao = (n = 3, farofa = 1, passa = 0) => (c, s) => {
+  c.save(); c.translate(-s * 26, -6); ellipse(c, 0, 0, 74, 20, '#f6f4ee', { lw: 5 });
+  if (farofa > 0) ellipse(c, 18, -8, 34 * farofa, 10 * farofa, '#e0b060', { stroke: null });
+  for (let i = 0; i < n; i++) rrect(c, -46 + i * 20, -22 - (i % 2) * 6, 26, 18, 6, '#8a4a2a', { lw: 3 });
+  if (passa) ellipse(c, 0, -14, 7, 5, '#3a1a2a', { stroke: null });
+  c.restore();
+};
+export const presente = () => (c, s) => { c.save(); c.translate(-s * 40, -20); rrect(c, -40, -40, 80, 70, 4, '#2a6a4a', { lw: 4 }); rrect(c, -6, -40, 12, 70, 0, '#e8c040', { stroke: null }); rrect(c, -40, -12, 80, 12, 0, '#e8c040', { stroke: null }); for (const s2 of [-1, 1]) ellipse(c, s2 * 16, -48, 16, 10, '#e8c040', { lw: 3 }); c.restore(); };
+export const garfo = () => (c, s) => { c.save(); c.rotate(-0.5 * s); line(c, [[0, 0], [0, -60]], '#c8c8d0', 6); for (let k = -1; k <= 1; k++) line(c, [[k * 6, -60], [k * 6, -80]], '#c8c8d0', 4); rrect(c, -8, -78, 26, 16, 6, '#8a4a2a', { lw: 3 }); c.restore(); };
+
+// ================== "Saudade" ==================
+// NICO — criança (~10): cabelo castanho curto, camiseta vermelha, bermuda jeans, tênis branco
+const CAB_NICO = '#5a3a22';
+export const nico = () => menino({ pele: '#e6b48e', roupa: '#d8302a', bermudaCor: '#3a6ab0', chinelo: '#f6f6f2', cabelo: cabeloMenino(CAB_NICO), olhos: '#5a3a1e' });
+// NICO adulto (~20): mesmos traços, cabelo castanho, moletom cinza-azulado, jeans, tênis branco
+export const nicoAdulto = () => adulto({ pele: '#e6b48e', roupa: '#4a5670', perna: '#34507a', sapato: '#f2f2ec', olhos: '#5a3a1e', sob: '#1a1210', curta: false, cabeloFrente: cabeloMenino(CAB_NICO),
+  extra: (c) => { shape(c, c => { c.moveTo(-40, -238); c.quadraticCurveTo(0, -200, 40, -238); }, null, { stroke: '#3a4458', lw: 8 }); line(c, [[-14, -226], [-18, -180]], '#d8dce6', 4); line(c, [[14, -226], [18, -180]], '#d8dce6', 4); } }, { s: 1.0, olho: 0.86, blush: 0.15, cab: 0.82 });
+// de costas: cobre o rosto com o cabelo
+export function costas(c, P) { const [hx, hy] = P.cabeca(); const r = 76 * P.s * (P.d.cab || 1); circle(c, hx, hy - 4 * P.s, r, CAB_NICO, { lw: 5 }); ellipse(c, hx - r * 0.3, hy - r * 0.5, r * 0.3, r * 0.12, 'rgba(255,255,255,0.15)', { stroke: null }, -0.4); }
+
+// ================== "Pais envelhecendo" ==================
+const CAB_FILHO = '#151517';
+// FILHO: criança (~7), adolescente, adulto — cabelo preto curto, camiseta azul
+export const filhoCrianca = () => menino({ s: 0.66, pele: '#e8b892', roupa: '#2f7fe0', bermudaCor: '#e2a040', chinelo: '#f2f2ec', cabelo: cabeloMenino(CAB_FILHO), olhos: '#3a2414' });
+export const filhoJovem = () => { const P = menino({ s: 0.86, pele: '#e8b892', roupa: '#2f7fe0', bermudaCor: '#3a5a8a', chinelo: '#f2f2ec', cabelo: cabeloMenino(CAB_FILHO), olhos: '#3a2414' }); P.d.cab = 0.9; return P; };
+export const filhoAdulto = () => adulto({ pele: '#e8b892', roupa: '#2a5aa8', perna: '#2a3448', sapato: '#f2f2ec', olhos: '#3a2414', sob: '#101014', cabeloFrente: cabeloMenino(CAB_FILHO) }, { s: 1.0, olho: 0.86, blush: 0.15, cab: 0.82 });
+// PAI: cabelo preto curto, barba discreta — jovem ou grisalho
+const cabPai = (cor, mechas = 0) => (c) => { shape(c, c => { c.moveTo(-80, 0); c.quadraticCurveTo(-86, -90, 0, -94); c.quadraticCurveTo(86, -90, 80, 0); c.quadraticCurveTo(54, -54, 0, -56); c.quadraticCurveTo(-54, -54, -80, 0); c.closePath(); }, cor); for (let k = 0; k < mechas; k++) line(c, [[-60 + k * 30, -70 + (k % 2) * 8], [-48 + k * 30, -52]], '#e8e8ec', 4); };
+export const paiFam = (velho = false) => adulto({ pele: '#d9a37a', roupa: velho ? '#7a5a44' : '#c8443a', perna: '#3a3a44', sapato: '#3a2a20', olhos: '#3a2414', sob: velho ? '#9a9aa0' : '#1a1210', cabeloFrente: cabPai(velho ? '#8a8a90' : '#1a1410', velho ? 5 : 0), curta: !velho }, { barba: velho ? '#c8c8cc' : '#1a1410', rugas: velho, s: 1.06, olho: 0.8, blush: 0.12 });
+// MÃE: cabelo castanho escuro, coque solto — jovem ou com fios brancos
+const cabMae = (cor, brancos = 0) => (c) => { shape(c, c => { c.moveTo(-86, 40); c.quadraticCurveTo(-96, -96, 0, -98); c.quadraticCurveTo(96, -96, 86, 40); c.quadraticCurveTo(70, -40, 10, -58); c.quadraticCurveTo(-60, -40, -86, 40); c.closePath(); }, cor); circle(c, 40, -100, 30, cor); for (let k = 0; k < brancos; k++) line(c, [[-50 + k * 26, -84], [-60 + k * 30, -30]], 'rgba(240,240,244,0.85)', 4); };
+export const maeFam = (velha = false) => adulto({ pele: '#eec4a2', roupa: velha ? '#6a7a9a' : '#e2775c', perna: '#3a4060', sapato: '#5a3a2a', olhos: '#4a2a1a', sob: '#3a2414', barra: -90, largura: 76, cabeloFrente: cabMae('#4a2a1a', velha ? 4 : 0) }, { rugas: velha, s: 1.0, olho: 0.86, blush: 0.2 });
+
+// ================== "Silêncio depois do término" ==================
+const CAB_RAUL = '#1a1614';
+const cabRaul = (c) => { shape(c, c => { c.moveTo(-82, 6); c.quadraticCurveTo(-92, -86, -16, -100); c.quadraticCurveTo(70, -108, 86, -22); c.lineTo(82, 6); c.quadraticCurveTo(74, -34, 48, -48); c.lineTo(30, -36); c.quadraticCurveTo(0, -60, -30, -40); c.quadraticCurveTo(-60, -50, -82, 6); c.closePath(); }, CAB_RAUL); ellipse(c, -30, -80, 18, 5, 'rgba(255,255,255,0.12)', { stroke: null }, -0.3); };
+// RAUL — jovem adulto, cabelo escuro, camiseta cinza simples, expressão cansada
+export const raul = () => adulto({ pele: '#e0b896', roupa: '#6a7280', perna: '#2a3040', sapato: '#d8d8d4', olhos: '#3a2a1e', sob: CAB_RAUL, cabeloFrente: cabRaul }, { olheira: 'rgba(80,70,110,0.5)', s: 1.0, olho: 0.84, blush: 0.08, cab: 0.82 });
+// LIA — nas lembranças: cabelo castanho-avermelhado longo, suéter mostarda
+export const lia = () => adulto({ pele: '#f0c8a8', roupa: '#e0a030', perna: '#3a4a6a', sapato: '#8a3a3a', olhos: '#4a2a1a', sob: '#7a3a1a', barra: -96, largura: 74,
+  cabeloFrente: (c) => { shape(c, c => { c.moveTo(-90, 90); c.quadraticCurveTo(-104, -100, 0, -102); c.quadraticCurveTo(104, -100, 90, 90); c.quadraticCurveTo(80, -20, 34, -58); c.quadraticCurveTo(-30, -40, -74, -40); c.quadraticCurveTo(-84, 20, -90, 90); c.closePath(); }, '#8a3a1e'); } }, { s: 0.96, olho: 0.88, blush: 0.3, cab: 0.82 });
+export function costasRaul(c, P) { const [hx, hy] = P.cabeca(); const r = 74 * P.s * (P.d.cab || 1) + 4; circle(c, hx, hy - 3, r, CAB_RAUL, { lw: 5 }); }
+export const celularMao = (luz = 0) => (c, s) => { c.save(); c.rotate(-0.2 * s); rrect(c, -20, -66, 40, 72, 7, '#16161c', { lw: 4 }); rrect(c, -15, -60, 30, 58, 3, luz > 0 ? '#bfe0ff' : '#2a3040', { stroke: null }); c.restore(); if (luz > 0) glow(c, 0, -30, 60, '#bfe0ff', 0.5 * luz); };
+
+// ================== "Por que algumas pessoas preferem ficar sozinhas?" (episódio longo 16:9) ==================
+const CAB_CAIOS = '#121214';
+const cabCaio = (c, p, t) => { const v = (p && p.vento) || 0, w = Math.sin((t || 0) * 7) * 5 * v; shape(c, c => { c.moveTo(-84, 8); c.lineTo(-96, -38); c.lineTo(-80, -46); c.lineTo(-94, -86); c.lineTo(-52, -80); c.lineTo(-48 + w, -120); c.lineTo(-14, -92); c.lineTo(10 - w, -130); c.lineTo(30, -92); c.lineTo(68 + w, -112); c.lineTo(62, -68); c.lineTo(98, -56); c.lineTo(84, 8); c.lineTo(64, -36); c.lineTo(38, -50); c.lineTo(12, -34); c.lineTo(-14, -54); c.lineTo(-42, -34); c.lineTo(-62, -42); c.closePath(); }, CAB_CAIOS); ellipse(c, -28, -84, 18, 5, 'rgba(255,255,255,0.14)', { stroke: null }, -0.4); };
+// CAIO — moletom azul-marinho com capuz e cordões, calça escura
+export const caioS = () => adulto({ pele: '#c8946a', roupa: '#1f2a48', perna: '#22252e', sapato: '#e8e8e2', olhos: '#5a361a', sob: CAB_CAIOS, curta: false, cabeloFrente: cabCaio,
+  extra: (c) => { shape(c, c => { c.moveTo(-48, -240); c.quadraticCurveTo(0, -196, 48, -240); }, null, { stroke: '#2c3a60', lw: 10 }); line(c, [[-14, -224], [-18, -176]], '#d8dce6', 4); line(c, [[14, -224], [18, -176]], '#d8dce6', 4); rrect(c, -40, -150, 80, 30, 8, '#1a2440', { lw: 3 }); } }, { s: 1.0, olho: 0.86, blush: 0.12, cab: 0.82 });
+export function costasCaio(c, P) { const [hx, hy] = P.cabeca(); const r = 74 * P.s * (P.d.cab || 1) + 4; circle(c, hx, hy - 3, r, CAB_CAIOS, { lw: 5 }); shape(c, c => { c.moveTo(hx - r, hy + r * 0.6); c.quadraticCurveTo(hx, hy + r * 1.2, hx + r, hy + r * 0.6); }, '#1f2a48', { lw: 5 }); }
+// amigos próximos
+export const amigoRafa = () => adulto({ pele: '#8a5a3c', roupa: '#d8743a', perna: '#3a3a44', sapato: '#2a2a30', olhos: '#2a1610', sob: '#141010', cabeloFrente: (c) => { for (let i = 0; i < 11; i++) { const a = Math.PI * (1.0 + i * 0.1); circle(c, Math.cos(a) * 78, -6 + Math.sin(a) * 78, 24, '#141010', { lw: 4 }); } for (const [x, y] of [[-30, -66], [0, -78], [30, -66]]) circle(c, x, y, 23, '#141010', { lw: 4 }); } }, { s: 1.02, olho: 0.84, cab: 0.82 });
+export const amigaNina = () => adulto({ pele: '#f0c8a8', roupa: '#3aa58a', perna: '#3a4060', sapato: '#f2f2ec', olhos: '#3a5a7a', sob: '#2a1a10', barra: -96, largura: 72, cabeloFrente: (c) => { shape(c, c => { c.moveTo(-90, 40); c.quadraticCurveTo(-100, -100, 0, -102); c.quadraticCurveTo(100, -100, 90, 40); c.lineTo(60, 40); c.quadraticCurveTo(60, -40, 0, -50); c.quadraticCurveTo(-60, -40, -60, 40); c.closePath(); }, '#2a1a10'); } }, { s: 0.96, olho: 0.88, blush: 0.3, cab: 0.82 });
+export const timida = () => adulto({ pele: '#e8b892', roupa: '#b07ad0', perna: '#4a4a5a', sapato: '#f2f2ec', olhos: '#3a2414', sob: '#5a2a1a', barra: -96, largura: 72, cabeloFrente: (c) => { shape(c, c => { c.moveTo(-86, 90); c.quadraticCurveTo(-100, -100, 0, -102); c.quadraticCurveTo(100, -100, 86, 90); c.quadraticCurveTo(70, -30, 0, -54); c.quadraticCurveTo(-70, -30, -86, 90); c.closePath(); }, '#6a3a1a'); } }, { s: 0.95, olho: 0.9, blush: 0.4, cab: 0.82 });
+export const isolado = () => adulto({ pele: '#e0b896', roupa: '#7a8070', perna: '#2a3040', sapato: '#d8d8d4', olhos: '#3a2a1e', sob: '#3a2a20', cabeloFrente: (c) => shape(c, c => { c.moveTo(-80, 0); c.quadraticCurveTo(-86, -90, 0, -94); c.quadraticCurveTo(86, -90, 80, 0); c.quadraticCurveTo(54, -54, 0, -56); c.quadraticCurveTo(-54, -54, -80, 0); c.closePath(); }, '#6a4a2a') }, { olheira: 'rgba(80,70,110,0.5)', s: 1.0, olho: 0.84, cab: 0.82 });
+// figurantes (cores variadas, mesmo traço)
+const FIG = [['#e2575c', '#d9a37a', '#2a1a10'], ['#2f7fe0', '#f0c8a8', '#6a3a1a'], ['#35a868', '#8a5a3c', '#141010'], ['#f4c430', '#e8b892', '#3a2414'], ['#8a5cc7', '#c8906a', '#1a1210'], ['#e0773a', '#f2cdb0', '#8a5a2a']];
+export const figurante = (i) => { const [roupa, pele, cab] = FIG[i % FIG.length]; const mulher = i % 2; return adulto({ pele, roupa, perna: ['#3a3a44', '#3a4a6a', '#5a4a3a'][i % 3], sapato: '#2a2a30', olhos: '#2a1a12', sob: cab, barra: mulher ? -96 : -126, largura: mulher ? 72 : 56,
+  cabeloFrente: mulher ? (c) => { shape(c, c => { c.moveTo(-86, 60); c.quadraticCurveTo(-98, -98, 0, -100); c.quadraticCurveTo(98, -98, 86, 60); c.quadraticCurveTo(70, -36, 0, -54); c.quadraticCurveTo(-70, -36, -86, 60); c.closePath(); }, cab); } : (c) => shape(c, c => { c.moveTo(-80, 0); c.quadraticCurveTo(-86, -90, 0, -94); c.quadraticCurveTo(86, -90, 80, 0); c.quadraticCurveTo(54, -54, 0, -56); c.quadraticCurveTo(-54, -54, -80, 0); c.closePath(); }, cab) }, { s: 0.92 + (i % 3) * 0.05, olho: 0.86, cab: 0.82 }); };
+export const celular2 = (luz = 1) => (c, s) => { c.save(); c.rotate(-0.2 * s); rrect(c, -20, -66, 40, 72, 7, '#16161c', { lw: 4 }); rrect(c, -15, -60, 30, 58, 3, luz > 0 ? '#bfe0ff' : '#2a3040', { stroke: null }); c.restore(); };
+export const livroMao = () => (c, s) => { c.save(); c.rotate(-0.15 * s); rrect(c, -40, -70, 80, 60, 4, '#c84a3a', { lw: 4 }); line(c, [[0, -70], [0, -10]], '#8a2a20', 3); c.restore(); };
+export const canecaMao = () => (c, s, t) => { rrect(c, -22, -44, 44, 44, 8, '#f2efe6', { lw: 4 }); shape(c, c => c.arc(26, -22, 11, -1.3, 1.3), null, { lw: 5 }); for (let i = 0; i < 2; i++) { const u = (t * 0.5 + i / 2) % 1; line(c, [[-6 + i * 12, -52 - u * 40], [-2 + i * 12 + Math.sin(t * 3 + i) * 5, -68 - u * 40]], '#ffffff', 4, 1 - u); } };
+export const caioCrianca = () => menino({ s: 0.68, pele: '#c8946a', roupa: '#3a5aa0', bermudaCor: '#2a2f45', chinelo: '#e8e8e2', olhos: '#5a361a', cabelo: (c) => cabCaio(c) });
+export const crianca = (i) => menino({ s: 0.66 + (i % 3) * 0.04, pele: FIG[i % 6][1], roupa: FIG[(i + 2) % 6][0], bermudaCor: ['#3a6ab0', '#2a2a30', '#e2a040'][i % 3], chinelo: '#f2f2ea', cabelo: cabeloMenino(FIG[i % 6][2]) });
+
+// ================== "A estranha sensação de visitar um lugar da infância" ==================
+const CAB_LU = '#3a2416';
+const cabLeve = (c, p, t) => { const v = (p && p.vento) || 0, w = Math.sin((t || 0) * 6) * 4 * v; shape(c, c => { c.moveTo(-84, 6); c.quadraticCurveTo(-98, -70, -46, -98); c.quadraticCurveTo(-30, -122 + w, 0, -110); c.quadraticCurveTo(26, -128 - w, 54, -102); c.quadraticCurveTo(100, -76, 84, 6); c.quadraticCurveTo(76, -36, 52, -50); c.quadraticCurveTo(40, -36, 22, -56); c.quadraticCurveTo(0, -38, -18, -58); c.quadraticCurveTo(-40, -36, -56, -50); c.quadraticCurveTo(-76, -38, -84, 6); c.closePath(); }, CAB_LU); shape(c, c => { c.moveTo(-20, -104); c.quadraticCurveTo(-8, -140 + w, 14, -132); c.quadraticCurveTo(0, -122, 2, -106); c.closePath(); }, CAB_LU, { lw: 5 }); ellipse(c, -30, -86, 18, 5, 'rgba(255,255,255,0.14)', { stroke: null }, -0.4); };
+// LUCAS adulto (~22): camiseta bege, calça jeans azul, tênis branco
+export const lucas = () => adulto({ pele: '#e2b48e', roupa: '#e2cfa8', perna: '#3e5f94', sapato: '#f6f6f2', olhos: '#5a3a1e', sob: CAB_LU, cabeloFrente: cabLeve }, { s: 1.0, olho: 0.86, blush: 0.15, cab: 0.8 });
+// LUCAS criança (~8): mesmo rosto/cabelo, camiseta bege, bermuda jeans, tênis branco
+export const lucasCrianca = () => menino({ s: 0.66, pele: '#e2b48e', roupa: '#e2cfa8', bermudaCor: '#3e5f94', chinelo: '#f6f6f2', olhos: '#5a3a1e', cabelo: cabLeve });
+export function costasLucas(c, P) { const [hx, hy] = P.cabeca(); const r = 74 * P.s * (P.d.cab || 1) + 5 * P.s; circle(c, hx, hy - 6 * P.s, r, CAB_LU, { lw: 5 }); for (const s of [-1, 1]) ellipse(c, hx + s * r * 0.98, hy + 6 * P.s, 10 * P.s, 16 * P.s, P.d.pele, { lw: 4 }); ellipse(c, hx - r * 0.3, hy - r * 0.55, r * 0.3, r * 0.1, 'rgba(255,255,255,0.15)', { stroke: null }, -0.4); }
+// Lucas adolescente (~15): mesmo rosto e cabelo, camiseta azul
+export const lucasAdolescente = () => adulto({ pele: '#e2b48e', roupa: '#5a8ac8', perna: '#3e5f94', sapato: '#f6f6f2', olhos: '#5a3a1e', sob: CAB_LU, cabeloFrente: cabLeve }, { s: 0.86, olho: 0.9, blush: 0.2, cab: 0.84 });
+
+// ================== "O corredor" (comédia) ==================
+const cabCurtoPreto = (c) => { shape(c, c => { c.moveTo(-84, -4); c.quadraticCurveTo(-92, -100, 0, -104); c.quadraticCurveTo(92, -100, 84, -4); c.quadraticCurveTo(76, -46, 50, -60); c.lineTo(34, -48); c.lineTo(18, -64); c.lineTo(0, -50); c.lineTo(-18, -66); c.lineTo(-36, -50); c.lineTo(-54, -60); c.quadraticCurveTo(-76, -46, -84, -4); c.closePath(); }, '#111014'); ellipse(c, -28, -82, 20, 6, 'rgba(255,255,255,0.15)', { stroke: null }, -0.35); };
+// ZÉ (protagonista): cabelo preto curto, camiseta preta, jeans, tênis branco — cabeça grande, olhos expressivos
+export const ze = () => adulto({ pele: '#dca984', roupa: '#1e1e24', perna: '#3e5f94', sapato: '#f6f6f2', olhos: '#2a1a10', sob: '#111014', cabeloFrente: cabCurtoPreto }, { s: 1.0, olho: 1.05, blush: 0.2, cab: 1.0 });
+// O OUTRO: cabelo castanho, camiseta azul, calça escura, sério e educado
+export const outro = () => adulto({ pele: '#eec4a2', roupa: '#3a7ad8', perna: '#2a2e3a', sapato: '#3a3a44', olhos: '#4a3020', sob: '#6a4026', cabeloFrente: (c) => { shape(c, c => { c.moveTo(-84, 6); c.quadraticCurveTo(-92, -98, 0, -102); c.quadraticCurveTo(92, -98, 84, 6); c.quadraticCurveTo(70, -40, 20, -54); c.quadraticCurveTo(-30, -70, -84, 6); c.closePath(); }, '#6a4026'); } }, { s: 1.0, olho: 0.95, blush: 0.15, cab: 0.98 });
+
+// ================== "O pé virado" — novo padrão visual (cabeça branca redonda, olhos grandes) ==================
+const BRANCO = '#fbf7ef';
+const cabRapaz = (c) => { shape(c, c => { c.moveTo(-84, 0); c.quadraticCurveTo(-96, -96, -10, -106); c.quadraticCurveTo(70, -112, 90, -50); c.lineTo(84, 0); c.quadraticCurveTo(74, -40, 46, -50); c.lineTo(52, -70); c.lineTo(24, -56); c.lineTo(14, -78); c.lineTo(-8, -58); c.lineTo(-22, -76); c.lineTo(-40, -54); c.quadraticCurveTo(-70, -44, -84, 0); c.closePath(); }, '#3a2618'); ellipse(c, -24, -86, 24, 7, 'rgba(255,255,255,0.18)', { stroke: null }, -0.3); };
+// DUDU (protagonista): cabelo castanho-escuro, camiseta laranja, calça jeans, tênis branco de sola vermelha
+export const rapaz = () => { const P = adulto({ pele: BRANCO, roupa: '#f07a34', perna: '#35598f', sapato: '#f6f4ee', olhos: '#4a2c18', sob: '#2a1a10', cabeloFrente: cabRapaz,
+  extra: (c) => { shape(c, c => { c.moveTo(-24, -236); c.quadraticCurveTo(0, -216, 24, -236); }, null, { stroke: '#c85a20', lw: 6 }); rrect(c, 14, -206, 24, 22, 4, '#e0662a', { lw: 3 }); } }, { s: 1.0, olho: 1.08, blush: 0.25, cab: 1.0 });
+  P.d.volume = true; P.d.sola = '#e2473a'; return P; };
+// pedestres ao fundo (mesmo estilo)
+const PED = [['#3a8ad8', '#2a1a10'], ['#e2575c', '#6a3a1a'], ['#35a868', '#141010'], ['#f4c430', '#3a2414'], ['#8a5cc7', '#1a1210'], ['#2fb5a5', '#8a5a2a']];
+export const pedestre = (i) => { const [roupa, cab] = PED[i % PED.length]; const mulher = i % 2; const P = adulto({ pele: BRANCO, roupa, perna: ['#3a3a44', '#3a4a6a', '#5a4a3a'][i % 3], sapato: '#2a2a30', olhos: '#2a1a12', sob: cab, barra: mulher ? -96 : -126, largura: mulher ? 72 : 56,
+  cabeloFrente: mulher ? (c) => { shape(c, c => { c.moveTo(-86, 60); c.quadraticCurveTo(-98, -98, 0, -100); c.quadraticCurveTo(98, -98, 86, 60); c.quadraticCurveTo(70, -36, 0, -54); c.quadraticCurveTo(-70, -36, -86, 60); c.closePath(); }, cab); } : (c) => shape(c, c => { c.moveTo(-80, 0); c.quadraticCurveTo(-86, -90, 0, -94); c.quadraticCurveTo(86, -90, 80, 0); c.quadraticCurveTo(54, -54, 0, -56); c.quadraticCurveTo(-54, -54, -80, 0); c.closePath(); }, cab) }, { s: 0.92 + (i % 3) * 0.05, olho: 0.9, cab: 0.9 }); P.d.volume = true; return P; };
+
+// ================== "25 anos" — protagonista (padrão novo) ==================
+const CAB_JOVEM = '#16131a';
+const cabJovem = (c) => { shape(c, c => { c.moveTo(-84, 6); c.lineTo(-96, -34); c.lineTo(-82, -48); c.lineTo(-92, -82); c.lineTo(-56, -84); c.lineTo(-52, -116); c.lineTo(-20, -96); c.lineTo(4, -122); c.lineTo(24, -96); c.lineTo(62, -110); c.lineTo(58, -74); c.lineTo(94, -62); c.lineTo(84, 6); c.lineTo(70, -30); c.lineTo(46, -44); c.lineTo(32, -62); c.lineTo(12, -44); c.lineTo(-10, -62); c.lineTo(-26, -40); c.lineTo(-56, -52); c.closePath(); }, CAB_JOVEM); ellipse(c, -30, -86, 22, 6, 'rgba(255,255,255,0.14)', { stroke: null }, -0.3); };
+// JOVEM (~20 anos): cabelo preto curto bagunçado, olhos castanhos, olheiras, magro, camiseta preta, jeans, tênis simples
+export const jovem = () => { const P = adulto({ pele: '#fbf7ef', roupa: '#1c1b21', perna: '#3e5f94', sapato: '#e8e6e0', olhos: '#5a3418', sob: CAB_JOVEM, largura: 50, cabeloFrente: cabJovem,
+  extra: (c) => shape(c, c => { c.moveTo(-24, -236); c.quadraticCurveTo(0, -218, 24, -236); }, null, { stroke: '#3a3842', lw: 6 }) }, { olheira: 'rgba(110,100,150,0.55)', s: 1.0, olho: 1.0, blush: 0.12, cab: 0.98 });
+  P.d.volume = true; P.d.sola = '#9a9aa4'; return P; };
+// nuca (ele de costas): cobre o rosto com o cabelo
+export function nucaJovem(c, P) { const [hx, hy] = P.cabeca(); const r = 74 * P.s * (P.d.cab || 1); circle(c, hx, hy, r, '#fbf7ef', { lw: 6 }); shape(c, cc => { cc.arc(hx, hy - 4 * P.s, r + 3, Math.PI * 0.92, Math.PI * 2.08); cc.quadraticCurveTo(hx, hy + r * 0.25, hx - r - 2, hy + r * 0.1); cc.closePath(); }, CAB_JOVEM, { lw: 5 }); for (const s of [-1, 1]) ellipse(c, hx + s * r * 0.98, hy + 8 * P.s, 10 * P.s, 16 * P.s, '#fbf7ef', { lw: 4 }); }
+
+// ================== "A última mensagem" (padrão novo, cabeça branca) ==================
+const PELE_N = '#fbf7ef';
+const cabRaspado = (cor) => (c) => { shape(c, cc => { cc.moveTo(-80, -6); cc.quadraticCurveTo(-88, -92, 0, -96); cc.quadraticCurveTo(88, -92, 80, -6); cc.quadraticCurveTo(70, -52, 0, -58); cc.quadraticCurveTo(-70, -52, -80, -6); cc.closePath(); }, cor, { lw: 5 }); for (let i = 0; i < 9; i++) line(c, [[-56 + i * 14, -70 - Math.abs(i - 4) * 2], [-54 + i * 14, -64 - Math.abs(i - 4) * 2]], 'rgba(255,255,255,0.12)', 3); };
+// camuflado verde: manchas sobre a farda
+function camuflado(c) { c.save(); c.beginPath(); c.moveTo(-40, -234); c.quadraticCurveTo(0, -246, 40, -234); c.lineTo(52, -204); c.lineTo(46, -150); c.lineTo(52, -126); c.lineTo(-52, -126); c.lineTo(-46, -150); c.lineTo(-52, -204); c.closePath(); c.clip();
+  for (const [x, y, rx, ry, cor] of [[-26, -220, 18, 10, '#4a5a32'], [18, -200, 22, 12, '#7a7a52'], [-10, -170, 20, 9, '#3a4428'], [30, -150, 16, 10, '#4a5a32'], [-34, -146, 16, 8, '#7a7a52'], [6, -136, 18, 7, '#3a4428'], [36, -228, 12, 7, '#3a4428']]) ellipse(c, x, y, rx, ry, cor, { stroke: null }, 0.4);
+  c.restore(); rrect(c, -50, -142, 100, 14, 4, '#2a2a22', { lw: 3 }); line(c, [[0, -236], [0, -130]], 'rgba(0,0,0,0.25)', 3); for (const sx of [-1, 1]) rrect(c, sx * 30 - 12, -214, 24, 20, 3, '#5a6a3a', { lw: 3 }); }
+// LUCAS (19): cabelo preto bem curto, olhos castanhos, magro e atlético, uniforme camuflado verde
+export const lucasSoldado = () => { const P = adulto({ pele: PELE_N, roupa: '#5f6e3e', perna: '#56643a', sapato: '#1e1c1a', olhos: '#5a3418', sob: '#141216', curta: false, largura: 52, cabeloFrente: cabRaspado('#141216'), extra: camuflado }, { s: 1.0, olho: 1.0, blush: 0.15, cab: 0.96 });
+  P.d.volume = true; P.d.manga = '#56643a'; return P; };
+// LUCAS de roupa comum (em casa): camiseta cinza, jeans
+export const lucasCasa = () => { const P = adulto({ pele: PELE_N, roupa: '#6a7280', perna: '#3e5f94', sapato: '#2a2a30', olhos: '#5a3418', sob: '#141216', largura: 52, cabeloFrente: cabRaspado('#141216') }, { s: 1.0, olho: 1.0, blush: 0.15, cab: 0.96 }); P.d.volume = true; return P; };
+// LUCAS criança (~8)
+export const lucasMenino = () => { const P = menino({ s: 0.68, pele: PELE_N, roupa: '#e2473a', bermudaCor: '#3a6ab0', chinelo: '#f2f2ea', olhos: '#5a3418', cabelo: cabeloMenino('#141216') }); P.d.volume = true; return P; };
+// PAI (~45): cabelo preto curto com fios grisalhos, bigode, camisa xadrez vermelha, jeans
+const cabPaiN = (c) => { shape(c, cc => { cc.moveTo(-82, 0); cc.quadraticCurveTo(-90, -96, 0, -100); cc.quadraticCurveTo(90, -96, 82, 0); cc.quadraticCurveTo(72, -50, 20, -60); cc.quadraticCurveTo(-40, -64, -82, 0); cc.closePath(); }, '#1e1a1a', { lw: 5 }); for (const s of [-1, 1]) shape(c, cc => { cc.moveTo(s * 82, 0); cc.quadraticCurveTo(s * 86, -30, s * 74, -44); cc.lineTo(s * 66, -10); cc.closePath(); }, '#9a9aa2', { stroke: null }); };
+function xadrez(c) { c.save(); c.beginPath(); c.moveTo(-40, -234); c.quadraticCurveTo(0, -246, 40, -234); c.lineTo(52, -204); c.lineTo(46, -150); c.lineTo(56, -126); c.lineTo(-56, -126); c.lineTo(-46, -150); c.lineTo(-52, -204); c.closePath(); c.clip(); for (let x = -60; x < 60; x += 24) line(c, [[x, -250], [x, -110]], 'rgba(40,10,10,0.35)', 8); for (let y = -240; y < -110; y += 24) line(c, [[-60, y], [60, y]], 'rgba(40,10,10,0.3)', 8); c.restore(); poly(c, [[-18, -238], [0, -220], [18, -238]], '#8a2a2a', { lw: 3 }); for (let y = -214; y < -130; y += 22) circle(c, 0, y, 3.5, '#f2e8d8', { stroke: null }); }
+export const pai = () => { const P = adulto({ pele: PELE_N, roupa: '#b83a32', perna: '#3e5070', sapato: '#4a3424', olhos: '#4a2c18', sob: '#1e1a1a', curta: false, largura: 60, cabeloFrente: cabPaiN, extra: xadrez }, { s: 1.06, olho: 0.88, blush: 0.1, cab: 0.9, bigode: '#1e1a1a', rugas: true });
+  P.d.volume = true; P.d.manga = '#b83a32'; return P; };
+// MÃE (~45): cabelo castanho preso em coque, cardigã lilás, saia azul
+const cabMaeN = (c) => { circle(c, 0, -104, 30, '#5a3420', { lw: 5 }); shape(c, cc => { cc.moveTo(-84, 30); cc.quadraticCurveTo(-96, -96, 0, -98); cc.quadraticCurveTo(96, -96, 84, 30); cc.quadraticCurveTo(76, -44, 0, -58); cc.quadraticCurveTo(-76, -44, -84, 30); cc.closePath(); }, '#5a3420', { lw: 5 }); line(c, [[-30, -80], [10, -90]], 'rgba(255,255,255,0.15)', 5); };
+export const maeLucas = () => { const P = adulto({ pele: PELE_N, roupa: '#9a7ab8', perna: PELE_N, sapato: '#5a3a2a', olhos: '#4a2a1a', sob: '#4a2a18', barra: -84, largura: 76, cabeloFrente: cabMaeN,
+  extra: (c) => { rrect(c, -50, -160, 100, 70, 10, '#e8e2d6', { lw: 4 }); } }, { s: 0.96, olho: 0.9, blush: 0.2, cab: 0.9, brincos: '#e8c860' }); P.d.volume = true; P.d.manga = '#9a7ab8'; return P; };
+
+// ================== HÉRACLES (padrão novo, cabeça branca) ==================
+const PELE_G = '#fbf7ef';
+// capuz de pele de leão: cabeça do leão por cima da cabeça dele, juba dourada e franja escura
+const capuzLeao = (c) => {
+  for (let i = 0; i < 13; i++) { const a = Math.PI * (0.92 + i * 0.097), r = 104 + (i % 2) * 16; poly(c, [[Math.cos(a - 0.14) * 70, -20 + Math.sin(a - 0.14) * 70], [Math.cos(a) * r, -20 + Math.sin(a) * r], [Math.cos(a + 0.14) * 70, -20 + Math.sin(a + 0.14) * 70]], '#8a4a1a', { lw: 4 }); }
+  shape(c, cc => { cc.moveTo(-84, -4); cc.quadraticCurveTo(-92, -100, 0, -108); cc.quadraticCurveTo(92, -100, 84, -4); cc.quadraticCurveTo(60, -40, 0, -44); cc.quadraticCurveTo(-60, -40, -84, -4); cc.closePath(); }, '#d8a040', { lw: 5 });
+  for (const s of [-1, 1]) { circle(c, s * 58, -92, 18, '#d8a040', { lw: 4 }); ellipse(c, s * 26, -70, 12, 7, '#3a1a0a', { stroke: null }); }
+  ellipse(c, 0, -52, 26, 16, '#f0d090', { lw: 3 }); poly(c, [[-9, -58], [9, -58], [0, -50]], '#3a1a0a', { stroke: null });
+  for (let k = -3; k <= 3; k++) if (k) poly(c, [[k * 13 - 6, -40], [k * 13, -26 - (Math.abs(k) === 3 ? 6 : 0)], [k * 13 + 6, -40]], '#ffffff', { lw: 2 });
+  shape(c, cc => { cc.moveTo(-70, -16); cc.quadraticCurveTo(-40, -40, 0, -36); cc.quadraticCurveTo(40, -40, 70, -16); cc.quadraticCurveTo(40, -26, 0, -26); cc.quadraticCurveTo(-40, -26, -70, -16); cc.closePath(); }, '#1c1412', { stroke: null });
+};
+function vesteHeracles(c) {
+  shape(c, cc => { cc.moveTo(-40, -234); cc.quadraticCurveTo(-10, -240, 10, -232); cc.lineTo(-30, -150); cc.lineTo(-48, -152); cc.closePath(); }, PELE_G, { lw: 4 });   // ombro nu
+  for (const s of [-1, 1]) shape(c, cc => { cc.moveTo(s * 8, -214); cc.quadraticCurveTo(s * 30, -190, s * 42, -206); }, null, { stroke: 'rgba(60,20,10,0.35)', lw: 4 });
+  line(c, [[-40, -232], [40, -150]], '#6a4424', 12);
+  rrect(c, -54, -160, 108, 24, 6, '#c8963a', { lw: 4 }); circle(c, 0, -148, 10, '#f0d070', { lw: 3 });
+  for (let i = 0; i < 5; i++) rrect(c, -50 + i * 21, -136, 18, 30, 4, '#8a5a2a', { lw: 3 });
+  for (const s of [-1, 1]) { ellipse(c, s * 24, -238, 22, 14, '#d8a040', { lw: 4 }); for (let k = -1; k <= 1; k++) line(c, [[s * 24 + k * 8, -230], [s * 24 + k * 8, -222]], '#ffffff', 3); }
+}
+export const heracles = () => { const P = adulto({ pele: PELE_G, roupa: '#8a2e24', perna: PELE_G, sapato: '#6a4a2a', olhos: '#4a2c18', sob: '#1c1412', curta: true, largura: 70, barra: -104, cabeloFrente: capuzLeao, extra: vesteHeracles }, { barba: '#1c1412', s: 1.14, olho: 0.86, cab: 0.92, blush: 0.08 });
+  P.d.volume = true; P.d.capa = '#b07a2e'; P.d.sola = '#3a2414'; return P; };
+export const clava = (rot = -0.5) => (c, s) => { c.save(); c.rotate(rot * s); shape(c, cc => { cc.moveTo(-10, 30); cc.lineTo(10, 30); cc.lineTo(26, -170); cc.quadraticCurveTo(0, -200, -26, -170); cc.closePath(); }, '#7a4a24', { lw: 5 }); for (const [x, y] of [[-14, -120], [12, -150], [-6, -70], [16, -90]]) circle(c, x, y, 7, '#5a3418', { lw: 3 }); c.restore(); };
+export const tocha = () => (c, s, t) => { c.save(); c.rotate(-0.2 * s); rrect(c, -8, -110, 16, 120, 4, '#6a4424', { lw: 4 }); c.restore(); c.save(); c.translate(-Math.sin(0.2 * s) * 110 * s, -105); const f = 1 + 0.15 * Math.sin(t * 14); glow(c, 0, -30, 110, '#ffb030', 0.7); shape(c, cc => { cc.moveTo(-20, 0); cc.quadraticCurveTo(-22, -40, 0, -70 * f); cc.quadraticCurveTo(22, -40, 20, 0); cc.closePath(); }, '#ffb030', { lw: 3 }); ellipse(c, 0, -18, 9, 16, '#fff0a0', { stroke: null }); c.restore(); };
+export const corrente = () => (c, s, t) => { for (let k = 0; k < 6; k++) ellipse(c, s * (k * 16), 10 + k * 14 + Math.sin(t * 3 + k) * 3, 9, 14, null, { stroke: '#9aa0aa', lw: 5 }); };
+export const cavalinhoMao = () => (c) => { c.save(); c.scale(0.55, 0.55); rrect(c, -50, -40, 100, 40, 14, '#c8904a', { lw: 6 }); rrect(c, 30, -100, 30, 70, 10, '#c8904a', { lw: 6 }); ellipse(c, 60, -104, 30, 18, '#c8904a', { lw: 6 }); for (const k of [-34, 34]) { line(c, [[k, 0], [k, 20]], '#8a5a2a', 10); circle(c, k, 28, 12, '#6a4a2a', { lw: 4 }); } c.restore(); };
+// ZEUS: cabelo e barba brancos, coroa de louros, manto branco com faixa dourada
+const cabZeus = (c) => { shape(c, cc => { cc.moveTo(-86, 20); cc.quadraticCurveTo(-100, -100, 0, -106); cc.quadraticCurveTo(100, -100, 86, 20); cc.quadraticCurveTo(76, -40, 30, -54); cc.quadraticCurveTo(0, -40, -30, -54); cc.quadraticCurveTo(-76, -40, -86, 20); cc.closePath(); }, '#eceaf2', { lw: 5 }); for (let i = 0; i < 9; i++) { const a = Math.PI * (1.1 + i * 0.1); ellipse(c, Math.cos(a) * 84, -14 + Math.sin(a) * 84, 16, 8, '#e0b030', { lw: 3 }, a + Math.PI / 2); } };
+export const zeus = () => { const P = adulto({ pele: PELE_G, roupa: '#f4f0e6', perna: '#f4f0e6', sapato: '#c8a040', olhos: '#3a5a8a', sob: '#d8d8e0', curta: true, largura: 96, barra: -10, cabeloFrente: cabZeus, extra: (c) => { line(c, [[40, -234], [-46, -40]], '#e0b030', 14); } }, { barba: '#b8b8c8', bigode: '#b8b8c8', s: 1.16, olho: 0.84, rugas: true, cab: 0.9 }); P.d.volume = true; P.d.capa = '#3a5aa8'; return P; };
+export const raioMao = () => (c, s, t) => { c.save(); c.rotate(-0.3 * s); glow(c, 0, -80, 140, '#cfe4ff', 0.7 + 0.3 * Math.sin(t * 20)); poly(c, [[-10, 20], [14, -50], [-6, -50], [16, -140], [-22, -40], [0, -40], [-20, 20]], '#fff6b0', { lw: 4 }); c.restore(); };
+// HERA: cabelo escuro longo, diadema dourado, vestido branco-lilás com faixa roxa
+const cabHeraT = (c, P) => { const [x, y] = [0, -300]; shape(c, cc => { cc.moveTo(-70, -330); cc.quadraticCurveTo(-110, -200, -80, -150); cc.lineTo(80, -150); cc.quadraticCurveTo(110, -200, 70, -330); cc.closePath(); }, '#2a1a2a', { lw: 5 }); };
+const cabHera = (c) => { shape(c, cc => { cc.moveTo(-90, 40); cc.quadraticCurveTo(-104, -100, 0, -104); cc.quadraticCurveTo(104, -100, 90, 40); cc.quadraticCurveTo(80, -30, 30, -56); cc.quadraticCurveTo(0, -46, -30, -56); cc.quadraticCurveTo(-80, -30, -90, 40); cc.closePath(); }, '#2a1a2a', { lw: 5 }); shape(c, cc => { cc.moveTo(-70, -70); cc.lineTo(-40, -112); cc.lineTo(-20, -86); cc.lineTo(0, -126); cc.lineTo(20, -86); cc.lineTo(40, -112); cc.lineTo(70, -70); cc.quadraticCurveTo(0, -86, -70, -70); cc.closePath(); }, '#f0c040', { lw: 4 }); circle(c, 0, -100, 8, '#9a3ad8', { lw: 3 }); };
+export const hera = () => { const P = adulto({ pele: PELE_G, roupa: '#ece4f4', perna: '#ece4f4', sapato: '#c8a040', olhos: '#6a2a8a', sob: '#2a1a2a', curta: true, largura: 100, barra: -10, cabeloFrente: cabHera, cabeloTras: cabHeraT, extra: (c) => { line(c, [[-40, -234], [46, -40]], '#7a2aa8', 16); rrect(c, -50, -160, 100, 18, 6, '#e0b030', { lw: 3 }); } }, { batom: '#a02a5a', brincos: '#e8c040', s: 1.05, olho: 0.88, cab: 0.9 }); P.d.volume = true; P.d.capa = '#5a2a8a'; return P; };
+// MÉGARA (esposa) e os dois filhos
+const cabMegara = (c) => { shape(c, cc => { cc.moveTo(-88, 60); cc.quadraticCurveTo(-100, -100, 0, -102); cc.quadraticCurveTo(100, -100, 88, 60); cc.quadraticCurveTo(76, -30, 0, -54); cc.quadraticCurveTo(-76, -30, -88, 60); cc.closePath(); }, '#6a3a1a', { lw: 5 }); shape(c, cc => { cc.moveTo(-80, -40); cc.quadraticCurveTo(0, -80, 80, -40); }, null, { stroke: '#e0b030', lw: 8 }); };
+export const megara = () => { const P = adulto({ pele: PELE_G, roupa: '#2f8a86', perna: '#2f8a86', sapato: '#8a5a3a', olhos: '#4a2a1a', sob: '#6a3a1a', curta: true, largura: 90, barra: -30, cabeloFrente: cabMegara }, { brincos: '#e8c040', s: 0.98, olho: 0.9, blush: 0.25, cab: 0.88 }); P.d.volume = true; return P; };
+export const filhoH = (i) => { const P = menino({ s: i ? 0.56 : 0.64, pele: PELE_G, roupa: i ? '#6a9ad0' : '#d8a040', bermudaCor: i ? '#4a6a9a' : '#a8702a', chinelo: '#8a5a3a', olhos: '#4a2c18', cabelo: cabeloMenino(i ? '#6a3a1a' : '#1c1412') }); P.d.volume = true; return P; };
+// ATLAS: titã enorme, barba cinza, pele de pedra clara
+export const atlas = () => { const P = adulto({ pele: '#e8e0d4', roupa: '#5a5a6a', perna: '#e8e0d4', sapato: '#4a4a52', olhos: '#3a3a4a', sob: '#7a7a82', curta: true, largura: 80, barra: -90, cabeloFrente: (c) => shape(c, cc => { cc.moveTo(-84, 0); cc.quadraticCurveTo(-92, -96, 0, -100); cc.quadraticCurveTo(92, -96, 84, 0); cc.quadraticCurveTo(54, -54, 0, -56); cc.quadraticCurveTo(-54, -54, -84, 0); cc.closePath(); }, '#8a8a92', { lw: 5 }) }, { barba: '#8a8a92', rugas: true, s: 1.1, olho: 0.78, cab: 0.9 }); P.d.volume = true; return P; };
+
+// ================== TÊNIS NO FIO (padrão novo, cabeça branca) ==================
+const PELE_T = '#fbf7ef';
+// moletom com capuz levantado: capuz atrás da cabeça + bordas na frente
+const capuzTras = (cor) => (c) => { circle(c, 0, -296, 96, cor, { lw: 5 }); };
+const capuzFrente = (cor, cab) => (c) => { if (cab) shape(c, cc => { cc.moveTo(-64, -40); cc.quadraticCurveTo(0, -80, 64, -40); cc.quadraticCurveTo(0, -60, -64, -40); cc.closePath(); }, cab, { stroke: null }); shape(c, cc => { cc.arc(0, 4, 96, Math.PI * 0.8, Math.PI * 2.2); cc.arc(0, 4, 74, Math.PI * 2.2, Math.PI * 0.8, true); cc.closePath(); }, cor, { lw: 5 }); for (const s of [-1, 1]) line(c, [[s * 20, 70], [s * 24, 120]], '#e8e4dc', 4); };
+function moletom(cor) { return (c) => { rrect(c, -34, -190, 68, 36, 10, null, { stroke: 'rgba(0,0,0,0.25)', lw: 4 }); line(c, [[-30, -150], [30, -150]], 'rgba(0,0,0,0.2)', 4); }; }
+export const jovemCapuz = (i) => { const cores = ['#2a2c36', '#3a4a6a', '#4a2a2e', '#2e4a3a'], cabs = ['#141216', '#2a1a10', '#141216', '#3a2414'], cor = cores[i % 4];
+  const P = adulto({ pele: PELE_T, roupa: cor, perna: ['#2a3a5a', '#1e1e24', '#3a4a6a', '#2a2a30'][i % 4], sapato: ['#e8e4dc', '#d84a3a', '#f0f0ea', '#2a2a30'][i % 4], olhos: '#3a2414', sob: cabs[i % 4], curta: false, largura: 60, barra: -112, cabeloFrente: capuzFrente(cor, cabs[i % 4]), cabeloTras: capuzTras(mix(cor, '#000', 0.2)), extra: moletom(cor) }, { s: 1.0 - (i % 2) * 0.04, olho: 0.86, cab: 0.86, blush: 0.06 });
+  P.d.volume = true; P.d.manga = cor; return P; };
+// PEDRO: boné vermelho virado para trás, camiseta verde, bermuda
+const bone = (cor) => (c) => { shape(c, cc => { cc.moveTo(-80, -16); cc.quadraticCurveTo(-86, -100, 0, -102); cc.quadraticCurveTo(86, -100, 80, -16); cc.quadraticCurveTo(0, -40, -80, -16); cc.closePath(); }, cor, { lw: 5 }); rrect(c, 50, -50, 70, 20, 10, mix(cor, '#000', 0.2), { lw: 4 }); circle(c, 0, -100, 7, mix(cor, '#000', 0.25), { lw: 2 }); line(c, [[-70, -14], [-82, 10]], '#1e1410', 8); };
+export const pedro = () => { const P = menino({ s: 0.9, pele: PELE_T, roupa: '#3aa060', bermudaCor: '#3a5a8a', chinelo: '#f2f2ea', olhos: '#4a2c18', cabelo: bone('#d83a3a') }); P.d.volume = true; return P; };
+// DUDU: cabelo cacheado, camiseta amarela
+export const dudu = () => { const P = menino({ s: 0.86, pele: PELE_T, roupa: '#f4c430', bermudaCor: '#2a2a34', chinelo: '#3a7ad8', olhos: '#2a1a10', cabelo: cacheado('#1e140e') }); P.d.volume = true; return P; };
+// SEU ROBERTO (~45): cabelo curto grisalho, barba grisalha, jaqueta marrom
+export const roberto = () => { const P = adulto({ pele: PELE_T, roupa: '#7a5a3e', perna: '#3a4258', sapato: '#3a2a20', olhos: '#4a2c18', sob: '#6a6a70', curta: false, largura: 60, barra: -112, cabeloFrente: (c) => { shape(c, cc => { cc.moveTo(-82, 0); cc.quadraticCurveTo(-90, -96, 0, -100); cc.quadraticCurveTo(90, -96, 82, 0); cc.quadraticCurveTo(66, -54, 0, -58); cc.quadraticCurveTo(-66, -54, -82, 0); cc.closePath(); }, '#7a7a80', { lw: 5 }); },
+  extra: (c) => { line(c, [[0, -236], [0, -126]], '#4a3424', 4); for (const s of [-1, 1]) rrect(c, s * 28 - 12, -196, 24, 16, 3, '#6a4a30', { lw: 3 }); } }, { barba: '#8a8a90', rugas: true, s: 1.04, olho: 0.84, cab: 0.88 }); P.d.volume = true; P.d.manga = '#7a5a3e'; return P; };
+// PASSANTE: moletom azul com capuz abaixado e mochila
+export const passante = () => { const P = adulto({ pele: PELE_T, roupa: '#3a6ab8', perna: '#2a3448', sapato: '#f2f2ec', olhos: '#4a2c18', sob: '#1e1410', curta: false, largura: 56, cabeloFrente: cabeloMenino('#1e1410'), extra: (c) => { shape(c, cc => { cc.moveTo(-40, -236); cc.quadraticCurveTo(0, -210, 40, -236); }, null, { stroke: '#2a4a88', lw: 10 }); for (const s of [-1, 1]) line(c, [[s * 30, -232], [s * 36, -150]], '#2a2a30', 7); } }, { s: 1.0, olho: 0.9, cab: 0.86, blush: 0.15 }); P.d.volume = true; P.d.manga = '#3a6ab8'; return P; };
+
+// ================== ZERO DIGNIDADE — shopping (padrão novo, cabeça branca) ==================
+const PELE_H = '#fbf7ef';
+// cabelo castanho levemente bagunçado
+const cabBagunca = (cor) => (c) => { shape(c, cc => { cc.moveTo(-82, 8); cc.quadraticCurveTo(-96, -60, -70, -84); cc.lineTo(-58, -106); cc.lineTo(-34, -94); cc.lineTo(-14, -118); cc.lineTo(8, -98); cc.lineTo(34, -116); cc.lineTo(48, -92); cc.lineTo(76, -96); cc.quadraticCurveTo(98, -50, 82, 8); cc.quadraticCurveTo(74, -34, 50, -44); cc.lineTo(30, -58); cc.lineTo(10, -42); cc.lineTo(-12, -60); cc.lineTo(-32, -42); cc.quadraticCurveTo(-64, -46, -82, 8); cc.closePath(); }, cor, { lw: 5 }); shape(c, cc => { cc.moveTo(-6, -98); cc.quadraticCurveTo(10, -140, 30, -128); cc.quadraticCurveTo(14, -122, 12, -100); cc.closePath(); }, cor, { lw: 4 }); ellipse(c, -30, -80, 20, 6, 'rgba(255,255,255,0.16)', { stroke: null }, -0.3); };
+// estampa simples na camiseta (sem texto)
+const estampa = (c) => { circle(c, 0, -196, 22, '#f6d04a', { lw: 4 }); poly(c, [[-10, -200], [0, -214], [10, -200], [0, -186]], '#e2473a', { stroke: null }); };
+// CARA (~25): cabelo castanho bagunçado, camiseta laranja, jeans, tênis branco
+export const cara = () => { const P = adulto({ pele: PELE_H, roupa: '#e8742a', perna: '#3e5f94', sapato: '#f4f2ec', olhos: '#5a3418', sob: '#3a2416', curta: true, largura: 58, cabeloFrente: cabBagunca('#4a2e1a'), extra: estampa }, { s: 1.0, olho: 0.98, cab: 0.94, blush: 0.14 });
+  P.d.volume = true; P.d.sola = '#c8c0b0'; return P; };
+// CRIANÇA (~7): cabelo cacheado, camiseta turquesa
+export const criancaS = () => { const P = menino({ s: 0.6, pele: PELE_H, roupa: '#2fb5a5', bermudaCor: '#e2a040', chinelo: '#e2473a', olhos: '#3a2214', cabelo: cacheado('#1e140e') }); P.d.volume = true; return P; };
+// CASAL: ele de camisa azul-clara, ela de vestido vinho com cabelo preso
+export const casalEle = () => { const P = adulto({ pele: PELE_H, roupa: '#7ab0e0', perna: '#2a2f45', sapato: '#3a2a20', olhos: '#3a2a1e', sob: '#141216', curta: true, largura: 56, cabeloFrente: (c) => shape(c, cc => { cc.moveTo(-82, -4); cc.quadraticCurveTo(-84, -94, 0, -98); cc.quadraticCurveTo(84, -94, 82, -4); cc.quadraticCurveTo(50, -60, 0, -60); cc.quadraticCurveTo(-50, -60, -82, -4); cc.closePath(); }, '#141216', { lw: 5 }) }, { s: 1.02, olho: 0.86, cab: 0.88, barba: '#141216' }); P.d.volume = true; return P; };
+export const casalEla = () => { const P = adulto({ pele: PELE_H, roupa: '#9a2a4a', perna: PELE_H, sapato: '#2a1a20', olhos: '#3a2a1e', sob: '#3a2414', barra: -64, largura: 80, curta: true, cabeloFrente: (c) => { circle(c, 40, -100, 26, '#6a3a1a', { lw: 5 }); shape(c, cc => { cc.moveTo(-84, 20); cc.quadraticCurveTo(-96, -96, 0, -98); cc.quadraticCurveTo(96, -96, 84, 20); cc.quadraticCurveTo(70, -46, 0, -58); cc.quadraticCurveTo(-70, -46, -84, 20); cc.closePath(); }, '#6a3a1a', { lw: 5 }); } }, { s: 0.96, olho: 0.9, cab: 0.88, batom: '#a02a4a', brincos: '#e8c040', blush: 0.2 }); P.d.volume = true; return P; };
+// SENHORA (~70): coque grisalho, óculos, casaquinho roxo, bolsa
+export const senhora = () => { const P = adulto({ pele: PELE_H, roupa: '#6a4a8a', perna: PELE_H, sapato: '#3a2a20', olhos: '#4a3a3a', sob: '#a8a8b0', barra: -60, largura: 84, curta: false, cabeloFrente: (c) => { circle(c, 0, -106, 30, '#cfcfd6', { lw: 5 }); shape(c, cc => { cc.moveTo(-80, 6); cc.quadraticCurveTo(-90, -92, 0, -94); cc.quadraticCurveTo(90, -92, 80, 6); cc.quadraticCurveTo(64, -50, 0, -56); cc.quadraticCurveTo(-64, -50, -80, 6); cc.closePath(); }, '#cfcfd6', { lw: 5 }); },
+  extra: (c) => { rrect(c, -46, -150, 92, 16, 6, '#e8e2d6', { stroke: null, alpha: 0.5 }); } }, { s: 0.9, olho: 0.84, cab: 0.9, rugas: true, oculos: '#3a2a3a', batom: '#9a3a5a', brincos: '#e8e2d6' }); P.d.volume = true; P.d.manga = '#6a4a8a'; return P; };
+export const bolsa = () => (c) => { line(c, [[0, 0], [-10, 40]], '#5a3a2a', 4); line(c, [[0, 0], [14, 40]], '#5a3a2a', 4); rrect(c, -30, 36, 60, 46, 10, '#8a4a3a', { lw: 4 }); circle(c, 0, 50, 5, '#e8c040', { stroke: null }); };
+// FUNCIONÁRIO DA LIMPEZA: uniforme cinza-azulado, boné, rodo
+export const funcionario = () => { const P = adulto({ pele: PELE_H, roupa: '#4a6a8a', perna: '#2a3a4e', sapato: '#1e1e24', olhos: '#3a2a1e', sob: '#2a1a10', curta: true, largura: 58, cabeloFrente: (c) => { shape(c, cc => { cc.moveTo(-80, -16); cc.quadraticCurveTo(-86, -100, 0, -102); cc.quadraticCurveTo(86, -100, 80, -16); cc.quadraticCurveTo(0, -40, -80, -16); cc.closePath(); }, '#2a4a6a', { lw: 5 }); rrect(c, -120, -40, 70, 20, 10, '#1e3a56', { lw: 4 }); },
+  extra: (c) => { rrect(c, 14, -214, 28, 18, 4, '#f4c430', { lw: 3 }); line(c, [[-50, -160], [50, -160]], '#f4c430', 6); } }, { s: 1.0, olho: 0.82, cab: 0.88, bigode: '#2a1a10' }); P.d.volume = true; return P; };
+export const rodo = () => (c, s) => { c.save(); c.rotate(0.15 * s); line(c, [[0, -60], [0, 230]], '#c8a040', 8); rrect(c, -60, 226, 120, 18, 6, '#3a3a44', { lw: 4 }); c.restore(); };
+
+// ---------- o hambúrguer e o copo ----------
+// hambúrguer em pé (centro em 0,0), mordida opcional à direita
+const _burgerCache = {};
+export function burger(c, s = 1, mordida = 1) {   // desenhado uma vez num canvas próprio (a mordida recorta só o lanche)
+  const k = mordida ? 1 : 0;
+  if (!_burgerCache[k]) { const cv = document.createElement('canvas'); cv.width = 640; cv.height = 560; const x = cv.getContext('2d'); x.scale(4, 4); x.translate(80, 74); burger0(x, 1, k); _burgerCache[k] = cv; }
+  c.drawImage(_burgerCache[k], -80 * s, -74 * s, 160 * s, 140 * s);
+}
+function burger0(c, s = 1, mordida = 1) {
+  c.save(); c.scale(s, s);
+  shape(c, cc => { cc.moveTo(-58, 18); cc.quadraticCurveTo(-60, 40, 0, 42); cc.quadraticCurveTo(60, 40, 58, 18); cc.closePath(); }, '#d89a4a', { lw: 4 });    // pão de baixo
+  shape(c, cc => { cc.moveTo(-64, 14); for (let k = 0; k <= 8; k++) cc.lineTo(-64 + k * 16, 14 + (k % 2 ? 10 : 0)); cc.lineTo(64, 6); cc.lineTo(-64, 6); cc.closePath(); }, '#5aa83a', { lw: 3 });   // alface
+  rrect(c, -60, -10, 120, 22, 10, '#6a3a1e', { lw: 4 });   // carne
+  poly(c, [[-62, -10], [62, -10], [44, 6], [20, -2], [-10, 8], [-40, -2]], '#f6c030', { lw: 3 });   // queijo derretendo
+  ellipse(c, 0, -12, 52, 6, '#d83a2a', { lw: 3 });   // tomate / molho
+  shape(c, cc => { cc.moveTo(-60, -14); cc.quadraticCurveTo(-62, -64, 0, -66); cc.quadraticCurveTo(62, -64, 60, -14); cc.closePath(); }, '#e2a24a', { lw: 4 });   // pão de cima
+  for (const [x, y] of [[-30, -44], [-8, -54], [14, -46], [34, -38], [-16, -32], [8, -30]]) ellipse(c, x, y, 4, 2.5, '#fff6dc', { stroke: null }, 0.5);
+  ellipse(c, -24, -52, 16, 6, 'rgba(255,255,255,0.3)', { stroke: null }, -0.3);
+  if (mordida) { c.save(); c.globalCompositeOperation = 'destination-out'; for (const [x, y, r] of [[66, -40, 18], [70, -14, 20], [66, 12, 18]]) { c.beginPath(); c.arc(x, y, r, 0, TAU); c.fill(); } c.restore(); for (const [x, y, r] of [[66, -40, 18], [70, -14, 20], [66, 12, 18]]) shape(c, cc => cc.arc(x, y, r, Math.PI * 0.6, Math.PI * 1.4), null, { lw: 4 }); }
+  c.restore();
+}
+export const burgerMao = (rot = 0, s = 0.8) => (c, side) => { c.save(); c.translate(side * 6, -26); c.rotate(rot * side); burger(c, s); c.restore(); };
+export function copoRefri(c, s = 1, tampa = true) {
+  c.save(); c.scale(s, s);
+  shape(c, cc => { cc.moveTo(-34, -90); cc.lineTo(34, -90); cc.lineTo(26, 20); cc.lineTo(-26, 20); cc.closePath(); }, '#e2473a', { lw: 4 });
+  shape(c, cc => { cc.moveTo(-31, -50); cc.lineTo(31, -50); cc.lineTo(29, -20); cc.lineTo(-29, -20); cc.closePath(); }, '#ffffff', { stroke: null });
+  circle(c, 0, -35, 9, '#e2473a', { stroke: null });
+  if (tampa) { rrect(c, -38, -100, 76, 14, 6, '#f2f2ec', { lw: 4 }); line(c, [[8, -100], [20, -160]], '#f4c430', 8); line(c, [[8, -100], [20, -160]], OUT, 2); }
+  c.restore();
+}
+export const copoMao = (s = 0.75) => (c, side) => { c.save(); c.translate(side * 4, -10); copoRefri(c, s); c.restore(); };
+
+// ================== MÃE (padrão novo, cabeça branca) ==================
+const PELE_M = '#fbf7ef', CAB_MAE = '#4a2a18', CAB_FI = '#1e1410';
+// cabelo da mãe: ondulado até o ombro, preso com uma presilha; mecha grisalha quando mais velha
+const cabMaeTras = (c, p) => { shape(c, cc => { cc.moveTo(-92, -290); cc.quadraticCurveTo(-120, -200, -96, -170); cc.quadraticCurveTo(-60, -150, -40, -180); cc.lineTo(40, -180); cc.quadraticCurveTo(60, -150, 96, -170); cc.quadraticCurveTo(120, -200, 92, -290); cc.closePath(); }, CAB_MAE, { lw: 5 }); };
+const cabMaeFrente = (c, p) => { shape(c, cc => { cc.moveTo(-88, 30); cc.quadraticCurveTo(-100, -96, 0, -100); cc.quadraticCurveTo(100, -96, 88, 30); cc.quadraticCurveTo(84, -40, 40, -56); cc.quadraticCurveTo(10, -36, -20, -58); cc.quadraticCurveTo(-70, -50, -88, 30); cc.closePath(); }, CAB_MAE, { lw: 5 });
+  if (p?.grisalho) shape(c, cc => { cc.moveTo(30, -96); cc.quadraticCurveTo(50, -80, 44, -56); cc.lineTo(30, -60); cc.quadraticCurveTo(34, -78, 20, -96); cc.closePath(); }, '#c8c8d0', { stroke: null });
+  rrect(c, -64, -76, 34, 14, 6, '#e2473a', { lw: 3 }); ellipse(c, -20, -84, 22, 6, 'rgba(255,255,255,0.15)', { stroke: null }, -0.3); };
+const blusaFlores = (c, p) => { for (const [x, y] of [[-26, -214], [22, -196], [-10, -170], [30, -228]]) { circle(c, x, y, 7, '#fbe0c0', { stroke: null }); circle(c, x, y, 3, '#f4c430', { stroke: null }); } if (p?.avental) { shape(c, cc => { cc.moveTo(-40, -190); cc.lineTo(40, -190); cc.lineTo(54, -60); cc.lineTo(-54, -60); cc.closePath(); }, '#f2ece0', { lw: 4 }); line(c, [[-40, -190], [-30, -236]], '#f2ece0', 5); line(c, [[40, -190], [30, -236]], '#f2ece0', 5); rrect(c, -24, -150, 48, 30, 6, '#e8dcc8', { lw: 3 }); } if (p?.uniforme) { shape(c, cc => { cc.moveTo(-46, -236); cc.lineTo(46, -236); cc.lineTo(54, -110); cc.lineTo(-54, -110); cc.closePath(); }, '#2f7fe0', { lw: 4 }); rrect(c, 14, -214, 30, 18, 4, '#fbf7ef', { lw: 3 }); } };
+export const maeH = () => { const P = adulto({ pele: PELE_M, roupa: '#d8604a', perna: '#3a4a7a', sapato: '#5a3a2a', olhos: '#4a2a1a', sob: '#3a2014', curta: true, largura: 64, barra: -122, cabeloFrente: cabMaeFrente, cabeloTras: cabMaeTras, extra: blusaFlores }, { s: 0.98, olho: 0.92, cab: 0.9, blush: 0.22, batom: '#b04a4a', brincos: '#e8c860' });
+  P.d.volume = true; const r = P.reset.bind(P); P.reset = () => { r(); P.avental = false; P.uniforme = false; P.grisalho = false; return P; }; return P; };
+// FILHO: cabelo preto arrepiado, camiseta verde, jeans, tênis branco (adulto, adolescente e criança)
+const estampaF = (c) => { rrect(c, -24, -214, 48, 34, 8, '#f4c430', { lw: 3 }); line(c, [[-12, -197], [12, -197]], '#3a9a6a', 4); };
+export const filhoM = (blusa = false) => { const cor = blusa ? '#7a5ab8' : '#3a9a6a'; const P = adulto({ pele: PELE_M, roupa: cor, perna: '#34507a', sapato: '#f4f2ec', olhos: '#3a2414', sob: CAB_FI, curta: !blusa, largura: 58, cabeloFrente: cabeloMenino(CAB_FI), extra: blusa ? ((c) => { line(c, [[0, -236], [0, -126]], '#5a3a98', 4); shape(c, cc => { cc.moveTo(-40, -236); cc.quadraticCurveTo(0, -214, 40, -236); }, null, { stroke: '#5a3a98', lw: 10 }); }) : estampaF }, { s: 1.0, olho: 1.0, cab: 0.94, blush: 0.16 });
+  P.d.volume = true; P.d.sola = '#c8c0b0'; if (blusa) P.d.manga = cor; return P; };
+export const filhoTeen = () => { const P = menino({ s: 0.84, pele: PELE_M, roupa: '#3a9a6a', bermudaCor: '#34507a', chinelo: '#f4f2ec', olhos: '#3a2414', cabelo: cabeloMenino(CAB_FI), extra: estampaF }); P.d.volume = true; return P; };
+export const filhoKid = () => { const P = menino({ s: 0.6, pele: PELE_M, roupa: '#3a9a6a', bermudaCor: '#e2a040', chinelo: '#2c78dc', olhos: '#3a2414', cabelo: cabeloMenino(CAB_FI) }); P.d.volume = true; return P; };
