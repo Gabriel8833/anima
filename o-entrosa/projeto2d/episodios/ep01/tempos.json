@@ -1,0 +1,133 @@
+{
+ "titulo": "Entrosa não",
+ "duracao": 73.26,
+ "final": 73.26,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 0.78,
+   "fim": 6.07,
+   "texto": "Você já sentiu a dor de tentar participar de uma conversa e alguém simplesmente soltar um: \"ENTROSA NÃO\"?"
+  },
+  {
+   "id": "1b",
+   "cena": 1,
+   "inicio": 6.42,
+   "fim": 10.19,
+   "texto": "CARALHO, irmão... parece que arrancaram um pedaço da sua alma."
+  },
+  {
+   "id": "2a",
+   "cena": 2,
+   "inicio": 10.68,
+   "fim": 16.07,
+   "texto": "Você chega todo animado, escutando a conversa, vê uma oportunidade de fazer uma piada e manda sua contribuição..."
+  },
+  {
+   "id": "2b",
+   "cena": 2,
+   "inicio": 16.35,
+   "fim": 17.89,
+   "texto": "Aí vem aquele desgraçado:"
+  },
+  {
+   "id": "2c",
+   "cena": 2,
+   "inicio": 18.39,
+   "fim": 19.89,
+   "texto": "\"Entrosa não.\""
+  },
+  {
+   "id": "2d",
+   "cena": 2,
+   "inicio": 20.89,
+   "fim": 22.64,
+   "texto": "Pronto. Acabou."
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 23.2,
+   "fim": 28.16,
+   "texto": "Seu sorriso desaparece. Sua autoestima pede demissão. Até sua vontade de existir vai embora."
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 28.65,
+   "fim": 32.79,
+   "texto": "Você tenta disfarçar, dá uma risadinha e fala: \"Nossa, beleza, caralho...\""
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 33.28,
+   "fim": 36.43,
+   "texto": "Mas por dentro você já está imaginando sua própria despedida."
+  },
+  {
+   "id": "5b",
+   "cena": 5,
+   "inicio": 36.92,
+   "fim": 39.49,
+   "texto": "E o pior é quando todo mundo ri."
+  },
+  {
+   "id": "5c",
+   "cena": 5,
+   "inicio": 39.7,
+   "fim": 42.52,
+   "texto": "PORRA! Agora virou um evento público de humilhação?!"
+  },
+  {
+   "id": "6a",
+   "cena": 6,
+   "inicio": 43.08,
+   "fim": 47.1,
+   "texto": "Você fica quietinho, mexendo no celular, fingindo que recebeu uma mensagem muito importante."
+  },
+  {
+   "id": "7a",
+   "cena": 7,
+   "inicio": 47.52,
+   "fim": 50.75,
+   "texto": "E quando alguém pergunta por que você ficou calado, você responde:"
+  },
+  {
+   "id": "7b",
+   "cena": 7,
+   "inicio": 51.03,
+   "fim": 53.4,
+   "texto": "\"Nada não, só tô de boa.\""
+  },
+  {
+   "id": "7c",
+   "cena": 7,
+   "inicio": 53.75,
+   "fim": 55.35,
+   "texto": "DE BOA É O CARALHO!"
+  },
+  {
+   "id": "7d",
+   "cena": 7,
+   "inicio": 55.56,
+   "fim": 60.68,
+   "texto": "Você só queria participar da conversa, seu filho da puta. Não precisava emitir uma ordem de despejo social!"
+  },
+  {
+   "id": "8a",
+   "cena": 8,
+   "inicio": 61.31,
+   "fim": 65.38,
+   "texto": "Mas tudo bem... Na próxima vez eu não me entroso mesmo."
+  },
+  {
+   "id": "8b",
+   "cena": 8,
+   "inicio": 65.8,
+   "fim": 70.26,
+   "texto": "Vou ficar tão quieto que vocês vão achar que eu sou um móvel da sala."
+  }
+ ]
+}
