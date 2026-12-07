@@ -1,0 +1,105 @@
+{
+ "titulo": "O peso de ser homem",
+ "duracao": 99.49,
+ "final": 93.99,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 1.0,
+   "fim": 9.08,
+   "texto": "Ninguém prepara um homem para o dia em que ele precisa abandonar os próprios sonhos para realizar os sonhos dos filhos."
+  },
+  {
+   "id": "2a",
+   "cena": 2,
+   "inicio": 9.98,
+   "fim": 15.28,
+   "texto": "Chega uma hora em que aquele videogame que ele queria comprar vira material escolar."
+  },
+  {
+   "id": "2b",
+   "cena": 2,
+   "inicio": 15.88,
+   "fim": 19.88,
+   "texto": "Aquela viagem que ele planejava vira o aluguel do mês."
+  },
+  {
+   "id": "2c",
+   "cena": 2,
+   "inicio": 20.48,
+   "fim": 26.14,
+   "texto": "Aquele emprego que ele odiava vira a única maneira de colocar comida dentro de casa."
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 27.04,
+   "fim": 36.45,
+   "texto": "Ele aprende a fazer contas antes de dormir, a esconder preocupações para não assustar quem ama e a sorrir mesmo quando sua cabeça está um caos."
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 37.35,
+   "fim": 42.87,
+   "texto": "Às vezes, ele quer simplesmente desaparecer por algumas horas, ficar sozinho, respirar..."
+  },
+  {
+   "id": "4b",
+   "cena": 4,
+   "inicio": 43.37,
+   "fim": 47.01,
+   "texto": "mas não pode. Tem gente dependendo dele."
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 47.91,
+   "fim": 52.88,
+   "texto": "Ele sente ansiedade, medo, insegurança. Às vezes, até depressão."
+  },
+  {
+   "id": "5b",
+   "cena": 5,
+   "inicio": 53.38,
+   "fim": 57.14,
+   "texto": "Mas nem sempre consegue explicar o que está sentindo."
+  },
+  {
+   "id": "6a",
+   "cena": 6,
+   "inicio": 58.04,
+   "fim": 67.45,
+   "texto": "E o pior é que o mundo costuma enxergar apenas aquilo que ele consegue oferecer, raramente perguntando o que está custando para ele oferecer tudo isso."
+  },
+  {
+   "id": "6b",
+   "cena": 6,
+   "inicio": 68.35,
+   "fim": 71.8,
+   "texto": "Mas existe uma coisa que precisa ser lembrada:"
+  },
+  {
+   "id": "6c",
+   "cena": 6,
+   "inicio": 72.4,
+   "fim": 78.84,
+   "texto": "Ser homem não significa não sentir dor. Ser forte não significa sofrer em silêncio."
+  },
+  {
+   "id": "7a",
+   "cena": 7,
+   "inicio": 79.74,
+   "fim": 88.91,
+   "texto": "Porque, por trás de muitos homens que parecem estar dando conta de tudo, existe alguém que também precisava de um abraço e de alguém perguntando:"
+  },
+  {
+   "id": "7b",
+   "cena": 7,
+   "inicio": 89.61,
+   "fim": 92.49,
+   "texto": "\"Você está bem de verdade?\""
+  }
+ ]
+}
