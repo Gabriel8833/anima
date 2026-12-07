@@ -1,0 +1,105 @@
+{
+ "titulo": "O peso de ser mulher",
+ "duracao": 88.89,
+ "final": 83.89,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 1.0,
+   "fim": 7.07,
+   "texto": "Ninguém prepara uma mulher para a quantidade de coisas que o mundo vai exigir dela."
+  },
+  {
+   "id": "1b",
+   "cena": 1,
+   "inicio": 7.87,
+   "fim": 12.93,
+   "texto": "Ela precisa ser bonita, mas não pode parecer que se esforça demais."
+  },
+  {
+   "id": "1c",
+   "cena": 2,
+   "inicio": 13.53,
+   "fim": 16.9,
+   "texto": "Precisa ser inteligente, mas não pode incomodar."
+  },
+  {
+   "id": "2a",
+   "cena": 2,
+   "inicio": 17.5,
+   "fim": 26.24,
+   "texto": "Precisa trabalhar, cuidar da casa, dos filhos, da família... e, de alguma forma, ainda encontrar tempo para cuidar de si mesma."
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 27.14,
+   "fim": 32.06,
+   "texto": "Ela aprende a andar olhando para trás quando volta sozinha à noite."
+  },
+  {
+   "id": "3b",
+   "cena": 3,
+   "inicio": 32.66,
+   "fim": 40.25,
+   "texto": "Aprende a desconfiar de certas pessoas, a esconder o medo e a pensar duas vezes antes de usar determinada roupa."
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 41.15,
+   "fim": 45.35,
+   "texto": "Às vezes, abandona sonhos para cuidar de quem ama."
+  },
+  {
+   "id": "4b",
+   "cena": 4,
+   "inicio": 45.95,
+   "fim": 50.57,
+   "texto": "Outras vezes, sente culpa por querer uma vida só sua."
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 51.47,
+   "fim": 54.38,
+   "texto": "Envelhece ouvindo que precisa continuar jovem."
+  },
+  {
+   "id": "5b",
+   "cena": 5,
+   "inicio": 54.98,
+   "fim": 58.0,
+   "texto": "Chora escondida para não preocupar ninguém."
+  },
+  {
+   "id": "5c",
+   "cena": 5,
+   "inicio": 58.7,
+   "fim": 65.08,
+   "texto": "E mesmo quando está cansada, o mundo parece esperar que ela continue dando conta de tudo."
+  },
+  {
+   "id": "6a",
+   "cena": 6,
+   "inicio": 65.98,
+   "fim": 69.43,
+   "texto": "Mas existe uma coisa que precisa ser lembrada:"
+  },
+  {
+   "id": "6b",
+   "cena": 6,
+   "inicio": 70.03,
+   "fim": 76.1,
+   "texto": "Uma mulher não nasceu para passar a vida inteira tentando corresponder às expectativas dos outros."
+  },
+  {
+   "id": "6c",
+   "cena": 6,
+   "inicio": 76.7,
+   "fim": 81.39,
+   "texto": "Ela também merece viver, sonhar, descansar e ser cuidada."
+  }
+ ]
+}
