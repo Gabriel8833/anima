@@ -1,0 +1,511 @@
+{
+ "titulo": "E se todos os pensamentos aparecessem?",
+ "duracao": 570.0,
+ "final": 570.0,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 1.2,
+   "fim": 5.58,
+   "texto": "Imagine acordar num mundo onde nada mais pode ser escondido."
+  },
+  {
+   "id": "1b",
+   "cena": 1,
+   "inicio": 6.13,
+   "fim": 13.66,
+   "texto": "Onde cada pensamento, cada vontade, cada pequena mentira aparece escrita bem em cima da cabeça das pessoas."
+  },
+  {
+   "id": "1c",
+   "cena": 1,
+   "inicio": 14.21,
+   "fim": 25.46,
+   "texto": "O motorista do ônibus sorri para os passageiros... mas, lá em cima, está escrito que ele só quer chegar em casa e tirar o sapato."
+  },
+  {
+   "id": "1d",
+   "cena": 1,
+   "inicio": 26.01,
+   "fim": 36.14,
+   "texto": "A moça da padaria agradece com toda a educação, enquanto pensa que, se mais alguém pedir pão bem moreninho, ela desiste da profissão."
+  },
+  {
+   "id": "1e",
+   "cena": 1,
+   "inicio": 36.69,
+   "fim": 44.82,
+   "texto": "O homem de terno, sério, apressado, importante... está se perguntando se deixou o ferro de passar ligado."
+  },
+  {
+   "id": "1f",
+   "cena": 1,
+   "inicio": 45.37,
+   "fim": 52.39,
+   "texto": "Por fora, todo mundo parece tranquilo. Por dentro, cada pessoa está travando uma pequena guerra."
+  },
+  {
+   "id": "1g",
+   "cena": 1,
+   "inicio": 53.34,
+   "fim": 58.02,
+   "texto": "E, no meio dessa multidão, existe um rapaz chamado Lucas."
+  },
+  {
+   "id": "1h",
+   "cena": 1,
+   "inicio": 58.57,
+   "fim": 69.0,
+   "texto": "Vinte e quatro anos, fone no ouvido, café na mão... e a sensação de que hoje existe alguma coisa muito estranha no ar."
+  },
+  {
+   "id": "2a",
+   "cena": 2,
+   "inicio": 70.7,
+   "fim": 78.93,
+   "texto": "Era uma terça-feira comum. Lucas esperava o ônibus no mesmo ponto de sempre, quando viu a primeira frase."
+  },
+  {
+   "id": "2b",
+   "cena": 2,
+   "inicio": 79.48,
+   "fim": 87.71,
+   "texto": "Em cima da cabeça de uma senhora, flutuando no ar, estava escrito: \"Será que eu desliguei o gás?\""
+  },
+  {
+   "id": "2c",
+   "cena": 2,
+   "inicio": 88.56,
+   "fim": 94.03,
+   "texto": "Ele esfregou os olhos. Olhou de novo. A frase continuava lá."
+  },
+  {
+   "id": "2d",
+   "cena": 2,
+   "inicio": 94.58,
+   "fim": 102.13,
+   "texto": "E então vieram outras. Em cima do estudante, do entregador, do casal discutindo baixinho no canto."
+  },
+  {
+   "id": "2e",
+   "cena": 2,
+   "inicio": 102.68,
+   "fim": 105.78,
+   "texto": "Ninguém mais parecia perceber. Só ele."
+  },
+  {
+   "id": "2f",
+   "cena": 2,
+   "inicio": 106.33,
+   "fim": 111.62,
+   "texto": "Lucas tinha acabado de descobrir que conseguia ler os pensamentos das pessoas."
+  },
+  {
+   "id": "2g",
+   "cena": 2,
+   "inicio": 112.17,
+   "fim": 119.0,
+   "texto": "E, por alguns segundos, achou que aquilo era o melhor presente que alguém poderia receber."
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 120.7,
+   "fim": 123.91,
+   "texto": "No começo, foi divertido. Muito divertido."
+  },
+  {
+   "id": "3b",
+   "cena": 3,
+   "inicio": 124.46,
+   "fim": 134.4,
+   "texto": "No ônibus, o rapaz que cantarolava baixinho estava, na verdade, se imaginando como o vocalista de uma banda famosa, num estádio lotado."
+  },
+  {
+   "id": "3c",
+   "cena": 3,
+   "inicio": 134.95,
+   "fim": 144.62,
+   "texto": "No elevador, todo mundo ficou em silêncio absoluto... mas três pessoas pensavam exatamente a mesma coisa: \"Quem foi que soltou isso?\""
+  },
+  {
+   "id": "3d",
+   "cena": 3,
+   "inicio": 145.18,
+   "fim": 151.37,
+   "texto": "No escritório, o chefe abriu a reunião dizendo que a equipe era uma família."
+  },
+  {
+   "id": "3e",
+   "cena": 3,
+   "inicio": 151.93,
+   "fim": 157.09,
+   "texto": "Em cima da cabeça dele: \"Se eles soubessem quanto eu ganho...\""
+  },
+  {
+   "id": "3f",
+   "cena": 3,
+   "inicio": 157.64,
+   "fim": 163.69,
+   "texto": "A colega que elogiou a apresentação pensava que ela mesma teria feito muito melhor."
+  },
+  {
+   "id": "3g",
+   "cena": 3,
+   "inicio": 164.24,
+   "fim": 171.0,
+   "texto": "E o estagiário, que concordava com tudo balançando a cabeça, só conseguia pensar no almoço."
+  },
+  {
+   "id": "3h",
+   "cena": 3,
+   "inicio": 171.55,
+   "fim": 179.14,
+   "texto": "Lucas segurava o riso. Era como assistir a um programa de comédia que só ele conseguia ver."
+  },
+  {
+   "id": "3i",
+   "cena": 3,
+   "inicio": 179.99,
+   "fim": 189.0,
+   "texto": "Mas, aos poucos, ele percebeu outra coisa: aquele poder mostrava tudo aquilo que as pessoas nunca teriam coragem de contar."
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 190.7,
+   "fim": 195.47,
+   "texto": "E nem tudo o que as pessoas escondem é engraçado."
+  },
+  {
+   "id": "4b",
+   "cena": 4,
+   "inicio": 196.02,
+   "fim": 207.06,
+   "texto": "Naquela noite, Lucas jantou com Marina, sua namorada. Ela falava do dia, ria das próprias histórias, mexia no cabelo como sempre fazia."
+  },
+  {
+   "id": "4c",
+   "cena": 4,
+   "inicio": 207.61,
+   "fim": 214.91,
+   "texto": "Mas ele não conseguia prestar atenção no que ela dizia. Só no que ela pensava."
+  },
+  {
+   "id": "4d",
+   "cena": 4,
+   "inicio": 215.76,
+   "fim": 220.03,
+   "texto": "\"Será que ele ainda gosta de mim como antes?\""
+  },
+  {
+   "id": "4e",
+   "cena": 4,
+   "inicio": 220.58,
+   "fim": 222.82,
+   "texto": "\"Ele anda tão distante...\""
+  },
+  {
+   "id": "4f",
+   "cena": 4,
+   "inicio": 223.37,
+   "fim": 226.35,
+   "texto": "\"Talvez eu esteja exagerando de novo.\""
+  },
+  {
+   "id": "4g",
+   "cena": 4,
+   "inicio": 227.2,
+   "fim": 232.42,
+   "texto": "Cada frase era como uma pedra caindo dentro do peito dele."
+  },
+  {
+   "id": "4h",
+   "cena": 4,
+   "inicio": 232.97,
+   "fim": 241.77,
+   "texto": "Lucas sorria, respondia com poucas palavras e ficava esperando a próxima frase aparecer. Como quem procura uma prova."
+  },
+  {
+   "id": "4i",
+   "cena": 4,
+   "inicio": 242.62,
+   "fim": 254.0,
+   "texto": "Marina percebeu que ele estava longe. E, em cima da cabeça dela, surgiu a última frase da noite: \"Acho que estou perdendo ele.\""
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 255.7,
+   "fim": 259.23,
+   "texto": "No domingo, Lucas foi visitar a mãe."
+  },
+  {
+   "id": "5b",
+   "cena": 5,
+   "inicio": 259.78,
+   "fim": 272.63,
+   "texto": "A casa era a mesma de sempre: o portão que rangia, o cheiro de café, as fotos antigas na parede, o sofá com a capa de crochê."
+  },
+  {
+   "id": "5c",
+   "cena": 5,
+   "inicio": 273.18,
+   "fim": 280.09,
+   "texto": "Ela abriu a porta com aquele sorriso de quem esperou a semana inteira por isso."
+  },
+  {
+   "id": "5d",
+   "cena": 5,
+   "inicio": 280.64,
+   "fim": 291.37,
+   "texto": "E foi direto para a cozinha preparar o prato favorito dele, contando as novidades do bairro, perguntando se ele estava se alimentando direito."
+  },
+  {
+   "id": "5e",
+   "cena": 5,
+   "inicio": 291.92,
+   "fim": 295.6,
+   "texto": "Lucas ria. Até que olhou para cima."
+  },
+  {
+   "id": "5f",
+   "cena": 5,
+   "inicio": 296.75,
+   "fim": 301.9,
+   "texto": "\"Queria que ele ainda fosse aquele menino que me contava tudo.\""
+  },
+  {
+   "id": "5g",
+   "cena": 5,
+   "inicio": 304.45,
+   "fim": 313.87,
+   "texto": "Ele ficou parado. Lembrou das tardes em que chegava da escola correndo, falando sem parar, mostrando desenhos, contando segredos."
+  },
+  {
+   "id": "5h",
+   "cena": 5,
+   "inicio": 314.42,
+   "fim": 324.0,
+   "texto": "Em algum momento, ele cresceu... e parou de contar. E ela nunca reclamou. Só sentiu saudade, em silêncio."
+  },
+  {
+   "id": "6a",
+   "cena": 6,
+   "inicio": 325.7,
+   "fim": 331.15,
+   "texto": "Depois daquele dia, Lucas começou a se afastar de todo mundo."
+  },
+  {
+   "id": "6b",
+   "cena": 6,
+   "inicio": 331.79,
+   "fim": 340.27,
+   "texto": "Ler os pensamentos das pessoas tinha deixado de ser divertido. Era cansativo. Era barulhento. Era assustador."
+  },
+  {
+   "id": "6c",
+   "cena": 6,
+   "inicio": 340.91,
+   "fim": 349.69,
+   "texto": "Ele fechou as cortinas. Parou de responder às mensagens. Os dias foram passando, um igual ao outro."
+  },
+  {
+   "id": "6d",
+   "cena": 6,
+   "inicio": 350.33,
+   "fim": 361.23,
+   "texto": "Mesmo sozinho, as frases não paravam. Os vizinhos, as pessoas na rua, os amigos preocupados. Tudo parecia gritar ao mesmo tempo."
+  },
+  {
+   "id": "6e",
+   "cena": 6,
+   "inicio": 362.27,
+   "fim": 369.69,
+   "texto": "Numa madrugada, sem conseguir dormir, Lucas foi até o banheiro e se olhou no espelho."
+  },
+  {
+   "id": "6f",
+   "cena": 6,
+   "inicio": 370.34,
+   "fim": 375.18,
+   "texto": "E percebeu que nunca tinha conseguido ler o próprio pensamento."
+  },
+  {
+   "id": "6g",
+   "cena": 6,
+   "inicio": 376.13,
+   "fim": 377.79,
+   "texto": "Até aquela noite."
+  },
+  {
+   "id": "6h",
+   "cena": 6,
+   "inicio": 381.44,
+   "fim": 394.0,
+   "texto": "Acima da cabeça dele, devagar, as letras apareceram: \"E se o problema nunca foi o que os outros pensam... mas o que eu não falo?\""
+  },
+  {
+   "id": "7a",
+   "cena": 7,
+   "inicio": 395.7,
+   "fim": 401.9,
+   "texto": "Na manhã seguinte, Lucas mandou uma mensagem para Marina. Só uma pergunta: \"Podemos conversar?\""
+  },
+  {
+   "id": "7b",
+   "cena": 7,
+   "inicio": 402.45,
+   "fim": 406.16,
+   "texto": "Eles se encontraram na praça onde tinham se conhecido."
+  },
+  {
+   "id": "7c",
+   "cena": 7,
+   "inicio": 406.71,
+   "fim": 413.68,
+   "texto": "No começo, nenhum dos dois sabia por onde começar. Ficaram em silêncio, olhando as pessoas passarem."
+  },
+  {
+   "id": "7d",
+   "cena": 7,
+   "inicio": 414.23,
+   "fim": 422.24,
+   "texto": "Em cima da cabeça dela, as frases surgiam e sumiam, nervosas. Mas, dessa vez, Lucas decidiu não ler."
+  },
+  {
+   "id": "7e",
+   "cena": 7,
+   "inicio": 423.09,
+   "fim": 426.05,
+   "texto": "Ele olhou nos olhos dela e falou."
+  },
+  {
+   "id": "7f",
+   "cena": 7,
+   "inicio": 426.6,
+   "fim": 435.07,
+   "texto": "Contou que andava distante. Que tinha medo de não ser suficiente. Que estava cansado e não sabia explicar por quê."
+  },
+  {
+   "id": "7g",
+   "cena": 7,
+   "inicio": 435.62,
+   "fim": 442.59,
+   "texto": "Marina ficou surpresa. E, pela primeira vez em muito tempo, ela também falou o que sentia."
+  },
+  {
+   "id": "7h",
+   "cena": 7,
+   "inicio": 443.14,
+   "fim": 450.7,
+   "texto": "Disse que tinha medo de estar perdendo ele. Que às vezes se sentia sozinha, mesmo ao lado dele."
+  },
+  {
+   "id": "7i",
+   "cena": 7,
+   "inicio": 451.25,
+   "fim": 460.39,
+   "texto": "Os dois riram, choraram um pouco e perceberam uma coisa simples: estavam sofrendo pelas mesmas coisas, cada um no seu próprio silêncio."
+  },
+  {
+   "id": "7j",
+   "cena": 7,
+   "inicio": 461.24,
+   "fim": 463.43,
+   "texto": "Lucas segurou a mão dela."
+  },
+  {
+   "id": "7k",
+   "cena": 7,
+   "inicio": 464.28,
+   "fim": 466.48,
+   "texto": "E foi aí que aconteceu."
+  },
+  {
+   "id": "7l",
+   "cena": 7,
+   "inicio": 467.03,
+   "fim": 472.78,
+   "texto": "As frases acima da cabeça de Marina começaram a desbotar, como fumaça indo embora."
+  },
+  {
+   "id": "7m",
+   "cena": 7,
+   "inicio": 473.33,
+   "fim": 479.59,
+   "texto": "Depois, as das pessoas na praça: do pipoqueiro, das crianças, do senhor no banco."
+  },
+  {
+   "id": "7n",
+   "cena": 7,
+   "inicio": 480.14,
+   "fim": 487.18,
+   "texto": "Uma por uma, as palavras foram sumindo, até que o céu da cidade ficou limpo de novo."
+  },
+  {
+   "id": "7o",
+   "cena": 7,
+   "inicio": 488.03,
+   "fim": 490.22,
+   "texto": "O poder tinha ido embora."
+  },
+  {
+   "id": "7p",
+   "cena": 7,
+   "inicio": 490.77,
+   "fim": 503.16,
+   "texto": "E Lucas, que antes passava o dia tentando descobrir o que os outros escondiam, finalmente fez algo que tinha esquecido: apenas observar as pessoas. Sem desconfiar. Só estar ali."
+  },
+  {
+   "id": "7q",
+   "cena": 7,
+   "inicio": 503.71,
+   "fim": 514.0,
+   "texto": "Naquela tarde, ele ligou para a mãe. E contou tudo. Ela riu, chorou e disse que ia fazer o prato favorito dele no domingo."
+  },
+  {
+   "id": "8a",
+   "cena": 8,
+   "inicio": 515.7,
+   "fim": 520.37,
+   "texto": "Naquela noite, Lucas parou diante do espelho mais uma vez."
+  },
+  {
+   "id": "8b",
+   "cena": 8,
+   "inicio": 520.92,
+   "fim": 530.57,
+   "texto": "E, por um instante, uma última frase apareceu acima da cabeça dele: \"Tomara que amanhã eu consiga ser uma pessoa melhor.\""
+  },
+  {
+   "id": "8c",
+   "cena": 8,
+   "inicio": 531.42,
+   "fim": 541.48,
+   "texto": "Talvez seja isso que todo mundo pensa, lá no fundo. Uma mãe, um amigo, um desconhecido, um casal voltando para casa."
+  },
+  {
+   "id": "8d",
+   "cena": 8,
+   "inicio": 542.03,
+   "fim": 546.55,
+   "texto": "Todo mundo carrega pensamentos que nunca diz em voz alta."
+  },
+  {
+   "id": "8e",
+   "cena": 8,
+   "inicio": 547.4,
+   "fim": 551.07,
+   "texto": "Lucas olhou a cidade pela janela e sorriu."
+  },
+  {
+   "id": "8f",
+   "cena": 8,
+   "inicio": 552.22,
+   "fim": 562.5,
+   "texto": "E você... se os seus pensamentos aparecessem agora, escritos acima da sua cabeça, o que as pessoas ao seu redor iriam ler?"
+  }
+ ]
+}
