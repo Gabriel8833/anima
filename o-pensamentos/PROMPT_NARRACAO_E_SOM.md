@@ -34,7 +34,7 @@ DURAÇÃO OBRIGATÓRIA: 9:30 (570 s). A narração vai de 00:01.2 a 09:22.5; dep
 02:37.6–02:43.7  A colega que elogiou a apresentação pensava que ela mesma teria feito muito melhor.
 02:44.2–02:51.0  E o estagiário, que concordava com tudo balançando a cabeça, só conseguia pensar no almoço.
 02:51.6–02:59.1  Lucas segurava o riso. Era como assistir a um programa de comédia que só ele conseguia ver.
-02:60.0–03:09.0  Mas, aos poucos, ele percebeu outra coisa: aquele poder mostrava tudo aquilo que as pessoas nunca teriam coragem de contar.
+03:00.0–03:09.0  Mas, aos poucos, ele percebeu outra coisa: aquele poder mostrava tudo aquilo que as pessoas nunca teriam coragem de contar.
 
 [CENA 4 — O jantar com Marina]
 03:10.7–03:15.5  E nem tudo o que as pessoas escondem é engraçado.
