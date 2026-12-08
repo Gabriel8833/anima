@@ -1,0 +1,84 @@
+{
+ "titulo": "Moggado",
+ "duracao": 65.4,
+ "final": 65.4,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 0.6,
+   "fim": 5.65,
+   "texto": "Você já viu alguém olhar para outro homem e comentar: \"Caralho, esse cara foi MOGGADO\"?"
+  },
+  {
+   "id": "1b",
+   "cena": 1,
+   "inicio": 6.15,
+   "fim": 10.4,
+   "texto": "Pois é, aparentemente agora até existir perto de alguém bonito virou uma derrota."
+  },
+  {
+   "id": "2a",
+   "cena": 2,
+   "inicio": 10.85,
+   "fim": 12.89,
+   "texto": "Mas de onde veio essa porra?"
+  },
+  {
+   "id": "2b",
+   "cena": 2,
+   "inicio": 13.39,
+   "fim": 21.64,
+   "texto": "A palavra MOG vem de uma expressão em inglês chamada AMOG, que significa \"Alpha Male Of the Group\", basicamente o macho alfa do grupo."
+  },
+  {
+   "id": "2c",
+   "cena": 2,
+   "inicio": 21.99,
+   "fim": 26.12,
+   "texto": "Ela começou a circular em comunidades de sedução masculina e fóruns da internet."
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 26.62,
+   "fim": 31.77,
+   "texto": "Por volta de 2016, já aparecia em fóruns de musculação e no 4chan."
+  },
+  {
+   "id": "3b",
+   "cena": 3,
+   "inicio": 32.07,
+   "fim": 39.5,
+   "texto": "A ideia era simples: um homem ser tão mais alto, bonito ou musculoso que outro que simplesmente fazia o coitado parecer um figurante."
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 40.0,
+   "fim": 44.67,
+   "texto": "Depois, a expressão foi parar nos memes, no TikTok e na cultura do looksmaxxing."
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 46.87,
+   "fim": 51.9,
+   "texto": "E agora temos pessoas dizendo que foram moggadas porque encontraram um sujeito com a mandíbula maior."
+  },
+  {
+   "id": "6a",
+   "cena": 6,
+   "inicio": 52.9,
+   "fim": 56.25,
+   "texto": "IRMÃO, VOCÊ SÓ SAIU DE CASA! KKKKKK"
+  },
+  {
+   "id": "6b",
+   "cena": 6,
+   "inicio": 56.75,
+   "fim": 62.38,
+   "texto": "A humanidade levou milhares de anos para evoluir e agora estamos medindo quem tem o maxilar mais quadrado."
+  }
+ ]
+}
