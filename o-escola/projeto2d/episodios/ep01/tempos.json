@@ -1,0 +1,77 @@
+{
+ "titulo": "Escola",
+ "duracao": 62.1,
+ "final": 62.1,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 1.0,
+   "fim": 6.3,
+   "texto": "Talvez um dia você sinta saudade de coisas que hoje parecem completamente normais."
+  },
+  {
+   "id": "2a",
+   "cena": 2,
+   "inicio": 6.9,
+   "fim": 17.44,
+   "texto": "Do barulho da escola, das conversas sem sentido, das risadas no meio da aula e daquele amigo que conseguia fazer você rir até nos piores dias."
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 18.04,
+   "fim": 21.03,
+   "texto": "Dos intervalos que pareciam durar uma eternidade."
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 22.43,
+   "fim": 26.96,
+   "texto": "De ficar olhando pela janela enquanto o professor explicava alguma coisa."
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 27.56,
+   "fim": 31.32,
+   "texto": "De voltar pra casa sem nenhuma preocupação realmente grande."
+  },
+  {
+   "id": "5b",
+   "cena": 5,
+   "inicio": 32.02,
+   "fim": 35.6,
+   "texto": "A gente vivia reclamando que queria crescer logo..."
+  },
+  {
+   "id": "6a",
+   "cena": 6,
+   "inicio": 36.0,
+   "fim": 41.69,
+   "texto": "Sem perceber que estava deixando para trás uma das fases mais bonitas da vida."
+  },
+  {
+   "id": "6b",
+   "cena": 6,
+   "inicio": 42.49,
+   "fim": 49.18,
+   "texto": "E o mais estranho é que, naquele momento, ninguém sabia que aquilo se tornaria uma lembrança."
+  },
+  {
+   "id": "7a",
+   "cena": 7,
+   "inicio": 49.98,
+   "fim": 53.74,
+   "texto": "Talvez seja isso que torna certas fases tão especiais."
+  },
+  {
+   "id": "7b",
+   "cena": 7,
+   "inicio": 54.44,
+   "fim": 58.59,
+   "texto": "A gente só percebe que era feliz quando vira saudade."
+  }
+ ]
+}
