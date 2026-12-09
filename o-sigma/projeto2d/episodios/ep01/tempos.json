@@ -1,0 +1,77 @@
+{
+ "titulo": "Sigma",
+ "duracao": 62.3,
+ "final": 62.3,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 0.8,
+   "fim": 7.68,
+   "texto": "Você já viu aqueles vídeos de homens andando em câmera lenta, olhando para o horizonte e com uma música phonk tocando?"
+  },
+  {
+   "id": "1b",
+   "cena": 1,
+   "inicio": 8.38,
+   "fim": 10.52,
+   "texto": "Parabéns! Você encontrou um Sigma."
+  },
+  {
+   "id": "2a",
+   "cena": 2,
+   "inicio": 11.02,
+   "fim": 12.86,
+   "texto": "Mas de onde surgiu isso?"
+  },
+  {
+   "id": "2b",
+   "cena": 2,
+   "inicio": 13.36,
+   "fim": 22.1,
+   "texto": "Em 2010, o escritor Vox Day popularizou o conceito de homem Sigma: um sujeito independente, misterioso e que não precisa da aprovação dos outros."
+  },
+  {
+   "id": "2c",
+   "cena": 2,
+   "inicio": 22.6,
+   "fim": 25.79,
+   "texto": "Basicamente, o famoso homem que não segue a multidão."
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 26.29,
+   "fim": 32.13,
+   "texto": "A ideia começou a circular em comunidades da internet e ganhou força em 2021."
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 33.03,
+   "fim": 40.03,
+   "texto": "Foi quando começaram a surgir montagens com personagens como Patrick Bateman, de Psicopata Americano, acompanhados de músicas dramáticas e frases motivacionais."
+  },
+  {
+   "id": "4b",
+   "cena": 4,
+   "inicio": 40.63,
+   "fim": 43.39,
+   "texto": "E assim nasceu a febre do Sigma Grindset."
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 44.39,
+   "fim": 52.13,
+   "texto": "Hoje, se um homem almoça sozinho, rejeita uma festa ou fica olhando pela janela, já aparece alguém dizendo que ele é um Sigma."
+  },
+  {
+   "id": "6a",
+   "cena": 6,
+   "inicio": 55.53,
+   "fim": 59.32,
+   "texto": "Calma, campeão! Às vezes você só está esperando o ônibus."
+  }
+ ]
+}
