@@ -1,0 +1,99 @@
+{
+ "titulo": "Versões",
+ "duracao": 60.0,
+ "final": 60.0,
+ "bpm": 125,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 0.5,
+   "fim": 4.2,
+   "texto": "É engraçado como você pode ser várias pessoas sem perceber."
+  },
+  {
+   "id": "1b",
+   "cena": 1,
+   "inicio": 4.6,
+   "fim": 7.71,
+   "texto": "Em casa, você é praticamente um animal selvagem."
+  },
+  {
+   "id": "1c",
+   "cena": 1,
+   "inicio": 8.01,
+   "fim": 13.53,
+   "texto": "Anda descalço, conversa sozinho e abre a geladeira pela décima vez esperando encontrar algo novo."
+  },
+  {
+   "id": "2a",
+   "cena": 2,
+   "inicio": 14.13,
+   "fim": 16.55,
+   "texto": "Na rua, você vira outra pessoa."
+  },
+  {
+   "id": "2b",
+   "cena": 2,
+   "inicio": 16.85,
+   "fim": 23.41,
+   "texto": "Coloca uma expressão séria, anda como se tivesse uma reunião importante e finge que não viu alguém conhecido."
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 24.01,
+   "fim": 27.11,
+   "texto": "Com seus amigos, você é completamente sem vergonha."
+  },
+  {
+   "id": "3b",
+   "cena": 3,
+   "inicio": 27.51,
+   "fim": 31.56,
+   "texto": "Mas basta encontrar alguém desconhecido que parece que desaprendeu a falar."
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 32.16,
+   "fim": 35.96,
+   "texto": "E quando está sozinho, sua mente vira um universo inteiro."
+  },
+  {
+   "id": "4b",
+   "cena": 4,
+   "inicio": 36.26,
+   "fim": 41.53,
+   "texto": "Você imagina conversas, cria cenários, ensaia discussões e até ganha discussões que nunca aconteceram."
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 42.23,
+   "fim": 45.44,
+   "texto": "Mas talvez a parte mais curiosa seja essa..."
+  },
+  {
+   "id": "5b",
+   "cena": 5,
+   "inicio": 45.94,
+   "fim": 48.61,
+   "texto": "Você não está fingindo ser alguém diferente."
+  },
+  {
+   "id": "5c",
+   "cena": 5,
+   "inicio": 49.01,
+   "fim": 50.98,
+   "texto": "Todas essas versões são você."
+  },
+  {
+   "id": "5d",
+   "cena": 5,
+   "inicio": 51.38,
+   "fim": 54.04,
+   "texto": "Só que cada lugar desperta uma delas."
+  }
+ ]
+}
