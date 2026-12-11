@@ -30,8 +30,8 @@ Falas entre aspas imitando o pensamento do protagonista (voz mais fofa em "Coita
 tranquila e orgulhosa em "A família aumentou."). Frases em maiúsculas com energia máxima. Pausinhas curtas para a piada respirar.
 
 MÚSICA (só na edição, por baixo da voz, -18 dB):
-00:00.00–00:08.50  ukulele/assobio alegre e despreocupado
-00:08.50–00:10.30  corta seco: violino triste e dramático (música emocional exagerada)
+00:00.00–00:07.00  ukulele/assobio alegre e despreocupado
+00:07.00–00:10.30  corta seco no close do cachorro: violino triste e dramático (música emocional exagerada)
 00:10.30–00:36.00  volta o tema alegre, mais rápido a cada animal novo; coro angelical curto em 00:28.3
 00:36.00–00:42.70  caos: fanfarra/circo acelerado
 00:42.70–00:45.30  disco arranhando + silêncio
