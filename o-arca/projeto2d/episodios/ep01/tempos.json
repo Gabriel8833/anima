@@ -1,0 +1,133 @@
+{
+ "titulo": "Arca",
+ "duracao": 61.5,
+ "final": 61.5,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 0.6,
+   "fim": 4.05,
+   "texto": "Existe um problema muito sério que afeta milhões de pessoas..."
+  },
+  {
+   "id": "1b",
+   "cena": 1,
+   "inicio": 4.45,
+   "fim": 8.05,
+   "texto": "Você sai de casa tranquilamente, até encontrar um cachorro deitado na calçada."
+  },
+  {
+   "id": "1c",
+   "cena": 1,
+   "inicio": 8.55,
+   "fim": 10.13,
+   "texto": "Pronto. Sua vida acabou."
+  },
+  {
+   "id": "2a",
+   "cena": 2,
+   "inicio": 10.53,
+   "fim": 14.32,
+   "texto": "Você olha pra ele e pensa: \"Coitadinho, será que ele tem casa?\""
+  },
+  {
+   "id": "2b",
+   "cena": 2,
+   "inicio": 14.62,
+   "fim": 20.21,
+   "texto": "Cinco segundos depois, você já está escolhendo o nome, imaginando a caminha e calculando onde vai colocar a ração."
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 20.61,
+   "fim": 21.94,
+   "texto": "Aí aparece outro cachorro."
+  },
+  {
+   "id": "3b",
+   "cena": 3,
+   "inicio": 22.14,
+   "fim": 26.16,
+   "texto": "Você pensa: \"Ah, mas esse aqui também não pode ficar sozinho...\""
+  },
+  {
+   "id": "3c",
+   "cena": 3,
+   "inicio": 26.56,
+   "fim": 27.62,
+   "texto": "Aparece um gato."
+  },
+  {
+   "id": "3d",
+   "cena": 3,
+   "inicio": 27.82,
+   "fim": 29.52,
+   "texto": "\"Bom, gato combina com cachorro.\""
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 29.92,
+   "fim": 30.98,
+   "texto": "Aparece um pombo."
+  },
+  {
+   "id": "4b",
+   "cena": 4,
+   "inicio": 31.18,
+   "fim": 32.78,
+   "texto": "\"Esse aqui parece triste também.\""
+  },
+  {
+   "id": "4c",
+   "cena": 4,
+   "inicio": 33.18,
+   "fim": 35.97,
+   "texto": "QUANDO VOCÊ PERCEBE, ESTÁ TENTANDO ADOTAR UM ECOSSISTEMA INTEIRO."
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 36.37,
+   "fim": 42.49,
+   "texto": "Você chega em casa com um cachorro, dois gatos, um pombo e um animal que você nem sabe o que é."
+  },
+  {
+   "id": "6a",
+   "cena": 6,
+   "inicio": 42.89,
+   "fim": 45.23,
+   "texto": "Sua família pergunta: \"QUE PORRA É ESSA?\""
+  },
+  {
+   "id": "6b",
+   "cena": 6,
+   "inicio": 45.83,
+   "fim": 47.91,
+   "texto": "E você responde: \"A família aumentou.\""
+  },
+  {
+   "id": "7a",
+   "cena": 7,
+   "inicio": 48.41,
+   "fim": 52.1,
+   "texto": "O pior é que, se você tivesse uma mansão, ainda acharia pouco."
+  },
+  {
+   "id": "7b",
+   "cena": 7,
+   "inicio": 52.4,
+   "fim": 55.35,
+   "texto": "Porque a gente não quer ter um animal de estimação."
+  },
+  {
+   "id": "7c",
+   "cena": 7,
+   "inicio": 55.65,
+   "fim": 59.14,
+   "texto": "A GENTE QUER FUNDAR UMA ARCA DE NOÉ NA SALA DE CASA."
+  }
+ ]
+}
