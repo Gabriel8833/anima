@@ -555,7 +555,7 @@ shot(I(97), (st, t, u, a, b) => {
     c.save(); c.globalAlpha = clamp(k); c.translate(W / 2, y); c.scale(0.8 + 0.2 * k, 0.8 + 0.2 * k);
     rrect(c, -470, -120, 940, 240, 24, 'rgba(20,22,30,0.92)', { stroke: cor, lw: 6 });
     circle(c, -360, 0, 76, cor, { lw: 6 }); textoT(c, n, -360, 6, { size: 104, cor: '#111', peso: 900 });
-    textoT(c, `—  ${a1}`, -250, -36, { size: 64, alinhar: 'left', peso: 900 }); textoT(c, a2, -190, 42, { size: 64, alinhar: 'left', peso: 900, cor });
+    textoT(c, `—  ${a1}`, -250, -36, { size: 58, alinhar: 'left', peso: 900 }); textoT(c, a2, -190, 42, { size: 54, alinhar: 'left', peso: 900, cor });
     c.restore();
   }
   if (fim > 0) { c.save(); c.globalAlpha = fim; textoT(c, 'VOCÊ DECIDE O QUE', W / 2, 1460, { size: 70, peso: 900, contorno: '#000', lw: 8 }); textoT(c, 'ACONTECE NA PARTE 2.', W / 2, 1550, { size: 70, peso: 900, cor: '#e8b040', contorno: '#000', lw: 8 }); c.restore(); }
