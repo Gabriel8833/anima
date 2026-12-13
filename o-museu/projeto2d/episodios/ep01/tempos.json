@@ -1,0 +1,714 @@
+{
+ "titulo": "O segurança do museu",
+ "duracao": 388.1,
+ "final": 388.1,
+ "narracao": [
+  {
+   "id": "n1",
+   "cena": 1,
+   "inicio": 1.2,
+   "fim": 5.52,
+   "texto": "E se você trabalhasse como segurança de um museu durante a madrugada?"
+  },
+  {
+   "id": "n2",
+   "cena": 1,
+   "inicio": 5.94,
+   "fim": 12.29,
+   "texto": "Imagine receber uma proposta de emprego para trabalhar como segurança em um dos museus mais antigos da cidade."
+  },
+  {
+   "id": "n3",
+   "cena": 1,
+   "inicio": 12.71,
+   "fim": 19.52,
+   "texto": "O salário é bom, o trabalho parece simples e sua única obrigação é vigiar as exposições durante a madrugada."
+  },
+  {
+   "id": "n4",
+   "cena": 1,
+   "inicio": 19.94,
+   "fim": 21.55,
+   "texto": "Mas existe um detalhe."
+  },
+  {
+   "id": "n5",
+   "cena": 1,
+   "inicio": 21.97,
+   "fim": 26.74,
+   "texto": "Antes de começar, o responsável pelo museu entrega uma folha com algumas regras."
+  },
+  {
+   "id": "n6",
+   "cena": 1,
+   "inicio": 27.16,
+   "fim": 31.39,
+   "texto": "A primeira diz: nunca entre na ala egípcia depois da meia-noite."
+  },
+  {
+   "id": "n7",
+   "cena": 1,
+   "inicio": 31.81,
+   "fim": 37.18,
+   "texto": "A segunda: se ouvir alguém chamando seu nome dentro de uma exposição, não responda."
+  },
+  {
+   "id": "n8",
+   "cena": 1,
+   "inicio": 37.6,
+   "fim": 43.98,
+   "texto": "E a terceira: se encontrar uma estátua fora de sua posição original, não tente colocá-la de volta."
+  },
+  {
+   "id": "n9",
+   "cena": 1,
+   "inicio": 44.4,
+   "fim": 46.35,
+   "texto": "Você acha tudo aquilo ridículo."
+  },
+  {
+   "id": "n10",
+   "cena": 1,
+   "inicio": 46.77,
+   "fim": 48.83,
+   "texto": "Afinal, são apenas objetos antigos."
+  },
+  {
+   "id": "n11",
+   "cena": 1,
+   "inicio": 49.25,
+   "fim": 51.87,
+   "texto": "Pelo menos era isso que você pensava."
+  },
+  {
+   "id": "n12",
+   "cena": 2,
+   "inicio": 52.62,
+   "fim": 55.58,
+   "texto": "Seu primeiro turno começa às onze da noite."
+  },
+  {
+   "id": "n13",
+   "cena": 2,
+   "inicio": 56.0,
+   "fim": 61.24,
+   "texto": "Você recebe as chaves, um rádio, uma lanterna e uma pequena sala de monitoramento."
+  },
+  {
+   "id": "n14",
+   "cena": 2,
+   "inicio": 61.66,
+   "fim": 68.84,
+   "texto": "O museu é gigantesco. Existem corredores com pinturas centenárias, armaduras medievais, esqueletos de animais pré-históricos e até múmias verdadeiras."
+  },
+  {
+   "id": "n15",
+   "cena": 2,
+   "inicio": 69.26,
+   "fim": 72.0,
+   "texto": "Durante as primeiras horas, tudo parece normal."
+  },
+  {
+   "id": "n16",
+   "cena": 2,
+   "inicio": 72.42,
+   "fim": 76.52,
+   "texto": "Você caminha pelos corredores, verifica as portas e observa as câmeras."
+  },
+  {
+   "id": "n17",
+   "cena": 2,
+   "inicio": 76.94,
+   "fim": 82.74,
+   "texto": "À meia-noite, o sistema de iluminação muda automaticamente e algumas partes do museu ficam completamente escuras."
+  },
+  {
+   "id": "n18",
+   "cena": 2,
+   "inicio": 83.16,
+   "fim": 86.46,
+   "texto": "Você decide fazer uma pausa na sala de segurança."
+  },
+  {
+   "id": "n19",
+   "cena": 3,
+   "inicio": 87.21,
+   "fim": 91.77,
+   "texto": "Mas, enquanto toma seu café, percebe algo estranho em um dos monitores."
+  },
+  {
+   "id": "n20",
+   "cena": 3,
+   "inicio": 92.19,
+   "fim": 96.84,
+   "texto": "Uma das estátuas da ala egípcia parece estar olhando diretamente para a câmera."
+  },
+  {
+   "id": "n21",
+   "cena": 3,
+   "inicio": 97.26,
+   "fim": 98.87,
+   "texto": "Você aproxima a imagem."
+  },
+  {
+   "id": "n22",
+   "cena": 3,
+   "inicio": 99.29,
+   "fim": 103.61,
+   "texto": "É uma escultura de uma mulher com mais de três mil anos."
+  },
+  {
+   "id": "n23",
+   "cena": 3,
+   "inicio": 104.03,
+   "fim": 108.0,
+   "texto": "Você se lembra de ter passado por ela alguns minutos antes."
+  },
+  {
+   "id": "n24",
+   "cena": 3,
+   "inicio": 108.42,
+   "fim": 111.51,
+   "texto": "Naquela ocasião, ela estava olhando para o lado."
+  },
+  {
+   "id": "n25",
+   "cena": 3,
+   "inicio": 111.93,
+   "fim": 114.67,
+   "texto": "Agora, seu rosto está virado para frente."
+  },
+  {
+   "id": "n26",
+   "cena": 3,
+   "inicio": 115.09,
+   "fim": 118.39,
+   "texto": "Você pensa que talvez seja algum problema na câmera."
+  },
+  {
+   "id": "n27",
+   "cena": 3,
+   "inicio": 118.81,
+   "fim": 122.57,
+   "texto": "Levanta da cadeira, pega a lanterna e decide conferir pessoalmente."
+  },
+  {
+   "id": "n28",
+   "cena": 3,
+   "inicio": 122.99,
+   "fim": 124.93,
+   "texto": "O corredor está completamente silencioso."
+  },
+  {
+   "id": "n29",
+   "cena": 3,
+   "inicio": 125.35,
+   "fim": 127.98,
+   "texto": "Seus passos ecoam pelo chão de mármore."
+  },
+  {
+   "id": "n30",
+   "cena": 3,
+   "inicio": 128.4,
+   "fim": 132.5,
+   "texto": "Quando chega à exposição, encontra a estátua exatamente onde deveria estar."
+  },
+  {
+   "id": "n31",
+   "cena": 3,
+   "inicio": 132.92,
+   "fim": 134.52,
+   "texto": "Mas existe algo diferente."
+  },
+  {
+   "id": "n32",
+   "cena": 3,
+   "inicio": 134.94,
+   "fim": 137.9,
+   "texto": "Sua cabeça está virada na direção da porta."
+  },
+  {
+   "id": "n33",
+   "cena": 3,
+   "inicio": 138.32,
+   "fim": 142.76,
+   "texto": "Você sente um arrepio, mas decide voltar para a sala de segurança."
+  },
+  {
+   "id": "n34",
+   "cena": 4,
+   "inicio": 143.51,
+   "fim": 148.97,
+   "texto": "À uma e quarenta e sete da madrugada, o rádio começa a emitir um ruído."
+  },
+  {
+   "id": "n35",
+   "cena": 4,
+   "inicio": 149.39,
+   "fim": 153.82,
+   "texto": "Você tenta ajustar a frequência, mas escuta algo parecido com uma respiração."
+  },
+  {
+   "id": "n36",
+   "cena": 4,
+   "inicio": 154.24,
+   "fim": 157.21,
+   "texto": "Então uma voz muito baixa pronuncia seu nome."
+  },
+  {
+   "id": "n37",
+   "cena": 4,
+   "inicio": 157.91,
+   "fim": 158.83,
+   "texto": "Você congela."
+  },
+  {
+   "id": "n38",
+   "cena": 4,
+   "inicio": 159.25,
+   "fim": 161.2,
+   "texto": "Ninguém deveria estar no museu."
+  },
+  {
+   "id": "n39",
+   "cena": 4,
+   "inicio": 161.62,
+   "fim": 164.24,
+   "texto": "Você olha para a porta da sala."
+  },
+  {
+   "id": "n40",
+   "cena": 4,
+   "inicio": 164.94,
+   "fim": 165.53,
+   "texto": "Nada."
+  },
+  {
+   "id": "n41",
+   "cena": 4,
+   "inicio": 165.95,
+   "fim": 169.71,
+   "texto": "Tenta chamar a central de segurança, mas não recebe resposta."
+  },
+  {
+   "id": "n42",
+   "cena": 4,
+   "inicio": 170.13,
+   "fim": 174.91,
+   "texto": "De repente, uma das câmeras mostra uma pessoa caminhando lentamente pelo corredor principal."
+  },
+  {
+   "id": "n43",
+   "cena": 4,
+   "inicio": 175.33,
+   "fim": 176.59,
+   "texto": "Parece uma menina."
+  },
+  {
+   "id": "n44",
+   "cena": 4,
+   "inicio": 177.01,
+   "fim": 180.65,
+   "texto": "Ela está usando um vestido branco antigo e está descalça."
+  },
+  {
+   "id": "n45",
+   "cena": 4,
+   "inicio": 181.07,
+   "fim": 186.07,
+   "texto": "Você pega o rádio e tenta avisar sobre a presença de uma possível invasora."
+  },
+  {
+   "id": "n46",
+   "cena": 4,
+   "inicio": 186.49,
+   "fim": 190.37,
+   "texto": "Mas, quando olha novamente para o monitor, a menina desapareceu."
+  },
+  {
+   "id": "n47",
+   "cena": 5,
+   "inicio": 191.12,
+   "fim": 195.44,
+   "texto": "Você começa a sentir que existe alguma coisa muito errada naquele lugar."
+  },
+  {
+   "id": "n48",
+   "cena": 5,
+   "inicio": 195.86,
+   "fim": 197.46,
+   "texto": "Decide verificar o corredor."
+  },
+  {
+   "id": "n49",
+   "cena": 5,
+   "inicio": 197.88,
+   "fim": 201.64,
+   "texto": "Dessa vez, leva a lanterna e mantém o rádio ligado."
+  },
+  {
+   "id": "n50",
+   "cena": 5,
+   "inicio": 202.06,
+   "fim": 207.52,
+   "texto": "Ao chegar perto da exposição de pinturas, percebe pequenas marcas de pés molhados no chão."
+  },
+  {
+   "id": "n51",
+   "cena": 5,
+   "inicio": 207.94,
+   "fim": 215.55,
+   "texto": "Elas começam no meio do corredor e seguem até uma porta que, segundo o mapa do museu, deveria estar permanentemente trancada."
+  },
+  {
+   "id": "n52",
+   "cena": 5,
+   "inicio": 215.97,
+   "fim": 217.91,
+   "texto": "A placa na porta diz:"
+  },
+  {
+   "id": "n53",
+   "cena": 5,
+   "inicio": 218.33,
+   "fim": 220.28,
+   "texto": "Sala 17 — acesso proibido."
+  },
+  {
+   "id": "n54",
+   "cena": 5,
+   "inicio": 220.7,
+   "fim": 221.96,
+   "texto": "Você tenta abrir."
+  },
+  {
+   "id": "n55",
+   "cena": 5,
+   "inicio": 222.66,
+   "fim": 223.25,
+   "texto": "Trancada."
+  },
+  {
+   "id": "n56",
+   "cena": 5,
+   "inicio": 223.67,
+   "fim": 225.28,
+   "texto": "Então percebe um detalhe."
+  },
+  {
+   "id": "n57",
+   "cena": 5,
+   "inicio": 225.7,
+   "fim": 228.32,
+   "texto": "Há luz saindo por baixo da porta."
+  },
+  {
+   "id": "n58",
+   "cena": 5,
+   "inicio": 228.74,
+   "fim": 230.35,
+   "texto": "Você aproxima o ouvido."
+  },
+  {
+   "id": "n59",
+   "cena": 5,
+   "inicio": 230.77,
+   "fim": 234.87,
+   "texto": "Do outro lado, consegue ouvir o som de várias pessoas caminhando."
+  },
+  {
+   "id": "n60",
+   "cena": 5,
+   "inicio": 235.29,
+   "fim": 237.23,
+   "texto": "Mas aquilo não faz sentido."
+  },
+  {
+   "id": "n61",
+   "cena": 5,
+   "inicio": 237.65,
+   "fim": 240.27,
+   "texto": "A sala deveria estar vazia há décadas."
+  },
+  {
+   "id": "n62",
+   "cena": 6,
+   "inicio": 241.02,
+   "fim": 248.05,
+   "texto": "Você retorna rapidamente para a sala de segurança e começa a procurar informações sobre a Sala 17 nos arquivos digitais."
+  },
+  {
+   "id": "n63",
+   "cena": 6,
+   "inicio": 248.47,
+   "fim": 251.56,
+   "texto": "Depois de alguns minutos, encontra um documento antigo."
+  },
+  {
+   "id": "n64",
+   "cena": 6,
+   "inicio": 251.98,
+   "fim": 257.09,
+   "texto": "Quarenta e dois anos atrás, o museu sofreu um incidente durante uma exposição noturna."
+  },
+  {
+   "id": "n65",
+   "cena": 6,
+   "inicio": 257.79,
+   "fim": 259.06,
+   "texto": "Um funcionário desapareceu."
+  },
+  {
+   "id": "n66",
+   "cena": 6,
+   "inicio": 259.76,
+   "fim": 261.36,
+   "texto": "Nenhum corpo foi encontrado."
+  },
+  {
+   "id": "n67",
+   "cena": 6,
+   "inicio": 261.78,
+   "fim": 267.12,
+   "texto": "O relatório informa que ele foi visto pela última vez próximo à antiga ala egípcia."
+  },
+  {
+   "id": "n68",
+   "cena": 6,
+   "inicio": 267.54,
+   "fim": 271.52,
+   "texto": "Mas existe uma anotação escrita à mão no final do documento:"
+  },
+  {
+   "id": "n69",
+   "cena": 6,
+   "inicio": 271.94,
+   "fim": 275.92,
+   "texto": "\"Nunca deixem a porta da Sala 17 aberta depois da meia-noite.\""
+  },
+  {
+   "id": "n70",
+   "cena": 7,
+   "inicio": 276.67,
+   "fim": 278.61,
+   "texto": "Você começa a ficar desesperado."
+  },
+  {
+   "id": "n71",
+   "cena": 7,
+   "inicio": 279.03,
+   "fim": 280.64,
+   "texto": "Olha para o relógio."
+  },
+  {
+   "id": "n72",
+   "cena": 7,
+   "inicio": 281.06,
+   "fim": 283.34,
+   "texto": "São duas e cinquenta e nove."
+  },
+  {
+   "id": "n73",
+   "cena": 7,
+   "inicio": 283.76,
+   "fim": 287.4,
+   "texto": "Então todas as câmeras do museu desligam ao mesmo tempo."
+  },
+  {
+   "id": "n74",
+   "cena": 7,
+   "inicio": 287.82,
+   "fim": 289.43,
+   "texto": "Apenas uma continua funcionando."
+  },
+  {
+   "id": "n75",
+   "cena": 7,
+   "inicio": 289.85,
+   "fim": 291.79,
+   "texto": "A câmera da Sala 17."
+  },
+  {
+   "id": "n76",
+   "cena": 7,
+   "inicio": 292.21,
+   "fim": 296.19,
+   "texto": "Você observa a imagem e percebe que a porta está aberta."
+  },
+  {
+   "id": "n77",
+   "cena": 7,
+   "inicio": 296.61,
+   "fim": 298.9,
+   "texto": "Mas o pior não é isso."
+  },
+  {
+   "id": "n78",
+   "cena": 7,
+   "inicio": 299.32,
+   "fim": 301.6,
+   "texto": "Existe alguém sentado dentro da sala."
+  },
+  {
+   "id": "n79",
+   "cena": 7,
+   "inicio": 302.02,
+   "fim": 305.32,
+   "texto": "A figura está usando o mesmo uniforme que você."
+  },
+  {
+   "id": "n80",
+   "cena": 7,
+   "inicio": 305.74,
+   "fim": 307.01,
+   "texto": "A mesma roupa."
+  },
+  {
+   "id": "n81",
+   "cena": 7,
+   "inicio": 307.43,
+   "fim": 308.69,
+   "texto": "O mesmo crachá."
+  },
+  {
+   "id": "n82",
+   "cena": 7,
+   "inicio": 309.11,
+   "fim": 311.74,
+   "texto": "E está olhando diretamente para a câmera."
+  },
+  {
+   "id": "n83",
+   "cena": 7,
+   "inicio": 312.16,
+   "fim": 314.1,
+   "texto": "Você sente o coração acelerar."
+  },
+  {
+   "id": "n84",
+   "cena": 7,
+   "inicio": 314.52,
+   "fim": 316.47,
+   "texto": "Então percebe algo ainda pior."
+  },
+  {
+   "id": "n85",
+   "cena": 7,
+   "inicio": 316.89,
+   "fim": 319.17,
+   "texto": "A figura começa a levantar lentamente."
+  },
+  {
+   "id": "n86",
+   "cena": 7,
+   "inicio": 319.59,
+   "fim": 323.47,
+   "texto": "E, nesse exato momento, o rádio anuncia uma mensagem automática:"
+  },
+  {
+   "id": "n87",
+   "cena": 7,
+   "inicio": 323.89,
+   "fim": 325.75,
+   "texto": "\"Funcionário localizado. Encerrar turno.\""
+  },
+  {
+   "id": "n88",
+   "cena": 7,
+   "inicio": 326.17,
+   "fim": 328.11,
+   "texto": "Você olha para a tela."
+  },
+  {
+   "id": "n89",
+   "cena": 7,
+   "inicio": 328.53,
+   "fim": 330.81,
+   "texto": "A figura continua olhando para você."
+  },
+  {
+   "id": "n90",
+   "cena": 7,
+   "inicio": 331.51,
+   "fim": 333.12,
+   "texto": "Mas agora está sorrindo."
+  },
+  {
+   "id": "n91",
+   "cena": 8,
+   "inicio": 333.87,
+   "fim": 337.51,
+   "texto": "Você tem apenas alguns segundos para decidir o que fazer."
+  },
+  {
+   "id": "n92",
+   "cena": 8,
+   "inicio": 337.93,
+   "fim": 344.4,
+   "texto": "Se sair da sala de segurança e entrar na Sala 17, talvez descubra quem está usando seu rosto."
+  },
+  {
+   "id": "n93",
+   "cena": 8,
+   "inicio": 344.82,
+   "fim": 353.67,
+   "texto": "Mas se ficar, talvez consiga acessar os arquivos secretos do museu e descobrir o que aconteceu com o funcionário desaparecido há 42 anos."
+  },
+  {
+   "id": "n94",
+   "cena": 8,
+   "inicio": 354.09,
+   "fim": 356.71,
+   "texto": "O relógio marca três horas da manhã."
+  },
+  {
+   "id": "n95",
+   "cena": 8,
+   "inicio": 357.13,
+   "fim": 360.43,
+   "texto": "A porta da sua sala começa a abrir lentamente."
+  },
+  {
+   "id": "n96",
+   "cena": 8,
+   "inicio": 360.85,
+   "fim": 363.13,
+   "texto": "E agora a escolha é sua."
+  },
+  {
+   "id": "n97",
+   "cena": 8,
+   "inicio": 363.55,
+   "fim": 365.16,
+   "texto": "O que você faria?"
+  },
+  {
+   "id": "n98",
+   "cena": 8,
+   "inicio": 365.58,
+   "fim": 370.15,
+   "texto": "Opção 1: Entraria na Sala 17 para descobrir quem é aquela pessoa."
+  },
+  {
+   "id": "n99",
+   "cena": 8,
+   "inicio": 370.57,
+   "fim": 375.81,
+   "texto": "Opção 2: Ficaria na sala de segurança e investigaria os arquivos secretos do museu."
+  },
+  {
+   "id": "n100",
+   "cena": 8,
+   "inicio": 376.23,
+   "fim": 377.84,
+   "texto": "Comente 1 ou 2."
+  },
+  {
+   "id": "n101",
+   "cena": 8,
+   "inicio": 378.26,
+   "fim": 382.58,
+   "texto": "A decisão mais votada vai determinar o que acontece na parte 2."
+  }
+ ]
+}
