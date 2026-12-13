@@ -1,0 +1,77 @@
+{
+ "titulo": "Avaliador olfativo",
+ "duracao": 58.2,
+ "final": 58.2,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 0.6,
+   "fim": 4.37,
+   "texto": "Você sabia que existem pessoas que ganham dinheiro simplesmente cheirando coisas?"
+  },
+  {
+   "id": "1b",
+   "cena": 1,
+   "inicio": 4.72,
+   "fim": 9.23,
+   "texto": "E não, não estou falando de alguém que fica cheirando o próprio sovaco!"
+  },
+  {
+   "id": "2a",
+   "cena": 2,
+   "inicio": 9.63,
+   "fim": 12.11,
+   "texto": "Essas pessoas são chamadas de avaliadores olfativos."
+  },
+  {
+   "id": "2b",
+   "cena": 2,
+   "inicio": 12.36,
+   "fim": 16.87,
+   "texto": "Elas trabalham em laboratórios e empresas de cosméticos, perfumes e produtos de limpeza."
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 17.22,
+   "fim": 26.03,
+   "texto": "A função delas é testar diferentes cheiros, identificar fragrâncias, avaliar se um desodorante realmente elimina odores e até descobrir se um perfume combina com o público."
+  },
+  {
+   "id": "3b",
+   "cena": 3,
+   "inicio": 26.33,
+   "fim": 29.88,
+   "texto": "Basicamente, o nariz dessas pessoas é uma ferramenta de trabalho!"
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 30.33,
+   "fim": 32.48,
+   "texto": "Mas quanto será que elas ganham?"
+  },
+  {
+   "id": "4b",
+   "cena": 4,
+   "inicio": 32.78,
+   "fim": 39.13,
+   "texto": "No Brasil, um perfumista registrado ganha em média cerca de 1.876 reais por mês."
+  },
+  {
+   "id": "4c",
+   "cena": 4,
+   "inicio": 39.43,
+   "fim": 48.24,
+   "texto": "Já avaliadores olfativos especializados podem encontrar remunerações maiores, com relatos na faixa de 3 a 4 mil reais ou mais, dependendo da experiência e da empresa."
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 48.74,
+   "fim": 53.25,
+   "texto": "E aí, você trabalharia passando o dia inteiro cheirando coisas para ganhar dinheiro?"
+  }
+ ]
+}
