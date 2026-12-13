@@ -6,7 +6,7 @@ O vídeo dura **6 min 28 s** (388,1 s); o roteiro pedia cerca de 6 min. A difere
 ```
 VOZ: um único narrador masculino brasileiro, grave e natural, tom de história de suspense contada à noite.
 Ritmo calmo e controlado; frases curtas com pausas tensas. Fala baixa, quase sussurrada, nos momentos de medo
-("Alguém pronunciou o seu nome.", "Nada.", "Era você."). Sem vozes extras, sem diálogos e sem imitar personagens.
+("Você congela.", "Nada.", "Mas agora está sorrindo."). A mensagem do rádio ("Funcionário localizado. Encerrar turno.") também é lida pelo narrador, mais seca e sem emoção. Sem vozes extras, sem diálogos e sem imitar personagens.
 Leia "42" como "quarenta e dois" e "3 horas" como "três horas".
 Na parte final (a partir de 06:03.55), o tom muda: direto para quem assiste, convidando a comentar.
 [Cena 1 — A contratação]
