@@ -1,0 +1,84 @@
+{
+ "titulo": "Boxe",
+ "duracao": 60.8,
+ "final": 60.8,
+ "narracao": [
+  {
+   "id": "1a",
+   "cena": 1,
+   "inicio": 0.6,
+   "fim": 5.16,
+   "texto": "E se você começasse a praticar boxe hoje? O que aconteceria com seu corpo?"
+  },
+  {
+   "id": "2a",
+   "cena": 1,
+   "inicio": 5.56,
+   "fim": 10.58,
+   "texto": "Nas primeiras aulas, você provavelmente descobriria que dar socos é muito mais difícil do que parece."
+  },
+  {
+   "id": "2b",
+   "cena": 2,
+   "inicio": 10.83,
+   "fim": 15.86,
+   "texto": "Seus braços ficariam cansados, suas pernas queimariam e manter a guarda levantada seria um verdadeiro sofrimento."
+  },
+  {
+   "id": "3a",
+   "cena": 3,
+   "inicio": 16.26,
+   "fim": 20.21,
+   "texto": "Mas, com o passar das semanas, seu corpo começaria a se adaptar."
+  },
+  {
+   "id": "3b",
+   "cena": 3,
+   "inicio": 20.46,
+   "fim": 26.76,
+   "texto": "Sua resistência cardiovascular melhoraria, seus reflexos ficariam mais rápidos, sua coordenação motora evoluiria e você desenvolveria mais força e agilidade."
+  },
+  {
+   "id": "4a",
+   "cena": 4,
+   "inicio": 27.16,
+   "fim": 35.05,
+   "texto": "E não é só o corpo que muda. O boxe também pode ajudar a aliviar o estresse, melhorar a concentração e desenvolver disciplina e confiança."
+  },
+  {
+   "id": "5a",
+   "cena": 5,
+   "inicio": 35.55,
+   "fim": 37.24,
+   "texto": "Mas existe um lado perigoso."
+  },
+  {
+   "id": "5b",
+   "cena": 5,
+   "inicio": 37.54,
+   "fim": 43.55,
+   "texto": "Treinar sem orientação, exagerar na intensidade ou receber golpes repetidos na cabeça pode causar lesões, concussões e problemas neurológicos."
+  },
+  {
+   "id": "5c",
+   "cena": 5,
+   "inicio": 43.8,
+   "fim": 48.63,
+   "texto": "Além disso, punhos, ombros e joelhos também podem sofrer com movimentos e impactos mal executados."
+  },
+  {
+   "id": "6a",
+   "cena": 6,
+   "inicio": 49.08,
+   "fim": 52.93,
+   "texto": "No final, o boxe pode transformar seu condicionamento físico e sua mentalidade."
+  },
+  {
+   "id": "6b",
+   "cena": 6,
+   "inicio": 53.23,
+   "fim": 57.58,
+   "texto": "Mas lembre-se: o objetivo é aprender a lutar, não destruir seu próprio corpo."
+  }
+ ]
+}
