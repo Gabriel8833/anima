@@ -6,6 +6,7 @@ import { calendario } from '../../../cenarios/shape.js';
 import { cerebro } from '../../../cenarios/cerebro.js';
 import { boxeGym, saco, luva, manopla, luvaSolta, bastaoMao, protetor, corda, coracao, pulmoes, raioX, brilhoMusculo, nervos, cranio, nuvemEstresse, dor, impactoEstrela, linhasVel, setaPe, alvoFoco, fraseFinal } from '../../../cenarios/boxe.js';
 import { jovemM, pedestre, treinadorBoxe } from '../../../personagens/elenco.js';
+import { iluminarElenco, luz } from '../../../motor/cinema.js';
 
 const T = await (await fetch(new URL('../tempos.json', import.meta.url))).json();
 const L = Object.fromEntries(T.narracao.map(f => [f.id, f]));
@@ -16,6 +17,7 @@ const W = 1080, H = 1920;
 // ---------- elenco ----------
 const P = jovemM(1), TR = treinadorBoxe(), OP = jovemM(2), B1 = pedestre(0), B2 = jovemM(4);
 for (const Q of [P, TR, OP, B1, B2]) { const r = Q.reset.bind(Q), s0 = Q.s, d0 = { ...Q.d }; Q.reset = () => { r(); Q.d = { ...d0 }; Q.s = s0; Q.alpha = 1; Q.pernas = null; Q.semPernas = false; Q.flip = 1; Q.lean = 0; Q.maoD = null; Q.maoE = null; Q.frente = [false, false]; Q.jump = 0; return Q; }; }
+iluminarElenco(P, TR, OP, B1, B2);
 const LV = '#d8302a', LV2 = '#2a5ab0';
 
 // ---------- ajudantes ----------
@@ -265,3 +267,11 @@ export const c6 = { inicio: 48.9, fim: T.duracao, criar: st => ({ desenhar(t) {
   boxeGym(st, t, { extra: cc => { TR.draw(cc, t); P.draw(cc, t); if (prot) protetor(cc, P, LV2); suor(cc, P, t, t > S6.fim ? 0.8 : 0.4, 3); } });
   if (t > S6.frase) { st.overlay('#0a0608', 0.7 * sstep(S6.frase, S6.frase + 0.6, t)); fraseFinal(st, t, S6.frase + 0.3); }
 } }) };
+
+// ---------- luz de cada cena (personagens iluminados pelo ambiente) ----------
+const QUENTE = { dir: -1, sombra: 0.34, tinta: '#ffd9a0', tintaA: 0.10, aro: 'rgba(255,222,160,0.9)', aroA: 0.75, topo: 0.16, proj: { a: 0.36, dx: 0.5, comp: 0.26, blur: 7 } };
+const PERIGO = { dir: 1, sombra: 0.55, tinta: '#5a1a2a', tintaA: 0.22, aro: 'rgba(255,70,80,0.95)', aroA: 0.85, topo: 0.04, proj: { a: 0.5, dx: 0.7, comp: 0.3, blur: 9 } };
+const mixLuz = (a, b, k) => k <= 0 ? a : k >= 1 ? b : { ...b, sombra: lerp(a.sombra, b.sombra, k), tintaA: lerp(a.tintaA, b.tintaA, k), topo: lerp(a.topo, b.topo, k), tinta: mix(a.tinta, b.tinta, k), aro: k < 0.5 ? a.aro : b.aro, dir: k < 0.5 ? a.dir : b.dir };
+for (const [cena, f] of [[c1, () => QUENTE], [c2, () => ({ ...QUENTE, dir: 1 })], [c3, () => QUENTE], [c4, () => ({ ...QUENTE, dir: 1 })], [c5, t => mixLuz(QUENTE, PERIGO, sstep(c5.inicio + 0.2, c5.inicio + 1.2, t))], [c6, () => ({ ...QUENTE, tinta: '#ffe8c0' })]]) {
+  const cr = cena.criar; cena.criar = st => { const o = cr(st), d = o.desenhar.bind(o); o.desenhar = t => { luz(f(t)); d(t); }; return o; };
+}

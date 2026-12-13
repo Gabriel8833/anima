@@ -16,6 +16,7 @@ Animação vertical 1080×1920, 30 fps, **sem áudio**.
 6. **Conclusão (48,9–60,8 s)** — técnica, protetor de cabeça, treinador; tira a luva cansado e sorri. Frase final: *"Lute para evoluir, não para se destruir."*
 
 ## Observações
-- Único texto na tela: a frase final (e as legendas na versão com legenda). O calendário usa apenas X, sem números.
+- Único texto na tela: a frase final e, na versão com legenda, a legenda de 1–2 palavras (padrão cinema, branca, sem destaques). O calendário usa apenas X, sem números.
+- Acabamento no padrão novo (ESTILO.md): personagens iluminados pela cena, sombras projetadas, desfoque de fundo, luminárias com feixes de luz, correção de cor.
 - Coração, pulmões, nervos e cérebro são representações didáticas, não anatomia exata. Sem violência gráfica.
 - Duração real com a narração completa: 60,8 s.

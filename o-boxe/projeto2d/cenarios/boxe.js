@@ -9,7 +9,7 @@ const FONTE = '"Arial Black", "Helvetica Neue", Arial, sans-serif';
 // ---------- academia de boxe ----------
 export const BG = { ring: [-1500, -500], saco: [1250, 1700, 2150] };
 export function boxeGym(st, t, { perigo = 0, extraFundo = null, extra = null, desf = 1, luzes = 1 } = {}) {
-  camadaDesf(st, 0.9, 2.2 * desf, c => {
+  camadaDesf(st, 0.9, 5.5 * desf, c => {
     vgrad(c, -2200, -300, 5400, CHAO + 300, [[0, mix('#5a3428', '#140c14', perigo)], [1, mix('#7a4a34', '#24141c', perigo)]]);
     // tijolos
     for (let y = -280, j = 0; y < CHAO; y += 70, j++) { line(c, [[-2200, y], [3200, y]], 'rgba(0,0,0,0.16)', 3); for (let x = -2200 + (j % 2) * 70; x < 3200; x += 140) line(c, [[x, y], [x, y + 70]], 'rgba(0,0,0,0.12)', 3); }
@@ -24,13 +24,39 @@ export function boxeGym(st, t, { perigo = 0, extraFundo = null, extra = null, de
     [['#d8302a', 600], ['#f2f2ea', 500], ['#2a5ab0', 400]].forEach(([cor, h]) => line(c, [[r0, CHAO - h], [r1, CHAO - h + 6]], cor, 9));
     extraFundo?.(c);
   });
+  // luminárias industriais (entre a parede e o chão, levemente desfocadas) com feixe de luz
+  camadaDesf(st, 0.95, 2.5 * desf, c => {
+    for (let i = 0; i < 6; i++) {
+      const x = -1700 + i * 760, y = 260 + (i % 2) * 40, on = 1 - perigo * (i % 2 ? 1 : 0.55);
+      line(c, [[x, -400], [x, y - 40]], '#1a1418', 5);
+      poly(c, [[x - 70, y + 20], [x + 70, y + 20], [x + 30, y - 40], [x - 30, y - 40]], mix('#3a4a3a', '#1a1a22', perigo), { lw: 4 });
+      ellipse(c, x, y + 20, 70, 12, mix('#fff2c8', '#702030', perigo), { stroke: null });
+      c.save(); c.globalCompositeOperation = 'screen'; glow(c, x, y + 30, 260, mix('#ffd890', '#ff3040', perigo), 0.55 * on); c.restore();
+      c.save(); c.globalCompositeOperation = 'screen'; c.globalAlpha = 0.16 * on; c.filter = 'blur(24px)';
+      const g = c.createLinearGradient(0, y, 0, CHAO + 200); g.addColorStop(0, mix('#ffe2a8', '#ff4050', perigo)); g.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = g;
+      c.beginPath(); c.moveTo(x - 60, y + 20); c.lineTo(x + 60, y + 20); c.lineTo(x + 420, CHAO + 200); c.lineTo(x - 420, CHAO + 200); c.closePath(); c.fill(); c.restore();
+    }
+  });
   st.mundo(c => {
-    vgrad(c, -2200, CHAO, 5400, 800, [[0, mix('#3a2a22', '#1a1216', perigo)], [1, mix('#2a1e18', '#100a0e', perigo)]]);
-    for (let x = -2200; x < 3200; x += 180) line(c, [[x, CHAO], [x + (x - 540) * 0.45, CHAO + 700]], 'rgba(0,0,0,0.18)', 4);
-    // lâmpadas penduradas
+    // piso de tábuas em perspectiva, com variação de tom e reflexo das luzes
+    vgrad(c, -2200, CHAO, 5400, 800, [[0, mix('#5a3a26', '#1a1216', perigo)], [0.4, mix('#3e2818', '#140e12', perigo)], [1, mix('#22160e', '#0a070a', perigo)]]);
+    const r = rng(77);
+    for (let x = -2200, i = 0; x < 3200; x += 120, i++) {
+      const x2 = x + (x - 540) * 0.55;
+      c.save(); c.globalAlpha = 0.07 + r() * 0.08; c.fillStyle = r() > 0.5 ? '#000' : '#c89060';
+      c.beginPath(); c.moveTo(x, CHAO); c.lineTo(x + 120, CHAO); c.lineTo(x2 + 120 * 1.55, CHAO + 800); c.lineTo(x2, CHAO + 800); c.closePath(); c.fill(); c.restore();
+      line(c, [[x, CHAO], [x2, CHAO + 800]], 'rgba(0,0,0,0.28)', 3);
+    }
+    for (let k = 0; k < 6; k++) { const y = CHAO + 30 + k * k * 22; line(c, [[-2200, y], [3200, y]], 'rgba(0,0,0,0.08)', 2); }
+    // poças de luz no chão
+    c.save(); c.globalCompositeOperation = 'screen';
+    for (let i = 0; i < 6; i++) { const x = -1700 + i * 760; c.save(); c.translate(x, CHAO + 150); c.scale(1, 0.22); glow(c, 0, 0, 520, mix('#ffcf88', '#a02030', perigo), 0.33 * (1 - perigo * 0.5)); c.restore(); }
+    c.restore();
+    // rodapé escuro (contato parede/chão)
+    vgrad(c, -2200, CHAO - 30, 5400, 70, [[0, 'rgba(0,0,0,0)'], [0.5, 'rgba(0,0,0,0.45)'], [1, 'rgba(0,0,0,0)']]);
     extra?.(c);
   });
-  if (luzes) { const c = st.c; c.save(); c.globalCompositeOperation = 'screen'; for (let i = 0; i < 3; i++) { const g = c.createRadialGradient(W * (0.2 + i * 0.3), 0, 10, W * (0.2 + i * 0.3), 0, 900); g.addColorStop(0, `rgba(255,220,160,${0.22 * (1 - perigo)})`); g.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = g; c.fillRect(0, 0, W, H); } c.restore(); }
+  if (luzes) { const c = st.c; c.save(); c.globalCompositeOperation = 'screen'; for (let i = 0; i < 3; i++) { const g = c.createRadialGradient(W * (0.2 + i * 0.3), 0, 10, W * (0.2 + i * 0.3), 0, 900); g.addColorStop(0, `rgba(255,220,160,${0.16 * (1 - perigo)})`); g.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = g; c.fillRect(0, 0, W, H); } c.restore(); }
 }
 
 // saco de pancada pendurado (ang em radianos, pivô no teto)
