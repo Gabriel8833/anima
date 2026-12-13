@@ -284,10 +284,13 @@ export function teclado(c, x, y, s = 1) { c.save(); c.translate(x, y); c.scale(s
 
 // ---------- imagem de câmera de segurança ----------
 // desenha fn(c) dentro do retângulo como câmera P&B esverdeada, com linhas de varredura, ruído e cantoneiras
+const _cctvPool = [];
+function cctvOff(c) { const W0 = c.canvas.width, H0 = c.canvas.height; let o = _cctvPool.find(p => p.width === W0 && p.height === H0); if (!o) { o = document.createElement('canvas'); o.width = W0; o.height = H0; _cctvPool.push(o); } return o; }
 export function cctv(c, x, y, w, h, t, fn, { ruido = 0.15, cor = '#9ac8a8', rec = true, glitch = 0 } = {}) {
   c.save(); c.beginPath(); c.rect(x, y, w, h); c.clip();
   c.fillStyle = '#0a0c0c'; c.fillRect(x, y, w, h);
-  c.save(); c.filter = `grayscale(1) contrast(1.25) brightness(0.85)`; fn(c); c.restore();
+  { const o = cctvOff(c), x2 = o.getContext('2d'); x2.setTransform(1, 0, 0, 1, 0, 0); x2.clearRect(0, 0, o.width, o.height); x2.setTransform(c.getTransform()); fn(x2);
+    c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.filter = `grayscale(1) contrast(1.25) brightness(0.85)`; c.drawImage(o, 0, 0); c.restore(); }
   c.globalCompositeOperation = 'multiply'; c.fillStyle = cor; c.fillRect(x, y, w, h); c.globalCompositeOperation = 'source-over';
   for (let k = 0; k < h; k += 6) { c.fillStyle = 'rgba(0,0,0,0.18)'; c.fillRect(x, y + k, w, 2); }
   const R = rng(Math.floor(t * 24)); c.fillStyle = `rgba(255,255,255,${ruido})`; for (let i = 0; i < w * h / 900; i++) c.fillRect(x + R() * w, y + R() * h, 2, 2);
