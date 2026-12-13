@@ -4,7 +4,7 @@ import { clamp, lerp, TAU, rng, mix, easeOut, easeBack, easeInOut } from '../mot
 import { OUT, shape, circle, ellipse, rrect, poly, line, limb, glow, vgrad, sparkle } from '../motor/desenho.js';
 import { camadaDesf } from './calcada.js';
 
-export const W = 1080, H = 1920, CHAO = 1700;
+export const W = globalThis.location?.search.includes('hz=1') ? 1920 : 1080, H = globalThis.location?.search.includes('hz=1') ? 1080 : 1920, CHAO = 1700;
 const NOITE = '#0a0e1a';
 
 // ---------- utilidades ----------

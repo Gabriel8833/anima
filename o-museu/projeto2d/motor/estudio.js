@@ -1,7 +1,7 @@
 // Motor 2D — estúdio: tela 1080×1920, câmera, transições, títulos, legendas e o laço de quadros.
 import { clamp, sstep, lerp, easeOut, rng } from './base.js';
 
-export const W = 1080, H = 1920;
+export const W = globalThis.location?.search.includes('hz=1') ? 1920 : 1080, H = globalThis.location?.search.includes('hz=1') ? 1080 : 1920;
 
 export function createStudio({ scale = 1 } = {}) {
   const cv = document.createElement('canvas'); cv.width = W * scale; cv.height = H * scale; document.body.appendChild(cv);

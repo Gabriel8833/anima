@@ -17,7 +17,7 @@ const srv = http.createServer((q, s) => {
   const page = await browser.newPage({ viewport: { width: 540, height: 960 } });
   page.on('console', m => { if (!/GPU stall|GL Driver/.test(m.text())) console.log('[página]', m.text()); });
   page.on('pageerror', e => { console.error('[erro]', e.message, e.stack); process.exit(1); });
-  await page.goto(`http://localhost:${srv.address().port}/index.html?ep=${EP}&scale=${SCALE}&legendas=${LEG}`);
+  await page.goto(`http://localhost:${srv.address().port}/index.html?ep=${EP}&scale=${SCALE}&legendas=${LEG}&hz=${arg('hz', '0')}`);
   await page.waitForFunction('window.ready === true', null, { timeout: 900000 });
   const dur = await page.evaluate('window.duracao');
   const START = +arg('start', 0), END = +arg('end', dur);
