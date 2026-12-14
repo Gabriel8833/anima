@@ -1,0 +1,98 @@
+{
+ "titulo": "Por que corremos quando apagamos a luz?",
+ "duracao": 60.0,
+ "final": 60.0,
+ "narracao": [
+  {
+   "id": "n1",
+   "cena": 1,
+   "inicio": 0.4,
+   "fim": 5.64,
+   "texto": "Você já percebeu que, quando apaga a luz, suas pernas automaticamente viram as de um atleta olímpico?"
+  },
+  {
+   "id": "n2",
+   "cena": 1,
+   "inicio": 5.94,
+   "fim": 11.97,
+   "texto": "Você está andando tranquilamente pela casa... apaga a luz e, do nada, começa uma competição de 100 metros rasos."
+  },
+  {
+   "id": "n3",
+   "cena": 2,
+   "inicio": 12.27,
+   "fim": 15.5,
+   "texto": "E o pior: você nem sabe do que está fugindo!"
+  },
+  {
+   "id": "n4",
+   "cena": 2,
+   "inicio": 15.8,
+   "fim": 21.07,
+   "texto": "Seu cérebro simplesmente pensa: \"Está escuro, não consigo enxergar direito... TEM ALGUMA COISA ATRÁS DE MIM!\""
+  },
+  {
+   "id": "n5",
+   "cena": 3,
+   "inicio": 21.37,
+   "fim": 22.98,
+   "texto": "Mas por que fazemos isso?"
+  },
+  {
+   "id": "n6",
+   "cena": 3,
+   "inicio": 23.23,
+   "fim": 25.7,
+   "texto": "A explicação está no nosso instinto de sobrevivência."
+  },
+  {
+   "id": "n7",
+   "cena": 4,
+   "inicio": 26.0,
+   "fim": 30.85,
+   "texto": "Durante milhares de anos, nossos antepassados precisavam ficar atentos a predadores e perigos escondidos no escuro."
+  },
+  {
+   "id": "n8",
+   "cena": 4,
+   "inicio": 31.1,
+   "fim": 37.09,
+   "texto": "Quando não conseguimos enxergar bem, nosso cérebro pode interpretar aquela situação como uma ameaça e ativar o estado de alerta."
+  },
+  {
+   "id": "n9",
+   "cena": 5,
+   "inicio": 37.39,
+   "fim": 41.86,
+   "texto": "É por isso que aquele corredor de cinco metros parece virar um filme de terror."
+  },
+  {
+   "id": "n10",
+   "cena": 5,
+   "inicio": 42.11,
+   "fim": 45.19,
+   "texto": "E não importa se você tem 8 ou 80 anos..."
+  },
+  {
+   "id": "n11",
+   "cena": 5,
+   "inicio": 45.44,
+   "fim": 48.57,
+   "texto": "Naquele momento, você não é um adulto indo beber água."
+  },
+  {
+   "id": "n12",
+   "cena": 6,
+   "inicio": 48.82,
+   "fim": 52.15,
+   "texto": "Você é uma presa fugindo de um demônio que nem existe!"
+  },
+  {
+   "id": "n13",
+   "cena": 6,
+   "inicio": 52.45,
+   "fim": 57.4,
+   "texto": "E me diz: você também corre ou é corajoso o suficiente para andar normalmente no escuro?"
+  }
+ ]
+}
