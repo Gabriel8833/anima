@@ -1,0 +1,77 @@
+{
+ "titulo": "No próximo Natal",
+ "duracao": 56.0,
+ "final": 56.0,
+ "narracao": [
+  {
+   "id": "n1",
+   "cena": 1,
+   "inicio": 0.6,
+   "fim": 5.99,
+   "texto": "O Natal está chegando... e, enquanto algumas pessoas estão montando suas árvores e comprando presentes,"
+  },
+  {
+   "id": "n2",
+   "cena": 2,
+   "inicio": 6.34,
+   "fim": 10.5,
+   "texto": "outras estarão trabalhando, esperando o expediente acabar para finalmente chegar em casa."
+  },
+  {
+   "id": "n3",
+   "cena": 3,
+   "inicio": 11.25,
+   "fim": 14.77,
+   "texto": "Para algumas, será o primeiro Natal sem alguém que amavam."
+  },
+  {
+   "id": "n4",
+   "cena": 3,
+   "inicio": 15.27,
+   "fim": 21.98,
+   "texto": "Uma cadeira vazia na mesa, uma lembrança que dói e uma saudade que nem o Ano Novo consegue levar embora."
+  },
+  {
+   "id": "n5",
+   "cena": 4,
+   "inicio": 22.73,
+   "fim": 24.77,
+   "texto": "Mas, para outras, será diferente."
+  },
+  {
+   "id": "n6",
+   "cena": 4,
+   "inicio": 25.17,
+   "fim": 33.0,
+   "texto": "Uma nova pessoa chegou à família, um bebê nasceu, alguém encontrou um novo amor... e agora existe mais um motivo para comemorar."
+  },
+  {
+   "id": "n7",
+   "cena": 5,
+   "inicio": 33.7,
+   "fim": 38.5,
+   "texto": "O ano está acabando, mas nem todo mundo está terminando ele da mesma maneira."
+  },
+  {
+   "id": "n8",
+   "cena": 5,
+   "inicio": 38.95,
+   "fim": 45.47,
+   "texto": "Alguns estão felizes, outros estão tentando ser fortes, e alguns só queriam voltar no tempo por mais cinco minutos."
+  },
+  {
+   "id": "n9",
+   "cena": 6,
+   "inicio": 46.27,
+   "fim": 49.91,
+   "texto": "Então, se você ainda tem quem ama por perto, aproveite."
+  },
+  {
+   "id": "n10",
+   "cena": 6,
+   "inicio": 50.61,
+   "fim": 53.61,
+   "texto": "Porque, no próximo Natal, tudo pode ser diferente."
+  }
+ ]
+}
