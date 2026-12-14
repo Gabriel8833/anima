@@ -1,0 +1,95 @@
+{
+ "titulo": "O cachorro",
+ "duracao": 60.0,
+ "final": 60.0,
+ "narracao": [
+  {
+   "id": "d1",
+   "quem": "Diego",
+   "cena": 0,
+   "inicio": 2.75,
+   "fim": 4.35,
+   "texto": "Ah, puta que pariu..."
+  },
+  {
+   "id": "d2",
+   "quem": "Diego",
+   "cena": 0,
+   "inicio": 6.05,
+   "fim": 9.55,
+   "texto": "Não é possível que um cachorro cagou exatamente onde eu vou passar."
+  },
+  {
+   "id": "d3",
+   "quem": "Homem",
+   "cena": 0,
+   "inicio": 11.2,
+   "fim": 11.95,
+   "texto": "É sua?"
+  },
+  {
+   "id": "d4",
+   "quem": "Diego",
+   "cena": 0,
+   "inicio": 13.0,
+   "fim": 16.05,
+   "texto": "Não, irmão. Eu trouxe de casa pra decorar a rua."
+  },
+  {
+   "id": "d5",
+   "quem": "Homem",
+   "cena": 0,
+   "inicio": 17.35,
+   "fim": 18.15,
+   "texto": "Ah, tá."
+  },
+  {
+   "id": "d6",
+   "quem": "Diego",
+   "cena": 0,
+   "inicio": 23.95,
+   "fim": 26.2,
+   "texto": "Tá olhando o quê, desgraça? Foi você?"
+  },
+  {
+   "id": "d7",
+   "quem": "Diego",
+   "cena": 0,
+   "inicio": 27.6,
+   "fim": 30.4,
+   "texto": "NÃO GRITA COMIGO, NÃO! EU QUE TÔ NO PREJUÍZO!"
+  },
+  {
+   "id": "d8",
+   "quem": "Mulher",
+   "cena": 0,
+   "inicio": 33.4,
+   "fim": 36.25,
+   "texto": "Nossa, que falta de educação! É só um animal."
+  },
+  {
+   "id": "d9",
+   "quem": "Diego",
+   "cena": 0,
+   "inicio": 37.05,
+   "fim": 39.4,
+   "texto": "ENTÃO LEVA ELE PRA SUA CASA, CARALHO!"
+  },
+  {
+   "id": "d10",
+   "quem": "Diego",
+   "cena": 0,
+   "inicio": 44.6,
+   "fim": 46.85,
+   "texto": "Pronto. Acabou. Vou pra casa."
+  },
+  {
+   "id": "d11",
+   "quem": "Diego",
+   "cena": 0,
+   "inicio": 53.5,
+   "fim": 56.0,
+   "texto": "Você tá fazendo isso de propósito, né?"
+  }
+ ]
+}
