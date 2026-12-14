@@ -269,7 +269,7 @@ shot(pal(9, 5) + 0.1, (st, t, u, a, b) => {   // ...quem ama por perto: o casal 
 shot(E(9) + 0.25, (st, t, u, a, b) => {   // ela na sacada, olhando o céu: sorriso discreto, olhos marejados
   st.camada(0.1, c => ceuNoite(c, -1500, -1400, 5000, 3600, t, { lua: null }));
   let f = 0; camadaDesf(st, 0.35, 2, c => { f = ceuFogos(c, t, { dx: -100, dy: -100, esc: 1.5 }); skyline(c, -1400, 2400, 1500, t, { seed: 21, alt: 600 }); });
-  cam(st, 540, lerp(1520, 1490, u), lerp(1.75, 1.9, u));
+  cam(st, 540, lerp(1720, 1690, u), lerp(1.75, 1.9, u));
   st.mundo(c => { base(VIU, 560, 2250, t, 0.7, 2.0); VIU.headY = -8 + Math.sin(t * 0.9) * 3; VIU.olhar = [0.15, -1]; VIU.palp = 0.12; VIU.mareja = 0.95; VIU.boca = u > 0.25 ? 'sorriso' : 'reta'; VIU.ik(-1, -60, -150, true); VIU.ik(1, 60, -150, true); VIU.frente = [true, true]; VIU.draw(c, t); lagrima(c, VIU, t, sstep(0.3, 0.6, u), 1);
     sacada(c, -400, 1500, 1980, t); });
   luzFogos(st, f, '#ffc8a0');
