@@ -1,0 +1,127 @@
+{
+ "titulo": "Respiração na corrida",
+ "duracao": 68.9,
+ "final": 68.9,
+ "narracao": [
+  {
+   "id": "n1",
+   "quem": "Narrador",
+   "cena": 1,
+   "inicio": 0.5,
+   "fim": 5.94,
+   "texto": "Você começa a correr e, em poucos minutos, parece que seus pulmões estão pedindo demissão?"
+  },
+  {
+   "id": "n2",
+   "quem": "Narrador",
+   "cena": 1,
+   "inicio": 6.49,
+   "fim": 9.22,
+   "texto": "Calma! Talvez você esteja cometendo alguns erros."
+  },
+  {
+   "id": "n3",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 9.72,
+   "fim": 13.14,
+   "texto": "Primeiro: não tente correr rápido demais logo no começo."
+  },
+  {
+   "id": "n4",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 13.49,
+   "fim": 18.81,
+   "texto": "Quando você ultrapassa seu condicionamento, seu corpo precisa de mais oxigênio e sua respiração acelera."
+  },
+  {
+   "id": "n5",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 19.31,
+   "fim": 22.07,
+   "texto": "Segundo: não precisa respirar exclusivamente pelo nariz!"
+  },
+  {
+   "id": "n6",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 22.42,
+   "fim": 26.74,
+   "texto": "Durante uma corrida mais intensa, respirar pela boca também é completamente normal."
+  },
+  {
+   "id": "n7",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 27.24,
+   "fim": 32.99,
+   "texto": "Terceiro: tente manter um ritmo confortável e encontrar um padrão de respiração que acompanhe seus passos."
+  },
+  {
+   "id": "n8",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 33.34,
+   "fim": 36.99,
+   "texto": "Por exemplo, inspirar por dois passos e expirar por dois."
+  },
+  {
+   "id": "n9",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 37.34,
+   "fim": 39.54,
+   "texto": "Mas não precisa forçar essa contagem."
+  },
+  {
+   "id": "a1",
+   "quem": "Amigo",
+   "cena": 5,
+   "inicio": 40.09,
+   "fim": 42.41,
+   "texto": "E aí, como tá o treino?"
+  },
+  {
+   "id": "c1",
+   "quem": "Corredor",
+   "cena": 5,
+   "inicio": 42.71,
+   "fim": 45.1,
+   "texto": "Tá... ah... tá..."
+  },
+  {
+   "id": "n10",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 45.55,
+   "fim": 54.09,
+   "texto": "E aqui vai uma dica importante: se você não consegue falar uma frase curta enquanto corre, provavelmente está correndo rápido demais para aquele momento."
+  },
+  {
+   "id": "n11",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 54.49,
+   "fim": 58.81,
+   "texto": "Diminua o ritmo, recupere o fôlego e aumente a intensidade aos poucos."
+  },
+  {
+   "id": "c2",
+   "quem": "Corredor",
+   "cena": 5,
+   "inicio": 59.16,
+   "fim": 60.89,
+   "texto": "Agora sim. Tá tranquilo!"
+  },
+  {
+   "id": "n12",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 61.44,
+   "fim": 66.66,
+   "texto": "Porque correr bem não é simplesmente correr rápido... é saber controlar o próprio ritmo!"
+  }
+ ]
+}
