@@ -1,0 +1,644 @@
+{
+ "titulo": "O Museu que Apagou um Funcionário da História — Parte 2",
+ "duracao": 356.8,
+ "final": 356.8,
+ "narracao": [
+  {
+   "id": "n1",
+   "cena": 1,
+   "inicio": 2.6,
+   "fim": 5.22,
+   "texto": "Você decidiu não entrar na Sala 17."
+  },
+  {
+   "id": "n2",
+   "cena": 1,
+   "inicio": 5.64,
+   "fim": 12.79,
+   "texto": "Em vez disso, arrastou uma mesa pesada contra a porta da sala de segurança e correu até o arquivo subterrâneo."
+  },
+  {
+   "id": "n3",
+   "cena": 1,
+   "inicio": 13.21,
+   "fim": 17.99,
+   "texto": "Se aquele museu escondia alguma coisa, provavelmente a resposta estava nos documentos antigos."
+  },
+  {
+   "id": "n4",
+   "cena": 2,
+   "inicio": 18.74,
+   "fim": 22.04,
+   "texto": "O lugar era completamente diferente do restante do prédio."
+  },
+  {
+   "id": "n5",
+   "cena": 2,
+   "inicio": 22.46,
+   "fim": 25.88,
+   "texto": "Corredores estreitos, lâmpadas piscando e estantes cobertas de poeira."
+  },
+  {
+   "id": "n6",
+   "cena": 2,
+   "inicio": 26.3,
+   "fim": 29.72,
+   "texto": "Havia centenas de pastas, fotografias e registros de funcionários."
+  },
+  {
+   "id": "n7",
+   "cena": 2,
+   "inicio": 30.14,
+   "fim": 34.8,
+   "texto": "Você começou a procurar pelo homem que havia desaparecido há 42 anos."
+  },
+  {
+   "id": "n8",
+   "cena": 2,
+   "inicio": 35.22,
+   "fim": 38.18,
+   "texto": "Mas encontrou algo que fez seu sangue gelar."
+  },
+  {
+   "id": "n9",
+   "cena": 2,
+   "inicio": 38.78,
+   "fim": 41.06,
+   "texto": "Uma pasta com seu próprio nome."
+  },
+  {
+   "id": "n10",
+   "cena": 2,
+   "inicio": 41.48,
+   "fim": 42.75,
+   "texto": "Você abriu lentamente."
+  },
+  {
+   "id": "n11",
+   "cena": 2,
+   "inicio": 43.17,
+   "fim": 49.52,
+   "texto": "Dentro havia uma fotografia antiga de um funcionário usando exatamente o mesmo uniforme que você vestia naquela noite."
+  },
+  {
+   "id": "n12",
+   "cena": 2,
+   "inicio": 50.12,
+   "fim": 52.41,
+   "texto": "O rosto era idêntico ao seu."
+  },
+  {
+   "id": "n13",
+   "cena": 2,
+   "inicio": 52.83,
+   "fim": 57.39,
+   "texto": "Na parte inferior da fotografia estava escrito: 1984."
+  },
+  {
+   "id": "n14",
+   "cena": 2,
+   "inicio": 57.81,
+   "fim": 59.42,
+   "texto": "Você virou a página."
+  },
+  {
+   "id": "n15",
+   "cena": 2,
+   "inicio": 59.84,
+   "fim": 64.84,
+   "texto": "Era um relatório sobre um funcionário que havia desaparecido durante o turno da madrugada."
+  },
+  {
+   "id": "n16",
+   "cena": 2,
+   "inicio": 65.26,
+   "fim": 71.73,
+   "texto": "Antes de sumir, ele apresentava um comportamento estranho e afirmava ouvir alguém chamando seu nome dentro das exposições."
+  },
+  {
+   "id": "n17",
+   "cena": 2,
+   "inicio": 72.15,
+   "fim": 75.57,
+   "texto": "No final do documento, alguém havia escrito à mão:"
+  },
+  {
+   "id": "n18",
+   "cena": 2,
+   "inicio": 75.99,
+   "fim": 78.95,
+   "texto": "\"Ele sempre volta quando alguém ocupa seu lugar.\""
+  },
+  {
+   "id": "n19",
+   "cena": 3,
+   "inicio": 79.85,
+   "fim": 82.47,
+   "texto": "Três batidas ecoaram na porta do arquivo."
+  },
+  {
+   "id": "n20",
+   "cena": 3,
+   "inicio": 83.07,
+   "fim": 87.05,
+   "texto": "Você apagou a lanterna e se escondeu atrás de uma estante."
+  },
+  {
+   "id": "n21",
+   "cena": 3,
+   "inicio": 87.65,
+   "fim": 89.94,
+   "texto": "Uma sombra atravessou o corredor lentamente."
+  },
+  {
+   "id": "n22",
+   "cena": 3,
+   "inicio": 90.36,
+   "fim": 92.64,
+   "texto": "Não parecia estar procurando alguma coisa."
+  },
+  {
+   "id": "n23",
+   "cena": 3,
+   "inicio": 93.06,
+   "fim": 95.34,
+   "texto": "Parecia saber exatamente onde você estava."
+  },
+  {
+   "id": "n24",
+   "cena": 3,
+   "inicio": 96.14,
+   "fim": 98.89,
+   "texto": "Depois de alguns segundos, os passos desapareceram."
+  },
+  {
+   "id": "n25",
+   "cena": 4,
+   "inicio": 99.64,
+   "fim": 103.62,
+   "texto": "Você voltou aos documentos e encontrou uma pasta marcada como CONFIDENCIAL."
+  },
+  {
+   "id": "n26",
+   "cena": 4,
+   "inicio": 104.04,
+   "fim": 108.01,
+   "texto": "Dentro havia relatórios de vários funcionários desaparecidos ao longo das décadas."
+  },
+  {
+   "id": "n27",
+   "cena": 4,
+   "inicio": 108.43,
+   "fim": 110.72,
+   "texto": "Todos tinham trabalhado durante a madrugada."
+  },
+  {
+   "id": "n28",
+   "cena": 4,
+   "inicio": 111.14,
+   "fim": 114.44,
+   "texto": "E todos haviam relatado acontecimentos envolvendo a Sala 17."
+  },
+  {
+   "id": "n29",
+   "cena": 4,
+   "inicio": 114.86,
+   "fim": 117.82,
+   "texto": "Mas a última página revelava algo ainda pior."
+  },
+  {
+   "id": "n30",
+   "cena": 4,
+   "inicio": 118.24,
+   "fim": 121.54,
+   "texto": "Aquela sala não existia na planta original do museu."
+  },
+  {
+   "id": "n31",
+   "cena": 4,
+   "inicio": 121.96,
+   "fim": 126.28,
+   "texto": "Ela havia sido construída depois de um acidente envolvendo uma antiga exposição."
+  },
+  {
+   "id": "n32",
+   "cena": 4,
+   "inicio": 126.7,
+   "fim": 130.34,
+   "texto": "E os objetos guardados lá dentro não eram peças históricas."
+  },
+  {
+   "id": "n33",
+   "cena": 4,
+   "inicio": 130.76,
+   "fim": 133.04,
+   "texto": "Eram pertences pessoais dos funcionários desaparecidos."
+  },
+  {
+   "id": "n34",
+   "cena": 4,
+   "inicio": 133.46,
+   "fim": 136.45,
+   "texto": "Relógios, crachás, fotografias, roupas e até carteiras."
+  },
+  {
+   "id": "n35",
+   "cena": 4,
+   "inicio": 136.87,
+   "fim": 141.18,
+   "texto": "Como se o museu estivesse colecionando as pessoas junto com suas exposições."
+  },
+  {
+   "id": "n36",
+   "cena": 5,
+   "inicio": 141.93,
+   "fim": 145.69,
+   "texto": "De repente, o rádio preso ao seu uniforme ligou sozinho."
+  },
+  {
+   "id": "n37",
+   "cena": 5,
+   "inicio": 146.11,
+   "fim": 149.42,
+   "texto": "A voz do supervisor surgiu entre ruídos e interferências."
+  },
+  {
+   "id": "n38",
+   "cena": 5,
+   "inicio": 149.84,
+   "fim": 152.8,
+   "texto": "Ele perguntou se você havia encontrado sua pasta."
+  },
+  {
+   "id": "n39",
+   "cena": 5,
+   "inicio": 153.22,
+   "fim": 154.82,
+   "texto": "Você ficou em silêncio."
+  },
+  {
+   "id": "n40",
+   "cena": 5,
+   "inicio": 155.42,
+   "fim": 157.03,
+   "texto": "Então a voz continuou:"
+  },
+  {
+   "id": "n41",
+   "cena": 5,
+   "inicio": 157.45,
+   "fim": 160.75,
+   "texto": "\"Agora você já sabe que não é o primeiro.\""
+  },
+  {
+   "id": "n42",
+   "cena": 5,
+   "inicio": 161.35,
+   "fim": 162.62,
+   "texto": "O rádio desligou."
+  },
+  {
+   "id": "n43",
+   "cena": 5,
+   "inicio": 163.22,
+   "fim": 169.91,
+   "texto": "Você olhou para o monitor de segurança do arquivo e percebeu que havia alguém parado atrás da sua cadeira."
+  },
+  {
+   "id": "n44",
+   "cena": 5,
+   "inicio": 170.33,
+   "fim": 171.26,
+   "texto": "Virou imediatamente."
+  },
+  {
+   "id": "n45",
+   "cena": 5,
+   "inicio": 171.86,
+   "fim": 173.12,
+   "texto": "Não havia ninguém."
+  },
+  {
+   "id": "n46",
+   "cena": 5,
+   "inicio": 173.54,
+   "fim": 178.1,
+   "texto": "Mas, quando voltou a olhar para a tela, a figura continuava lá."
+  },
+  {
+   "id": "n47",
+   "cena": 5,
+   "inicio": 178.52,
+   "fim": 183.97,
+   "texto": "Dessa vez, ela levantou lentamente o braço e apontou para uma gaveta embaixo da mesa."
+  },
+  {
+   "id": "n48",
+   "cena": 5,
+   "inicio": 184.39,
+   "fim": 186.0,
+   "texto": "Você abriu a gaveta."
+  },
+  {
+   "id": "n49",
+   "cena": 5,
+   "inicio": 186.42,
+   "fim": 189.04,
+   "texto": "Dentro havia uma fita de vídeo antiga."
+  },
+  {
+   "id": "n50",
+   "cena": 5,
+   "inicio": 189.46,
+   "fim": 191.07,
+   "texto": "Na etiqueta estava escrito:"
+  },
+  {
+   "id": "n51",
+   "cena": 5,
+   "inicio": 191.49,
+   "fim": 193.77,
+   "texto": "\"Último turno — 1984.\""
+  },
+  {
+   "id": "n52",
+   "cena": 6,
+   "inicio": 194.52,
+   "fim": 198.5,
+   "texto": "Você encontrou um aparelho antigo de reprodução e colocou a fita."
+  },
+  {
+   "id": "n53",
+   "cena": 6,
+   "inicio": 198.92,
+   "fim": 202.68,
+   "texto": "A gravação mostrava a mesma sala de segurança, décadas atrás."
+  },
+  {
+   "id": "n54",
+   "cena": 6,
+   "inicio": 203.1,
+   "fim": 206.74,
+   "texto": "Um funcionário estava sentado exatamente onde você estava naquele momento."
+  },
+  {
+   "id": "n55",
+   "cena": 6,
+   "inicio": 207.16,
+   "fim": 210.24,
+   "texto": "Ele parecia assustado, olhando constantemente para a porta."
+  },
+  {
+   "id": "n56",
+   "cena": 6,
+   "inicio": 210.66,
+   "fim": 213.41,
+   "texto": "De repente, a câmera registrou algo impossível."
+  },
+  {
+   "id": "n57",
+   "cena": 6,
+   "inicio": 213.83,
+   "fim": 217.81,
+   "texto": "A porta da Sala 17 apareceu aberta no fundo do corredor."
+  },
+  {
+   "id": "n58",
+   "cena": 6,
+   "inicio": 218.23,
+   "fim": 221.65,
+   "texto": "O funcionário levantou, caminhou lentamente até ela e desapareceu."
+  },
+  {
+   "id": "n59",
+   "cena": 6,
+   "inicio": 222.07,
+   "fim": 226.62,
+   "texto": "Mas, antes de a gravação terminar, ele olhou diretamente para a câmera."
+  },
+  {
+   "id": "n60",
+   "cena": 6,
+   "inicio": 227.04,
+   "fim": 229.33,
+   "texto": "E apontou para quem estava assistindo."
+  },
+  {
+   "id": "n61",
+   "cena": 6,
+   "inicio": 229.93,
+   "fim": 231.53,
+   "texto": "Você pausou a fita."
+  },
+  {
+   "id": "n62",
+   "cena": 6,
+   "inicio": 231.95,
+   "fim": 235.93,
+   "texto": "A data no canto da tela era de 42 anos atrás."
+  },
+  {
+   "id": "n63",
+   "cena": 6,
+   "inicio": 236.35,
+   "fim": 241.01,
+   "texto": "Mas o relógio da gravação mostrava exatamente o mesmo horário que o seu."
+  },
+  {
+   "id": "n64",
+   "cena": 6,
+   "inicio": 241.43,
+   "fim": 244.05,
+   "texto": "Você voltou a olhar para a tela."
+  },
+  {
+   "id": "n65",
+   "cena": 6,
+   "inicio": 244.47,
+   "fim": 247.1,
+   "texto": "O funcionário estava novamente sentado na cadeira."
+  },
+  {
+   "id": "n66",
+   "cena": 6,
+   "inicio": 247.7,
+   "fim": 250.66,
+   "texto": "Só que agora ele tinha o seu rosto."
+  },
+  {
+   "id": "n67",
+   "cena": 7,
+   "inicio": 251.41,
+   "fim": 256.74,
+   "texto": "Você arrancou a fita do aparelho e correu de volta para a sala de segurança."
+  },
+  {
+   "id": "n68",
+   "cena": 7,
+   "inicio": 257.16,
+   "fim": 259.78,
+   "texto": "A porta ainda estava bloqueada pela mesa."
+  },
+  {
+   "id": "n69",
+   "cena": 7,
+   "inicio": 260.2,
+   "fim": 261.81,
+   "texto": "O corredor parecia vazio."
+  },
+  {
+   "id": "n70",
+   "cena": 7,
+   "inicio": 262.23,
+   "fim": 266.21,
+   "texto": "Você respirou fundo e tentou organizar tudo o que havia descoberto."
+  },
+  {
+   "id": "n71",
+   "cena": 7,
+   "inicio": 266.63,
+   "fim": 270.95,
+   "texto": "Foi então que percebeu uma última folha escondida dentro da sua pasta."
+  },
+  {
+   "id": "n72",
+   "cena": 7,
+   "inicio": 271.37,
+   "fim": 274.33,
+   "texto": "Era uma cópia do seu contrato de trabalho."
+  },
+  {
+   "id": "n73",
+   "cena": 7,
+   "inicio": 274.75,
+   "fim": 278.05,
+   "texto": "Mas havia uma cláusula que você nunca tinha visto:"
+  },
+  {
+   "id": "n74",
+   "cena": 7,
+   "inicio": 278.47,
+   "fim": 285.62,
+   "texto": "\"Após o primeiro contato com a Sala 17, o funcionário deverá permanecer no museu até que seu substituto seja localizado.\""
+  },
+  {
+   "id": "n75",
+   "cena": 7,
+   "inicio": 286.22,
+   "fim": 288.84,
+   "texto": "Abaixo do documento havia uma fotografia recente."
+  },
+  {
+   "id": "n76",
+   "cena": 7,
+   "inicio": 289.26,
+   "fim": 293.58,
+   "texto": "Era a imagem de uma pessoa entrando no museu naquela mesma noite."
+  },
+  {
+   "id": "n77",
+   "cena": 7,
+   "inicio": 294.0,
+   "fim": 295.27,
+   "texto": "Um novo segurança."
+  },
+  {
+   "id": "n78",
+   "cena": 8,
+   "inicio": 296.02,
+   "fim": 298.64,
+   "texto": "Você correu até o monitor da recepção."
+  },
+  {
+   "id": "n79",
+   "cena": 8,
+   "inicio": 299.06,
+   "fim": 302.82,
+   "texto": "O homem estava parado diante do balcão, segurando uma mochila."
+  },
+  {
+   "id": "n80",
+   "cena": 8,
+   "inicio": 303.24,
+   "fim": 306.88,
+   "texto": "Ele levantou a cabeça e olhou diretamente para a câmera."
+  },
+  {
+   "id": "n81",
+   "cena": 8,
+   "inicio": 307.48,
+   "fim": 309.42,
+   "texto": "Era exatamente igual a você."
+  },
+  {
+   "id": "n82",
+   "cena": 8,
+   "inicio": 310.02,
+   "fim": 312.31,
+   "texto": "O rádio ligou mais uma vez."
+  },
+  {
+   "id": "n83",
+   "cena": 8,
+   "inicio": 312.73,
+   "fim": 314.0,
+   "texto": "\"Funcionário substituto localizado.\""
+  },
+  {
+   "id": "n84",
+   "cena": 8,
+   "inicio": 314.42,
+   "fim": 318.06,
+   "texto": "E então você ouviu sua própria voz saindo do aparelho:"
+  },
+  {
+   "id": "n85",
+   "cena": 8,
+   "inicio": 318.48,
+   "fim": 320.42,
+   "texto": "\"Agora você pode ir embora.\""
+  },
+  {
+   "id": "n86",
+   "cena": 9,
+   "inicio": 321.17,
+   "fim": 323.12,
+   "texto": "A câmera da recepção apagou."
+  },
+  {
+   "id": "n87",
+   "cena": 9,
+   "inicio": 323.72,
+   "fim": 327.36,
+   "texto": "E a porta da Sala 17 começou a abrir sozinha."
+  },
+  {
+   "id": "n88",
+   "cena": 10,
+   "inicio": 328.26,
+   "fim": 331.22,
+   "texto": "Mas agora você precisa decidir o que fazer."
+  },
+  {
+   "id": "n89",
+   "cena": 10,
+   "inicio": 331.64,
+   "fim": 341.07,
+   "texto": "Opção 1: você aceita ir embora e deixa o novo segurança assumir o turno, mas começa a perceber que ele está repetindo exatamente os mesmos acontecimentos."
+  },
+  {
+   "id": "n90",
+   "cena": 10,
+   "inicio": 341.49,
+   "fim": 350.25,
+   "texto": "Opção 2: você decide destruir a Sala 17 antes que o museu consiga substituir você, mesmo sem saber o que está preso lá dentro."
+  },
+  {
+   "id": "n91",
+   "cena": 10,
+   "inicio": 350.67,
+   "fim": 354.31,
+   "texto": "Comente 1 ou 2 para decidir o destino do segurança."
+  }
+ ]
+}

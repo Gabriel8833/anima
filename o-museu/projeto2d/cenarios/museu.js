@@ -166,11 +166,12 @@ export function pegadas(c, pts, t, k = 1, brilho = 1) {
     c.globalCompositeOperation = 'screen'; ellipse(c, sd * 10 - 4, -6, 6, 12, `rgba(220,240,255,${0.5 * brilho})`, { stroke: null }); c.restore(); }
 }
 // porta antiga da Sala 17 com placa; luz por baixo e sombras de pés passando
-export function portaSala17(c, x, y, s = 1, t = 0, { luz = 0, sombras = 0, macaneta = 0, abre = 0, placa = true } = {}) {
+export function portaSala17(c, x, y, s = 1, t = 0, { luz = 0, sombras = 0, macaneta = 0, abre = 0, placa = true, breu = 0 } = {}) {
   c.save(); c.translate(x, y); c.scale(s, s);
   rrect(c, -230, -860, 460, 860, 10, '#3a2a20', { lw: 6 }); shape(c, cc => { cc.moveTo(-230, -860); cc.quadraticCurveTo(0, -980, 230, -860); cc.closePath(); }, '#3a2a20', { lw: 6 });
   rrect(c, -200, -840, 400, 840, 6, '#100a0a', { stroke: null });
-  if (abre > 0) { c.save(); c.globalCompositeOperation = 'screen'; glow(c, 0, -400, 500, '#e8d8a0', 0.4 * abre); c.restore(); }
+  if (abre > 0 && !breu) { c.save(); c.globalCompositeOperation = 'screen'; glow(c, 0, -400, 500, '#e8d8a0', 0.4 * abre); c.restore(); }
+  if (breu) rrect(c, -200, -840, 400, 840, 6, '#000', { stroke: null });
   c.save(); c.translate(-200, 0); c.scale(1 - abre * 0.85, 1);
   rrect(c, 0, -840, 400, 840, 6, '#5a3a26', { lw: 5 });
   for (const [px, py, w, h] of [[40, -800, 320, 300], [40, -460, 320, 400]]) { rrect(c, px, py, w, h, 6, '#4a2e1e', { lw: 4 }); line(c, [[px + 10, py + 10], [px + w - 10, py + 10]], 'rgba(255,255,255,0.08)', 4); }
@@ -242,8 +243,17 @@ export function fachada(st, t, { extra = null } = {}) {
 }
 // sala de monitoramento: parede com 9 monitores, mesa, porta à direita, relógio
 export const SALA = { mon: [[-60, 360], [340, 360], [740, 360], [-60, 640], [340, 640], [740, 640], [-60, 920], [340, 920], [740, 920]], mw: 360, mh: 250, porta: 1500, relogio: [-480, 420] };
-export function salaSeguranca(st, t, { telas = null, apagadas = 0, escuro = 0, portaAbre = 0, macaneta = 0, hora = [23, 0, 0], extra = null, desf = 1, luzPorta = 0 } = {}) {
-  camadaDesf(st, 0.9, 3.5 * desf, c => {
+export function salaSeguranca(st, t, o = {}) {
+  const { extra = null, desf = 1, escuro = 0 } = o;
+  camadaDesf(st, 0.9, 3.5 * desf, c => salaFundo(c, t, o));
+  st.mundo(c => { salaChao(c, escuro); extra?.(c); });
+}
+export function salaChao(c, escuro = 0) {
+  vgrad(c, -1600, CHAO, 4400, 900, [[0, mix('#3a3e48', '#06080c', escuro)], [1, mix('#22262e', '#020306', escuro)]]);
+  for (let x = -1600; x < 2800; x += 200) line(c, [[x, CHAO], [x + (x - 540) * 0.6, CHAO + 900]], 'rgba(0,0,0,0.12)', 3);
+}
+export function salaFundo(c, t, { telas = null, apagadas = 0, escuro = 0, portaAbre = 0, macaneta = 0, hora = [23, 0, 0], luzPorta = 0 } = {}) {
+  {
     vgrad(c, -1600, -500, 4400, CHAO + 500, [[0, mix('#3a4250', '#06080e', escuro)], [1, mix('#262c38', '#04060a', escuro)]]);
     for (let y = -400; y < CHAO; y += 120) line(c, [[-1600, y], [2800, y]], 'rgba(0,0,0,0.12)', 3);
     rrect(c, -110, 300, 1260, 900, 8, '#14161c', { lw: 6 });
@@ -269,12 +279,7 @@ export function salaSeguranca(st, t, { telas = null, apagadas = 0, escuro = 0, p
     rrect(c, 1800, 520, 360, 300, 6, '#8a6a4a', { lw: 5 }); for (let k = 0; k < 4; k++) rrect(c, 1830 + (k % 2) * 160, 550 + Math.floor(k / 2) * 130, 130, 100, 3, ['#f2f0e6', '#f4e8a0', '#e8f0f8', '#f2f0e6'][k], { lw: 3 });
     // luz fria das telas
     if (apagadas < 1) { c.save(); c.globalCompositeOperation = 'screen'; glow(c, 540, 700, 900, '#7aa8d8', 0.25 * (1 - apagadas)); c.restore(); }
-  });
-  st.mundo(c => {
-    vgrad(c, -1600, CHAO, 4400, 900, [[0, mix('#3a3e48', '#06080c', escuro)], [1, mix('#22262e', '#020306', escuro)]]);
-    for (let x = -1600; x < 2800; x += 200) line(c, [[x, CHAO], [x + (x - 540) * 0.6, CHAO + 900]], 'rgba(0,0,0,0.12)', 3);
-    extra?.(c);
-  });
+  }
 }
 export function mesaSeg(c, x, y, w = 1300, { escuro = 0 } = {}) {
   rrect(c, x - w / 2, y, w, 40, 6, mix('#5a5048', '#0c0c10', escuro * 0.6), { lw: 5 }); shape(c, cc => cc.rect(x - w / 2 + 20, y + 40, w - 40, 800), mix('#3a3430', '#08080a', escuro * 0.6), { lw: 5 });
