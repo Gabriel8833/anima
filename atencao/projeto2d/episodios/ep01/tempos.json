@@ -1,0 +1,135 @@
+{
+ "titulo": "Atenção",
+ "duracao": 74.6,
+ "final": 74.6,
+ "narracao": [
+  {
+   "id": "n1",
+   "quem": "Narrador",
+   "cena": 1,
+   "inicio": 0.6,
+   "fim": 4.9,
+   "texto": "Existem pessoas que querem atenção, mas parecem incapazes de pedir diretamente."
+  },
+  {
+   "id": "n2",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 5.45,
+   "fim": 11.38,
+   "texto": "Tem aquela que manda um \"oi\" e, quando você responde, diz que não era nada."
+  },
+  {
+   "id": "n3",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 11.78,
+   "fim": 14.81,
+   "texto": "Só queria ver se você estava por ali."
+  },
+  {
+   "id": "n4",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 15.36,
+   "fim": 21.12,
+   "texto": "Tem a que começa a mandar vídeos, memes e qualquer coisa que encontra pela internet."
+  },
+  {
+   "id": "n5",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 21.52,
+   "fim": 25.09,
+   "texto": "Na verdade, ela nem está tão interessada no vídeo."
+  },
+  {
+   "id": "n6",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 25.44,
+   "fim": 27.38,
+   "texto": "Só quer conversar com você."
+  },
+  {
+   "id": "n7",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 27.93,
+   "fim": 32.96,
+   "texto": "Tem aquela que fica quietinha, esperando alguém perceber que ela não está bem."
+  },
+  {
+   "id": "n8",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 33.36,
+   "fim": 38.09,
+   "texto": "Mas se perguntarem o que aconteceu, responde: \"Nada, tá tudo bem\"."
+  },
+  {
+   "id": "n9",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 38.64,
+   "fim": 44.21,
+   "texto": "E tem a que começa a fazer drama porque você demorou dez minutos para responder."
+  },
+  {
+   "id": "n10",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 44.56,
+   "fim": 45.41,
+   "texto": "Dez minutos!"
+  },
+  {
+   "id": "n11",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 45.76,
+   "fim": 49.69,
+   "texto": "Nesse tempo, ela já imaginou que foi esquecida pela humanidade."
+  },
+  {
+   "id": "n12",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 50.29,
+   "fim": 52.96,
+   "texto": "Mas por que algumas pessoas fazem isso?"
+  },
+  {
+   "id": "n13",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 53.41,
+   "fim": 58.98,
+   "texto": "Às vezes, elas têm medo de parecer carentes, de incomodar ou de serem rejeitadas."
+  },
+  {
+   "id": "n14",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 59.38,
+   "fim": 63.68,
+   "texto": "Então tentam conseguir atenção por indiretas, em vez de pedir diretamente."
+  },
+  {
+   "id": "n15",
+   "quem": "Narrador",
+   "cena": 7,
+   "inicio": 64.28,
+   "fim": 69.12,
+   "texto": "No fundo, às vezes, um simples \"queria conversar com você\" resolveria tudo."
+  },
+  {
+   "id": "n16",
+   "quem": "Narrador",
+   "cena": 7,
+   "inicio": 69.57,
+   "fim": 72.24,
+   "texto": "Mas nem todo mundo consegue dizer isso."
+  }
+ ]
+}
