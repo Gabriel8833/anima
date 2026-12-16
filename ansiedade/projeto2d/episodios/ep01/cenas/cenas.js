@@ -4,12 +4,12 @@ import { circle, ellipse, rrect, line, glow, shape, poly, vgrad, speedLines, OUT
 import * as A from '../../../cenarios/ansiedade.js';
 import { PISO, RODAPE, CAMA_TOPO, MESA_TOPO, SOFA_TOPO, ESCRIVA_TOPO } from '../../../cenarios/ansiedade.js';
 import { insone, semFome, comilao, inquieto, evita, trava, dedos, batuca } from '../../../personagens/elenco.js';
-import { iluminarElenco, luz } from '../../../motor/cinema.js';
+import { iluminarElenco, luz, tempoPalavra } from '../../../motor/cinema.js';
 
 const T = await (await fetch(new URL('../tempos.json', import.meta.url))).json();
 const L = Object.fromEntries(T.narracao.map(f => [f.id, f]));
 const I = n => L[n].inicio, E = n => L[n].fim;
-function pal(n, i0) { const f = L[n], ws = f.texto.split(' '), p = ws.map(w => w.length + 2), tot = p.reduce((a, b) => a + b, 0); let acc = 0; for (let i = 0; i < i0; i++) acc += p[i]; return lerp(f.inicio, f.fim, acc / tot); }
+function pal(n, i0) { return tempoPalavra(L[n], i0); }
 const W = 1080, H = 1920, DUR = T.duracao;
 const PELE = '#fbf7ef';
 
@@ -182,7 +182,7 @@ const SH = [];
 const shot = (a, fn, luzKey = 'neutra') => SH.push({ a, fn, luzKey });
 
 // ================= CENA 1 — passadas rápidas pelos cômodos do prédio =================
-const ABRE = [0, 0.85, 1.7, 2.55, 3.4, 4.1];
+const ABRE = [0, 0.95, 1.9, 2.85, 3.8, 4.6];
 const ORDEM = [0, 1, 2, 3, 4, 5];
 shot(0, (st, t, u, a, b) => {
   let i = 0; while (i + 1 < ABRE.length && ABRE[i + 1] <= t) i++;
@@ -225,6 +225,11 @@ function baloesPerto(c, t, hx, hy) { PERTO.forEach(([t0, dx, dy, r, k], i) => { 
 function baloes(c, t, hx, hy, ate = 99, esc = 1) {
   BAL.forEach(([t0, x, y, r, k], i) => { if (i >= ate) return; const a = clamp((t - t0) / 0.3); A.pensamento(c, x, y, r * esc, a, (cc, rr) => CONT[k](cc, rr, t), i < 4 ? { hx, hy, t } : { t }); });
 }
+shot(pal('n3', 14) - 0.05, (st, t, u, a, b) => {   // ângulo mais perto pelo lado da janela: as vergonhas
+  poseBeto(t); const [hx, hy] = B.cabeca();
+  cam(st, lerp(640, 600, u), lerp(1060, 1100, u), lerp(1.7, 1.6, u), [0, 0], 0.03);
+  A.sala(st, t, A.QUARTO, { desf: 1.2, extra: c => quartoBeto(c, t, { olhos: 1, extra: cc => { B.exp = 'preocupado'; B.vermelho = 0.4 * sstep(a, a + 0.6, t); baloes(cc, t, hx + 40, hy - 70, 3); } }) });
+}, 'noite');
 shot(pal('n3', 9) - 0.05, (st, t, u, a, b) => {   // as lembranças começam a pipocar
   cam(st, lerp(560, 600, u), lerp(1180, 1120, u), lerp(1.3, 1.22, u));
   A.sala(st, t, A.QUARTO, { desf: 1, extra: c => quartoBeto(c, t, { olhos: 1, extra: cc => { const [hx, hy] = B.cabeca(); B.exp = 'preocupado'; baloes(cc, t, hx + 40, hy - 70, 2); } }) });
@@ -408,7 +413,7 @@ shot(I('n10') - 0.25, (st, t, u, a, b) => {   // quarto escuro: o celular vibra 
   cam(st, lerp(640, 600, u), 1330, lerp(1.4, 1.5, u));
   A.sala(st, t, A.ESCURO, { desf: 1, extra: c => quartoNina(c, t, { capuz: 0, n, vibra: 1 }) });
 }, 'escuro');
-shot(pal('n10', 4) - 0.1, (st, t, u, a, b) => {   // "desaparece": puxa o capuz e afunda na poltrona
+shot(pal('n10', 3), (st, t, u, a, b) => {   // "desaparece": puxa o capuz e afunda na poltrona
   const k = prog(t, a + 0.1, b - 0.1);
   senta(N, NX, t, 4); const [hx, hy] = N.cabeca();
   cam(st, hx + 40, hy + 40 + 40 * k, lerp(2.4, 2.6, u));
@@ -463,7 +468,12 @@ shot(pal('n12', 9) - 0.05, (st, t, u, a, b) => {   // plano aberto lento: parado
 shot(I('n13') - 0.3, (st, t, u, a, b) => {
   const [cx, cy] = A.celCentro(5), k = easeInOut(prog(t, a, pal('n13', 8)));
   cam(st, lerp(cx, 540, k), lerp(cy, 960, k), lerp(2.35, 0.95, k));
-  predioCena(st, t, { icones: prog(t, pal('n13', 18), pal('n13', 22)) });
+  predioCena(st, t);
+}, 'neutra');
+shot(pal('n13', 12) - 0.05, (st, t, u, a, b) => {   // "mas o corpo e a mente...": passeia andar por andar, cada um ganha seu ícone
+  const k = easeInOut(u);
+  cam(st, lerp(420, 660, k), lerp(560, 1360, k), lerp(1.5, 1.35, k), [0, 0], lerp(-0.02, 0.02, k));
+  predioCena(st, t, { icones: prog(t, a + 0.2, b - 1.0) });
 }, 'neutra');
 shot(E('n13') + 0.1, (st, t, u, a, b) => {   // "E você?": cada janela se acende em sequência; o céu clareia
   const q = pal('n14', 2), seq = Math.floor((t - q) / 0.45);

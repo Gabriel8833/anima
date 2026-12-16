@@ -59,16 +59,22 @@ def quebra(s, n=24):
     return [s[:i], s[i + 1:]]
 
 
+def tempo_palavra(f, i):
+    ws = f["texto"].split(); pe = [len(w) + 2 for w in ws]
+    an = [[0, f["inicio"]]] + f.get("ancoras", []) + [[len(ws), f["fim"]]]
+    k = 0
+    while k + 1 < len(an) - 1 and an[k + 1][0] <= i: k += 1
+    (i0, t0), (i1, t1) = an[k], an[k + 1]
+    tot = sum(pe[i0:i1]); acc = sum(pe[i0:min(i, i1)])
+    return t0 + (t1 - t0) * acc / tot if tot else t0
+
+
 itens = []
 for fala in tempos["narracao"]:
-    ps = pedacos(fala["texto"])
-    total = sum(len(p) for p in ps)
-    t = fala["inicio"]
-    dur = fala["fim"] - fala["inicio"]
-    for p in ps:
-        d = dur * len(p) / total
-        itens.append((t, t + d - 0.04, p))
-        t += d
+    ps = pedacos(fala["texto"]); i = 0; n = len(fala["texto"].split())
+    for j, p in enumerate(ps):
+        k = len(p.split()); a = tempo_palavra(fala, i); b = fala["fim"] if i + k >= n else tempo_palavra(fala, i + k)
+        itens.append((a, b - 0.04, p)); i += k
 
 
 def srt_t(s):

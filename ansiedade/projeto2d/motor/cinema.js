@@ -108,14 +108,22 @@ export function posCinema(st, t, { bloom = 0.35, quente = 0.12, frio = 0, contra
 // ---------- legenda no padrão do vídeo de referência ----------
 // 1–2 palavras por vez, escrita como é falada (minúsculas/maiúsculas normais), branca,
 // contorno escuro fino + sombra suave, no meio-baixo da tela (y ≈ 1340). Sem palavras coloridas.
+// instante em que a palavra i de uma fala começa (peso = letras + 2; usa "ancoras" [[i, t], ...] se houver)
+export function tempoPalavra(f, i) {
+  const ws = f.texto.replace(/\.\.\./g, '…').split(/\s+/).filter(Boolean), p = ws.map(w => w.length + 2);
+  const an = [[0, f.inicio], ...(f.ancoras || []), [ws.length, f.fim]];
+  let k = 0; while (k + 1 < an.length - 1 && an[k + 1][0] <= i) k++;
+  const [i0, t0] = an[k], [i1, t1] = an[k + 1];
+  let tot = 0, acc = 0; for (let j = i0; j < i1; j++) { tot += p[j]; if (j < i) acc += p[j]; }
+  return tot ? t0 + (t1 - t0) * acc / tot : t0;
+}
 export function blocosCinema(tempos) {
   const out = [];
   for (const f of tempos.narracao) {
-    const ws = f.texto.replace(/\.\.\./g, '…').split(/\s+/).filter(Boolean), gs = []; let g = [];
-    for (const w of ws) { g.push(w); const s = g.join(' '); if (g.length === 2 || s.length >= 9 || /[.,:;!?…]$/.test(w)) { gs.push(s); g = []; } }
-    if (g.length) gs.push(g.join(' '));
-    const tot = gs.reduce((a, s) => a + s.length + 4, 0); let t = f.inicio;
-    for (const s of gs) { const d = (f.fim - f.inicio) * (s.length + 4) / tot; out.push({ a: t, b: t + d, txt: s }); t += d; }
+    const ws = f.texto.replace(/\.\.\./g, '…').split(/\s+/).filter(Boolean), gs = []; let g = [], i0 = 0;
+    ws.forEach((w, i) => { g.push(w); const s = g.join(' '); if (g.length === 2 || s.length >= 9 || /[.,:;!?…]$/.test(w)) { gs.push([s, i0, i + 1]); g = []; i0 = i + 1; } });
+    if (g.length) gs.push([g.join(' '), i0, ws.length]);
+    for (const [s, a, b] of gs) { const ta = tempoPalavra(f, a), tb = b >= ws.length ? f.fim : tempoPalavra(f, b) - 0.04; out.push({ a: ta, b: Math.max(tb, ta + 0.2), txt: s }); }
   }
   return out;
 }
