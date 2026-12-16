@@ -1,0 +1,103 @@
+{
+ "titulo": "O guerreiro",
+ "duracao": 62.8,
+ "final": 62.8,
+ "narracao": [
+  {
+   "id": "n1",
+   "quem": "Narrador",
+   "cena": 1,
+   "inicio": 1.6,
+   "fim": 6.69,
+   "texto": "Imagine viver em uma época onde morrer em batalha era considerado uma honra..."
+  },
+  {
+   "id": "n2",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 7.39,
+   "fim": 11.88,
+   "texto": "Onde homens atravessavam oceanos sem saber se algum dia voltariam para casa."
+  },
+  {
+   "id": "n3",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 12.48,
+   "fim": 20.32,
+   "texto": "Você acordaria com o frio cortando seu rosto, vestiria sua armadura e partiria para uma guerra que talvez nem fosse sua."
+  },
+  {
+   "id": "n4",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 20.92,
+   "fim": 22.55,
+   "texto": "Alguns lutavam por glória."
+  },
+  {
+   "id": "n5",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 23.0,
+   "fim": 24.27,
+   "texto": "Outros por vingança."
+  },
+  {
+   "id": "n6",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 24.72,
+   "fim": 28.49,
+   "texto": "E alguns simplesmente porque não tinham mais nada para perder."
+  },
+  {
+   "id": "n7",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 29.39,
+   "fim": 32.34,
+   "texto": "Mas imagine sobreviver a todas essas guerras..."
+  },
+  {
+   "id": "n8",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 32.84,
+   "fim": 40.32,
+   "texto": "Ver seus amigos morrerem, sua vila desaparecer e perceber que os anos passaram enquanto você continuou segurando a mesma espada."
+  },
+  {
+   "id": "n9",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 41.02,
+   "fim": 43.77,
+   "texto": "Até que um dia você se pergunta:"
+  },
+  {
+   "id": "n10",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 44.12,
+   "fim": 46.82,
+   "texto": "Será que tudo isso valeu a pena?"
+  },
+  {
+   "id": "n11",
+   "quem": "Narrador",
+   "cena": 7,
+   "inicio": 47.82,
+   "fim": 53.91,
+   "texto": "Porque, no fim, talvez o maior guerreiro não fosse aquele que derrotou centenas de homens..."
+  },
+  {
+   "id": "n12",
+   "quem": "Narrador",
+   "cena": 7,
+   "inicio": 54.41,
+   "fim": 59.61,
+   "texto": "Mas aquele que conseguiu abandonar a espada e encontrar um motivo para continuar vivendo."
+  }
+ ]
+}
