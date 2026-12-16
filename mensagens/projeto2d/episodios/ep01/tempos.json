@@ -1,0 +1,119 @@
+{
+ "titulo": "Mensagens",
+ "duracao": 78.0,
+ "final": 78.0,
+ "narracao": [
+  {
+   "id": "n1",
+   "quem": "Narrador",
+   "cena": 1,
+   "inicio": 0.6,
+   "fim": 3.99,
+   "texto": "Existem três tipos de pessoas quando recebem uma mensagem."
+  },
+  {
+   "id": "n2",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 4.49,
+   "fim": 7.89,
+   "texto": "A primeira é aquela que responde na mesma hora."
+  },
+  {
+   "id": "n3",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 8.29,
+   "fim": 11.68,
+   "texto": "Você nem termina de enviar e ela já respondeu."
+  },
+  {
+   "id": "n4",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 12.08,
+   "fim": 17.11,
+   "texto": "Às vezes, parece que estava segurando o celular esperando alguém falar com ela."
+  },
+  {
+   "id": "n5",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 17.56,
+   "fim": 26.22,
+   "texto": "Isso pode acontecer porque a pessoa gosta de conversar, está empolgada ou simplesmente tem o hábito de responder assim que vê a notificação."
+  },
+  {
+   "id": "n6",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 26.77,
+   "fim": 32.34,
+   "texto": "A segunda é aquela que demora meia hora pra responder uma mensagem de três palavras."
+  },
+  {
+   "id": "n7",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 32.74,
+   "fim": 38.84,
+   "texto": "Ela escreve, apaga, pensa, escreve de novo... Tudo isso pra mandar um simples \"kkkk\"."
+  },
+  {
+   "id": "n8",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 39.29,
+   "fim": 43.59,
+   "texto": "Geralmente, são pessoas que pensam demais na maneira como serão interpretadas."
+  },
+  {
+   "id": "n9",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 44.14,
+   "fim": 47.72,
+   "texto": "E por último, temos aquela que visualiza e esquece."
+  },
+  {
+   "id": "n10",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 48.12,
+   "fim": 53.14,
+   "texto": "Ela abre a mensagem, pensa em responder depois e vai fazer outra coisa."
+  },
+  {
+   "id": "n11",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 53.59,
+   "fim": 59.71,
+   "texto": "Quando percebe, já se passaram dois dias e a pessoa está quase sendo procurada pela polícia."
+  },
+  {
+   "id": "n12",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 60.16,
+   "fim": 66.64,
+   "texto": "Isso pode acontecer por distração, excesso de tarefas ou simplesmente porque responder não virou prioridade naquele momento."
+  },
+  {
+   "id": "n13",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 67.19,
+   "fim": 71.49,
+   "texto": "No fim, cada pessoa tem um jeito diferente de se comunicar."
+  },
+  {
+   "id": "n14",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 71.94,
+   "fim": 75.59,
+   "texto": "Mas fala a verdade: qual desses três é você?"
+  }
+ ]
+}
