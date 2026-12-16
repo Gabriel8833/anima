@@ -1,0 +1,119 @@
+{
+ "titulo": "Ansiedade",
+ "duracao": 63.5,
+ "final": 63.5,
+ "narracao": [
+  {
+   "id": "n1",
+   "quem": "Narrador",
+   "cena": 1,
+   "inicio": 0.9,
+   "fim": 4.37,
+   "texto": "Você sabia que nem todo mundo reage à ansiedade da mesma maneira?"
+  },
+  {
+   "id": "n2",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 4.77,
+   "fim": 6.87,
+   "texto": "Tem aquela pessoa que não consegue dormir."
+  },
+  {
+   "id": "n3",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 7.17,
+   "fim": 14.71,
+   "texto": "Deita na cama, fecha os olhos, mas a cabeça começa a lembrar de todas as vergonhas que passou em 2017 e imaginar problemas que nem aconteceram."
+  },
+  {
+   "id": "n4",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 15.06,
+   "fim": 17.16,
+   "texto": "Tem aquela que perde completamente a fome."
+  },
+  {
+   "id": "n5",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 17.41,
+   "fim": 21.82,
+   "texto": "O estômago parece fechar, porque o estresse pode interferir na digestão e diminuir o apetite."
+  },
+  {
+   "id": "n6",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 22.17,
+   "fim": 25.58,
+   "texto": "Mas também existe o contrário: a pessoa que come toda hora."
+  },
+  {
+   "id": "n7",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 25.83,
+   "fim": 29.85,
+   "texto": "Ela procura comida porque comer pode proporcionar uma sensação temporária de conforto e recompensa."
+  },
+  {
+   "id": "n8",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 30.2,
+   "fim": 32.29,
+   "texto": "Tem também quem não consegue ficar parado."
+  },
+  {
+   "id": "n9",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 32.54,
+   "fim": 38.32,
+   "texto": "Anda de um lado para o outro, mexe nas mãos e sente necessidade de fazer alguma coisa o tempo inteiro."
+  },
+  {
+   "id": "n10",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 38.67,
+   "fim": 41.83,
+   "texto": "E aquela pessoa que desaparece, evita mensagens, encontros e conversas."
+  },
+  {
+   "id": "n11",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 42.13,
+   "fim": 46.27,
+   "texto": "Às vezes, é uma tentativa de fugir de situações que provocam medo ou preocupação."
+  },
+  {
+   "id": "n12",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 46.62,
+   "fim": 50.48,
+   "texto": "E tem quem pense tanto que simplesmente trava, sem conseguir tomar uma decisão."
+  },
+  {
+   "id": "n13",
+   "quem": "Narrador",
+   "cena": 7,
+   "inicio": 51.08,
+   "fim": 57.68,
+   "texto": "O mais interessante é que todas essas pessoas podem estar sentindo ansiedade, mas o corpo e a mente encontram maneiras diferentes de reagir."
+  },
+  {
+   "id": "n14",
+   "quem": "Narrador",
+   "cena": 7,
+   "inicio": 58.08,
+   "fim": 60.91,
+   "texto": "E você? Qual dessas pessoas mais parece com você?"
+  }
+ ]
+}
