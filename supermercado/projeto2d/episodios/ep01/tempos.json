@@ -1,0 +1,127 @@
+{
+ "titulo": "Supermercado",
+ "duracao": 64.2,
+ "final": 64.2,
+ "narracao": [
+  {
+   "id": "n1",
+   "quem": "Narrador",
+   "cena": 1,
+   "inicio": 0.6,
+   "fim": 4.58,
+   "texto": "E se você ficasse 7 dias preso dentro de um supermercado?"
+  },
+  {
+   "id": "n2",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 5.08,
+   "fim": 7.84,
+   "texto": "No primeiro dia, você estaria no paraíso!"
+  },
+  {
+   "id": "n3",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 8.14,
+   "fim": 11.42,
+   "texto": "Chocolate, pizza, refrigerante… era praticamente um sonho!"
+  },
+  {
+   "id": "n4",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 11.87,
+   "fim": 16.03,
+   "texto": "No segundo dia, você construiria uma fortaleza usando caixas de biscoito."
+  },
+  {
+   "id": "n5",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 16.33,
+   "fim": 18.91,
+   "texto": "Mas ela desabaria em cima de você!"
+  },
+  {
+   "id": "n6",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 19.41,
+   "fim": 24.27,
+   "texto": "No terceiro dia, decidiria tomar banho na seção de jardinagem usando uma mangueira."
+  },
+  {
+   "id": "n7",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 24.57,
+   "fim": 27.15,
+   "texto": "Só que acabaria molhando o supermercado inteiro!"
+  },
+  {
+   "id": "n8",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 27.65,
+   "fim": 31.1,
+   "texto": "No quarto dia, tentaria fazer uma corrida de carrinhos."
+  },
+  {
+   "id": "n9",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 31.4,
+   "fim": 36.2,
+   "texto": "Resultado? Uma batida tão grande que até os pacotes de macarrão saíram voando!"
+  },
+  {
+   "id": "n10",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 36.7,
+   "fim": 41.22,
+   "texto": "No quinto dia, você já estaria conversando com as estátuas de promoção."
+  },
+  {
+   "id": "n11",
+   "quem": "Narrador",
+   "cena": 7,
+   "inicio": 41.77,
+   "fim": 45.4,
+   "texto": "Mas, no sétimo dia, as portas começaram a abrir!"
+  },
+  {
+   "id": "n12",
+   "quem": "Narrador",
+   "cena": 7,
+   "inicio": 45.7,
+   "fim": 50.74,
+   "texto": "Você correu para se esconder e entrou dentro de uma caixa gigante de cereal."
+  },
+  {
+   "id": "n13",
+   "quem": "Narrador",
+   "cena": 8,
+   "inicio": 51.19,
+   "fim": 53.54,
+   "texto": "Um funcionário se aproximou e perguntou:"
+  },
+  {
+   "id": "n14",
+   "quem": "Narrador",
+   "cena": 8,
+   "inicio": 53.84,
+   "fim": 56.77,
+   "texto": "\"Ué… por que esse cereal está respirando?\""
+  },
+  {
+   "id": "n15",
+   "quem": "Narrador",
+   "cena": 8,
+   "inicio": 57.37,
+   "fim": 62.65,
+   "texto": "E agora vem a pergunta: você teria coragem de passar mais sete dias ali?"
+  }
+ ]
+}
