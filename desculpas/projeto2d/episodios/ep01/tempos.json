@@ -1,0 +1,111 @@
+{
+ "titulo": "Desculpas",
+ "duracao": 71.4,
+ "final": 71.4,
+ "narracao": [
+  {
+   "id": "n1",
+   "quem": "Narrador",
+   "cena": 1,
+   "inicio": 0.6,
+   "fim": 5.99,
+   "texto": "Existem vários tipos de pessoas quando querem pedir desculpas, mas o orgulho não deixa."
+  },
+  {
+   "id": "n2",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 6.54,
+   "fim": 12.18,
+   "texto": "A primeira é aquela que começa a conversa com um simples: \"E aí, beleza?\""
+  },
+  {
+   "id": "n3",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 12.63,
+   "fim": 14.57,
+   "texto": "Como se nada tivesse acontecido."
+  },
+  {
+   "id": "n4",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 14.92,
+   "fim": 18.31,
+   "texto": "A pessoa espera que o outro esqueça tudo sozinho."
+  },
+  {
+   "id": "n5",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 18.86,
+   "fim": 22.62,
+   "texto": "A segunda é a que pede desculpas sem pedir desculpas."
+  },
+  {
+   "id": "n6",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 23.07,
+   "fim": 25.73,
+   "texto": "\"Foi mal se você se sentiu assim.\""
+  },
+  {
+   "id": "n7",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 26.18,
+   "fim": 32.85,
+   "texto": "Ou seja, ela quase pede perdão, mas consegue colocar a culpa em você no meio da frase."
+  },
+  {
+   "id": "n8",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 33.4,
+   "fim": 37.52,
+   "texto": "A terceira é aquela que fica esperando o outro tomar iniciativa."
+  },
+  {
+   "id": "n9",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 37.92,
+   "fim": 44.21,
+   "texto": "Passa o dia olhando o celular, entra no perfil da pessoa, mas não manda uma mensagem."
+  },
+  {
+   "id": "n10",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 44.76,
+   "fim": 51.92,
+   "texto": "E a última é a mais complicada: sabe que errou, ensaia o pedido de desculpas umas vinte vezes,"
+  },
+  {
+   "id": "n11",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 52.12,
+   "fim": 56.85,
+   "texto": "mas quando encontra a pessoa, solta um: \"Você tá diferente, hein?\""
+  },
+  {
+   "id": "n12",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 57.45,
+   "fim": 60.3,
+   "texto": "No fundo, todas querem resolver a situação."
+  },
+  {
+   "id": "n13",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 60.75,
+   "fim": 69.05,
+   "texto": "Mas admitir que estão erradas pode ser difícil, principalmente quando o orgulho fala mais alto que a vontade de fazer as pazes."
+  }
+ ]
+}
