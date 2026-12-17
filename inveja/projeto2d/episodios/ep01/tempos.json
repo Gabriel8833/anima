@@ -1,0 +1,151 @@
+{
+ "titulo": "Inveja",
+ "duracao": 75.3,
+ "final": 75.3,
+ "narracao": [
+  {
+   "id": "n1",
+   "quem": "Narrador",
+   "cena": 1,
+   "inicio": 0.6,
+   "fim": 7.28,
+   "texto": "Existem vários tipos de pessoas que sentem inveja de você… e algumas são muito boas em esconder isso."
+  },
+  {
+   "id": "n2",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 7.78,
+   "fim": 9.53,
+   "texto": "Primeiro: o competidor silencioso."
+  },
+  {
+   "id": "n3",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 9.83,
+   "fim": 14.44,
+   "texto": "Você conta uma conquista e, misteriosamente, ele precisa contar uma conquista maior."
+  },
+  {
+   "id": "n4",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 14.74,
+   "fim": 17.4,
+   "texto": "Comprou um celular? Ele comprou um melhor."
+  },
+  {
+   "id": "n5",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 17.7,
+   "fim": 21.39,
+   "texto": "Foi promovido? Ele já estava pensando em abrir uma empresa."
+  },
+  {
+   "id": "n6",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 21.89,
+   "fim": 23.29,
+   "texto": "Segundo: o desmerecedor."
+  },
+  {
+   "id": "n7",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 23.59,
+   "fim": 27.16,
+   "texto": "Você consegue alguma coisa e ele sempre encontra um defeito."
+  },
+  {
+   "id": "n8",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 27.46,
+   "fim": 32.42,
+   "texto": "Passou em uma prova? Foi fácil. Comprou algo novo? Não é tudo isso."
+  },
+  {
+   "id": "n9",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 32.72,
+   "fim": 35.95,
+   "texto": "Parece que seu sucesso incomoda mais do que deveria."
+  },
+  {
+   "id": "n10",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 36.45,
+   "fim": 38.19,
+   "texto": "Terceiro: o falso apoiador."
+  },
+  {
+   "id": "n11",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 38.49,
+   "fim": 40.52,
+   "texto": "Na sua frente, ele comemora."
+  },
+  {
+   "id": "n12",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 40.82,
+   "fim": 45.44,
+   "texto": "Mas, quando você sai, começa a questionar se você realmente merece aquilo."
+  },
+  {
+   "id": "n13",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 45.94,
+   "fim": 47.34,
+   "texto": "Quarto: o observador."
+  },
+  {
+   "id": "n14",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 47.64,
+   "fim": 54.56,
+   "texto": "Ele acompanha tudo que você faz, sabe das suas conquistas, dos seus planos e até das suas mudanças…"
+  },
+  {
+   "id": "n15",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 54.76,
+   "fim": 56.95,
+   "texto": "mas dificilmente demonstra felicidade por você."
+  },
+  {
+   "id": "n16",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 57.5,
+   "fim": 63.56,
+   "texto": "E tem uma coisa importante: nem toda crítica é inveja, e nem todo silêncio significa ressentimento."
+  },
+  {
+   "id": "n17",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 63.91,
+   "fim": 69.73,
+   "texto": "Mas quando alguém nunca consegue ficar feliz com suas conquistas, talvez seja hora de prestar atenção."
+  },
+  {
+   "id": "n18",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 70.18,
+   "fim": 73.65,
+   "texto": "Agora me conta: você já conheceu algum desses tipos?"
+  }
+ ]
+}
