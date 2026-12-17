@@ -1,0 +1,127 @@
+{
+ "titulo": "Prova",
+ "duracao": 62.8,
+ "final": 62.8,
+ "narracao": [
+  {
+   "id": "n1",
+   "quem": "Narrador",
+   "cena": 1,
+   "inicio": 0.6,
+   "fim": 6.68,
+   "texto": "Existem vários tipos de alunos na hora da prova… e alguns deveriam ser estudados pela ciência!"
+  },
+  {
+   "id": "n2",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 7.18,
+   "fim": 8.54,
+   "texto": "Primeiro, o desesperado."
+  },
+  {
+   "id": "n3",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 8.79,
+   "fim": 14.52,
+   "texto": "Ele olha a primeira questão e já começa a suar como se estivesse desarmando uma bomba!"
+  },
+  {
+   "id": "n4",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 15.02,
+   "fim": 16.37,
+   "texto": "Segundo, o confiante."
+  },
+  {
+   "id": "n5",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 16.62,
+   "fim": 20.43,
+   "texto": "Chega sorrindo, termina em cinco minutos e entrega a prova."
+  },
+  {
+   "id": "n6",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 20.88,
+   "fim": 23.46,
+   "texto": "Só esqueceu que tinha mais três páginas!"
+  },
+  {
+   "id": "n7",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 23.96,
+   "fim": 25.66,
+   "texto": "Terceiro, o chutador profissional."
+  },
+  {
+   "id": "n8",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 25.91,
+   "fim": 31.83,
+   "texto": "Não sabe absolutamente nada, mas marca as respostas com a confiança de um cientista da NASA!"
+  },
+  {
+   "id": "n9",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 32.33,
+   "fim": 35.78,
+   "texto": "Quarto, o que olha para o teto procurando respostas."
+  },
+  {
+   "id": "n10",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 36.08,
+   "fim": 39.01,
+   "texto": "Parece que o conhecimento vai descer do céu!"
+  },
+  {
+   "id": "n11",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 39.51,
+   "fim": 45.96,
+   "texto": "E por último, o aluno que termina tudo, dorme e ainda ronca mais alto que o ventilador!"
+  },
+  {
+   "id": "n12",
+   "quem": "Narrador",
+   "cena": 7,
+   "inicio": 46.51,
+   "fim": 48.96,
+   "texto": "Mas existe um tipo ainda pior…"
+  },
+  {
+   "id": "n13",
+   "quem": "Narrador",
+   "cena": 7,
+   "inicio": 49.31,
+   "fim": 52.67,
+   "texto": "O aluno que pergunta: 'Professor, é pra entregar?'"
+  },
+  {
+   "id": "n14",
+   "quem": "Narrador",
+   "cena": 7,
+   "inicio": 53.17,
+   "fim": 57.93,
+   "texto": "E o professor responde: 'Não, é pra levar pra casa e emoldurar!'"
+  },
+  {
+   "id": "n15",
+   "quem": "Narrador",
+   "cena": 8,
+   "inicio": 58.53,
+   "fim": 61.22,
+   "texto": "E você? Qual desses alunos é você?"
+  }
+ ]
+}
