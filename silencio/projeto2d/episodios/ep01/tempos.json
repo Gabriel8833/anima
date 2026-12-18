@@ -1,0 +1,119 @@
+{
+ "titulo": "Silencio",
+ "duracao": 68.7,
+ "final": 68.7,
+ "narracao": [
+  {
+   "id": "n1",
+   "quem": "Narrador",
+   "cena": 1,
+   "inicio": 0.6,
+   "fim": 6.42,
+   "texto": "Se você está vencendo na vida, talvez seja melhor parar de contar tudo para todo mundo."
+  },
+  {
+   "id": "n2",
+   "quem": "Narrador",
+   "cena": 1,
+   "inicio": 6.77,
+   "fim": 9.88,
+   "texto": "E não é porque você precisa viver escondido…"
+  },
+  {
+   "id": "n3",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 10.08,
+   "fim": 16.06,
+   "texto": "é porque nem todo mundo que sorri quando você conta uma conquista está realmente feliz por você."
+  },
+  {
+   "id": "n4",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 16.46,
+   "fim": 21.77,
+   "texto": "Às vezes, você conta que está ganhando dinheiro, e alguém começa a olhar diferente."
+  },
+  {
+   "id": "n5",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 22.12,
+   "fim": 26.21,
+   "texto": "Conta que está fazendo planos, e aparecem pessoas tentando desanimar você."
+  },
+  {
+   "id": "n6",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 26.56,
+   "fim": 30.31,
+   "texto": "Compra alguma coisa nova, e surgem comentários disfarçados de brincadeira."
+  },
+  {
+   "id": "n7",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 30.76,
+   "fim": 32.95,
+   "texto": "E sabe qual é o problema?"
+  },
+  {
+   "id": "n8",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 33.2,
+   "fim": 38.16,
+   "texto": "Quanto mais você expõe sua vida, mais opiniões, comparações e julgamentos você atrai."
+  },
+  {
+   "id": "n9",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 38.56,
+   "fim": 45.07,
+   "texto": "Nem todo mundo precisa saber quanto você ganha, o que está planejando ou qual será seu próximo passo."
+  },
+  {
+   "id": "n10",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 45.52,
+   "fim": 50.99,
+   "texto": "Aprenda a comemorar em silêncio, trabalhar em silêncio e deixar os resultados falarem por você."
+  },
+  {
+   "id": "n11",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 51.44,
+   "fim": 54.91,
+   "texto": "E lembre-se: não é sobre desconfiar de todo mundo."
+  },
+  {
+   "id": "n12",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 55.16,
+   "fim": 59.76,
+   "texto": "É sobre entender que sua felicidade não precisa ser anunciada para ser verdadeira."
+  },
+  {
+   "id": "n13",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 60.26,
+   "fim": 65.62,
+   "texto": "Às vezes, a melhor resposta para quem duvidou de você é simplesmente continuar vencendo…"
+  },
+  {
+   "id": "n14",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 65.97,
+   "fim": 67.13,
+   "texto": "sem fazer barulho."
+  }
+ ]
+}
