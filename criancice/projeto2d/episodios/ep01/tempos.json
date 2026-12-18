@@ -1,0 +1,119 @@
+{
+ "titulo": "Criancices",
+ "duracao": 71.2,
+ "final": 71.2,
+ "narracao": [
+  {
+   "id": "n1",
+   "quem": "Narrador",
+   "cena": 1,
+   "inicio": 0.6,
+   "fim": 7.25,
+   "texto": "Existem coisas que você fazia quando era criança… e provavelmente continua fazendo até hoje, só que não percebe!"
+  },
+  {
+   "id": "n2",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 7.7,
+   "fim": 10.74,
+   "texto": "Primeira: andar mais rápido quando apaga a luz."
+  },
+  {
+   "id": "n3",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 10.99,
+   "fim": 18.29,
+   "texto": "Você pode ter 30 anos, mas basta desligar a luz para sair correndo como se tivesse um demônio atrás de você!"
+  },
+  {
+   "id": "n4",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 18.74,
+   "fim": 21.77,
+   "texto": "Segunda: pisar apenas nas partes específicas do chão."
+  },
+  {
+   "id": "n5",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 22.02,
+   "fim": 28.48,
+   "texto": "Até hoje tem gente que evita pisar nas linhas do piso como se fosse perder uma vida no videogame."
+  },
+  {
+   "id": "n6",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 28.93,
+   "fim": 33.96,
+   "texto": "Terceira: olhar para o banco de trás do carro quando está sozinho à noite."
+  },
+  {
+   "id": "n7",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 34.21,
+   "fim": 38.53,
+   "texto": "Você sabe que não tem ninguém lá… mas vai que, né?"
+  },
+  {
+   "id": "n8",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 38.98,
+   "fim": 42.68,
+   "texto": "Quarta: fingir que está dormindo quando alguém entra no quarto."
+  },
+  {
+   "id": "n9",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 42.93,
+   "fim": 46.39,
+   "texto": "Você prende até a respiração e vira um ator profissional."
+  },
+  {
+   "id": "n10",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 46.84,
+   "fim": 50.72,
+   "texto": "Quinta: balançar a perna quando está sentado, sem nem perceber."
+  },
+  {
+   "id": "n11",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 50.97,
+   "fim": 56.6,
+   "texto": "E quando alguém pede pra parar, parece que você acabou de descobrir que estava fazendo isso."
+  },
+  {
+   "id": "n12",
+   "quem": "Narrador",
+   "cena": 7,
+   "inicio": 57.05,
+   "fim": 62.09,
+   "texto": "E a última: abrir a geladeira várias vezes esperando que apareça alguma comida nova."
+  },
+  {
+   "id": "n13",
+   "quem": "Narrador",
+   "cena": 8,
+   "inicio": 62.54,
+   "fim": 67.04,
+   "texto": "Você cresceu, pagou contas, ficou adulto… mas algumas atualizações nunca chegaram!"
+  },
+  {
+   "id": "n14",
+   "quem": "Narrador",
+   "cena": 8,
+   "inicio": 67.39,
+   "fim": 69.84,
+   "texto": "Qual dessas você ainda faz até hoje?"
+  }
+ ]
+}
