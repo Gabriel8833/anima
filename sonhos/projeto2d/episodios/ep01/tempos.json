@@ -1,0 +1,103 @@
+{
+ "titulo": "Sonhos",
+ "duracao": 65.0,
+ "final": 65.0,
+ "narracao": [
+  {
+   "id": "n1",
+   "quem": "Narrador",
+   "cena": 1,
+   "inicio": 0.6,
+   "fim": 6.43,
+   "texto": "E se os seus sonhos não fossem apenas sonhos... mas lembranças de outra versão sua?"
+  },
+  {
+   "id": "n2",
+   "quem": "Narrador",
+   "cena": 1,
+   "inicio": 6.88,
+   "fim": 7.71,
+   "texto": "Pensa comigo."
+  },
+  {
+   "id": "n3",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 8.11,
+   "fim": 18.77,
+   "texto": "Talvez você já tenha sonhado com um lugar onde nunca esteve, conversado com alguém que nunca conheceu ou vivido uma situação tão real que, ao acordar, sentiu saudade."
+  },
+  {
+   "id": "n4",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 19.27,
+   "fim": 24.39,
+   "texto": "Agora imagine que, em outra realidade, existe uma versão sua vivendo exatamente aquilo."
+  },
+  {
+   "id": "n5",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 24.74,
+   "fim": 32.54,
+   "texto": "Enquanto você está dormindo, ela está vivendo a vida dela... e, de alguma forma, essas lembranças chegam até você."
+  },
+  {
+   "id": "n6",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 33.04,
+   "fim": 35.89,
+   "texto": "Mas existe uma coisa ainda mais estranha..."
+  },
+  {
+   "id": "n7",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 36.24,
+   "fim": 44.22,
+   "texto": "E se aquela sensação de já ter vivido um momento, aquele famoso déjà-vu, fosse uma lembrança que escapou de um sonho?"
+  },
+  {
+   "id": "n8",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 44.77,
+   "fim": 46.91,
+   "texto": "Agora vem a parte assustadora..."
+  },
+  {
+   "id": "n9",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 47.26,
+   "fim": 50.59,
+   "texto": "Talvez você não esteja esquecendo seus sonhos quando acorda."
+  },
+  {
+   "id": "n10",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 50.99,
+   "fim": 54.68,
+   "texto": "Talvez esteja esquecendo a outra vida que acabou de viver."
+  },
+  {
+   "id": "n11",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 55.23,
+   "fim": 59.87,
+   "texto": "E se hoje, quando você dormir, sonhar com este mesmo vídeo..."
+  },
+  {
+   "id": "n12",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 60.32,
+   "fim": 62.58,
+   "texto": "Como vai saber que realmente acordou?"
+  }
+ ]
+}
