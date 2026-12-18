@@ -143,7 +143,7 @@ shot(I('n3') - 0.1, (st, t, u, a, b) => {   // conta do emprego novo; os dois so
 shot(pal('n3', 5) - 0.05, (st, t, u, a, b) => {   // dois sorrisos de parabéns
   cam(st, lerp(680, 670, u), 1240, lerp(2.3, 2.45, u));
   cafeGrupo(st, t, { desf: 1.8, ca: P => { P.boca = 'aberta'; P.ik(-1, -10, -220 + Math.abs(Math.sin(t * 12)) * 16, true); P.ik(1, 10, -220 + Math.abs(Math.sin(t * 12 + 1)) * 16, true); P.frente = [true, true]; },
-    ma: P => { P.sorrisoW = 1.25; P.ik(-1, -110, -250); P.bracoE = null; } });
+    ma: P => { P.sorrisoW = 1.25; P.ik(-1, -110, -250); } });
 }, 'cafe');
 shot(MUDA - 0.1, (st, t, u, a, b) => {   // close: o sorriso do Marcos se desfaz, braços cruzados
   const m = easeInOut(prog(t, a + 0.2, a + 0.9));
