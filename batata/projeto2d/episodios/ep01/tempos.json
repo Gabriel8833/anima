@@ -1,0 +1,151 @@
+{
+ "titulo": "Só um pedacinho",
+ "duracao": 56.5,
+ "final": 56.5,
+ "narracao": [
+  {
+   "id": "n1",
+   "quem": "Narrador",
+   "cena": 1,
+   "inicio": 0.6,
+   "fim": 5.55,
+   "texto": "Você já percebeu que existe uma mentira que todo mundo conta pra si mesmo?"
+  },
+  {
+   "id": "n2",
+   "quem": "Narrador",
+   "cena": 1,
+   "inicio": 5.95,
+   "fim": 9.65,
+   "texto": "É quando você olha pra comida de alguém e pensa:"
+  },
+  {
+   "id": "n3",
+   "quem": "Narrador",
+   "cena": 1,
+   "inicio": 9.85,
+   "fim": 11.69,
+   "texto": "\"Vou pegar só um pedacinho.\""
+  },
+  {
+   "id": "n4",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 12.19,
+   "fim": 15.07,
+   "texto": "Você pega uma batatinha… só pra experimentar."
+  },
+  {
+   "id": "n5",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 15.37,
+   "fim": 17.65,
+   "texto": "Aí pensa: \"Nossa, tá boa!\""
+  },
+  {
+   "id": "n6",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 17.95,
+   "fim": 18.76,
+   "texto": "Pega outra."
+  },
+  {
+   "id": "n7",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 18.96,
+   "fim": 20.11,
+   "texto": "Depois mais uma."
+  },
+  {
+   "id": "n8",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 20.51,
+   "fim": 24.95,
+   "texto": "Quando percebe, já está comendo como se tivesse pago metade da conta."
+  },
+  {
+   "id": "n9",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 25.45,
+   "fim": 28.11,
+   "texto": "E o pior é quando alguém pergunta:"
+  },
+  {
+   "id": "n10",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 28.31,
+   "fim": 29.12,
+   "texto": "\"Você quer?\""
+  },
+  {
+   "id": "n11",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 29.42,
+   "fim": 31.7,
+   "texto": "E você responde: \"Não, imagina!\""
+  },
+  {
+   "id": "n12",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 32.0,
+   "fim": 33.5,
+   "texto": "Mas continua beliscando escondido."
+  },
+  {
+   "id": "n13",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 34.0,
+   "fim": 38.63,
+   "texto": "Aí vem o golpe final: você pega o último pedaço e pensa:"
+  },
+  {
+   "id": "n14",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 38.83,
+   "fim": 40.51,
+   "texto": "\"Agora acabou, vou parar.\""
+  },
+  {
+   "id": "n15",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 41.01,
+   "fim": 44.76,
+   "texto": "Cinco segundos depois, sua mão está procurando mais comida automaticamente."
+  },
+  {
+   "id": "n16",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 45.26,
+   "fim": 49.06,
+   "texto": "E quando a pessoa volta e pergunta quem comeu tudo…"
+  },
+  {
+   "id": "n17",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 49.36,
+   "fim": 51.68,
+   "texto": "Você ainda tem coragem de falar:"
+  },
+  {
+   "id": "n18",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 51.98,
+   "fim": 53.66,
+   "texto": "\"Ué, também não sei!\""
+  }
+ ]
+}
