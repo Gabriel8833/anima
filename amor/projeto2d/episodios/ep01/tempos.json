@@ -1,0 +1,103 @@
+{
+ "titulo": "Uma vida inteira",
+ "duracao": 70.4,
+ "final": 70.4,
+ "narracao": [
+  {
+   "id": "n1",
+   "quem": "Narrador",
+   "cena": 1,
+   "inicio": 0.6,
+   "fim": 7.63,
+   "texto": "Você já parou pra pensar em como é raro encontrar alguém e passar a vida inteira com essa pessoa?"
+  },
+  {
+   "id": "n2",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 8.13,
+   "fim": 10.3,
+   "texto": "Imagina conhecer alguém ainda criança…"
+  },
+  {
+   "id": "n3",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 10.45,
+   "fim": 17.47,
+   "texto": "brincar juntos, crescer na mesma rua, frequentar a mesma escola e descobrir o primeiro amor um no outro."
+  },
+  {
+   "id": "n4",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 17.97,
+   "fim": 19.18,
+   "texto": "Aí vocês crescem."
+  },
+  {
+   "id": "n5",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 19.68,
+   "fim": 26.16,
+   "texto": "Enfrentam dificuldades, discussões, problemas financeiros, mudanças e todas aquelas fases em que seria mais fácil desistir."
+  },
+  {
+   "id": "n6",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 26.66,
+   "fim": 31.51,
+   "texto": "Mas, mesmo depois de tantos anos, vocês continuam escolhendo um ao outro."
+  },
+  {
+   "id": "n7",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 32.01,
+   "fim": 40.35,
+   "texto": "Aquela pessoa que viu você sem dentes, com o cabelo estranho, cheio de sonhos e sem saber absolutamente nada da vida…"
+  },
+  {
+   "id": "n8",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 40.55,
+   "fim": 42.85,
+   "texto": "agora está envelhecendo ao seu lado."
+  },
+  {
+   "id": "n9",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 43.35,
+   "fim": 50.56,
+   "texto": "E um dia, vocês estarão sentados na mesma varanda, com os cabelos brancos, lembrando de tudo que viveram."
+  },
+  {
+   "id": "n10",
+   "quem": "Narrador",
+   "cena": 7,
+   "inicio": 51.06,
+   "fim": 55.05,
+   "texto": "Talvez esse seja um dos amores mais bonitos que existem…"
+  },
+  {
+   "id": "n11",
+   "quem": "Narrador",
+   "cena": 7,
+   "inicio": 55.45,
+   "fim": 62.29,
+   "texto": "Não encontrar alguém perfeito, mas encontrar alguém com quem você queira viver todas as versões da sua vida."
+  },
+  {
+   "id": "n12",
+   "quem": "Narrador",
+   "cena": 7,
+   "inicio": 62.89,
+   "fim": 67.37,
+   "texto": "Até que a morte seja a única coisa capaz de separar vocês."
+  }
+ ]
+}
