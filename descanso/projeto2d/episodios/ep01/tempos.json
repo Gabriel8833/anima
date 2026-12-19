@@ -1,0 +1,167 @@
+{
+ "titulo": "Descanso sagrado",
+ "duracao": 69.0,
+ "final": 69.0,
+ "narracao": [
+  {
+   "id": "n1",
+   "quem": "Narrador",
+   "cena": 1,
+   "inicio": 0.6,
+   "fim": 3.71,
+   "texto": "Existe uma coisa que deveria ser considerada crime..."
+  },
+  {
+   "id": "n2",
+   "quem": "Narrador",
+   "cena": 1,
+   "inicio": 4.21,
+   "fim": 5.71,
+   "texto": "Você finalmente consegue deitar."
+  },
+  {
+   "id": "n3",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 6.11,
+   "fim": 14.7,
+   "texto": "Depois de um dia inteiro de sofrimento, você toma seu banho, coloca uma roupa confortável, pega o celular e encontra a posição PERFEITA."
+  },
+  {
+   "id": "n4",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 15.2,
+   "fim": 21.08,
+   "texto": "Seu corpo já está desligando. Seus olhos estão fechando. Sua alma está entrando em modo avião."
+  },
+  {
+   "id": "n5",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 21.68,
+   "fim": 22.72,
+   "texto": "Até que..."
+  },
+  {
+   "id": "n6",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 23.22,
+   "fim": 24.55,
+   "texto": "\"ÔÔÔ, VEM AQUI!\""
+  },
+  {
+   "id": "n7",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 24.95,
+   "fim": 25.76,
+   "texto": "Você ignora."
+  },
+  {
+   "id": "n8",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 26.16,
+   "fim": 28.12,
+   "texto": "\"ÔÔÔ! TÔ FALANDO COM VOCÊ!\""
+  },
+  {
+   "id": "n9",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 28.52,
+   "fim": 32.98,
+   "texto": "Com muito esforço, você levanta, arrastando os pés, parecendo um zumbi."
+  },
+  {
+   "id": "n10",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 33.38,
+   "fim": 35.7,
+   "texto": "Chega lá e a pessoa pergunta:"
+  },
+  {
+   "id": "n11",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 35.9,
+   "fim": 38.77,
+   "texto": "\"Você sabe onde está o controle da televisão?\""
+  },
+  {
+   "id": "n12",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 40.57,
+   "fim": 41.16,
+   "texto": "IRMÃO?!"
+  },
+  {
+   "id": "n13",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 41.46,
+   "fim": 45.15,
+   "texto": "VOCÊ ME TIROU DO MEU DESCANSO SAGRADO PRA PERGUNTAR ISSO?!"
+  },
+  {
+   "id": "n14",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 45.75,
+   "fim": 49.2,
+   "texto": "E o pior é quando você volta pra cama..."
+  },
+  {
+   "id": "n15",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 49.5,
+   "fim": 52.38,
+   "texto": "A posição já não é mais a mesma."
+  },
+  {
+   "id": "n16",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 52.78,
+   "fim": 57.56,
+   "texto": "O travesseiro está frio, a coberta está torta e o sono simplesmente DESAPARECEU."
+  },
+  {
+   "id": "n17",
+   "quem": "Narrador",
+   "cena": 7,
+   "inicio": 58.16,
+   "fim": 60.93,
+   "texto": "E quando você finalmente consegue deitar novamente..."
+  },
+  {
+   "id": "n18",
+   "quem": "Narrador",
+   "cena": 7,
+   "inicio": 61.53,
+   "fim": 63.55,
+   "texto": "\"ÔÔÔ, SÓ MAIS UMA COISINHA!\""
+  },
+  {
+   "id": "n19",
+   "quem": "Narrador",
+   "cena": 7,
+   "inicio": 63.95,
+   "fim": 64.42,
+   "texto": "NÃO!"
+  },
+  {
+   "id": "n20",
+   "quem": "Narrador",
+   "cena": 7,
+   "inicio": 64.82,
+   "fim": 65.97,
+   "texto": "AGORA EU MORRI!"
+  }
+ ]
+}
