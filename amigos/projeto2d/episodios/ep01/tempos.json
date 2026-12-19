@@ -1,0 +1,95 @@
+{
+ "titulo": "Amigos de tela",
+ "duracao": 72.4,
+ "final": 72.4,
+ "narracao": [
+  {
+   "id": "n1",
+   "quem": "Narrador",
+   "cena": 1,
+   "inicio": 0.6,
+   "fim": 6.89,
+   "texto": "Talvez alguns dos melhores amigos que você já teve… sejam pessoas que você nunca encontrou pessoalmente."
+  },
+  {
+   "id": "n2",
+   "quem": "Narrador",
+   "cena": 1,
+   "inicio": 7.39,
+   "fim": 9.69,
+   "texto": "Tudo começou com uma partida aleatória."
+  },
+  {
+   "id": "n3",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 10.09,
+   "fim": 21.18,
+   "texto": "Um desconhecido entrou na sua equipe, vocês começaram a conversar, deram risada, passaram horas jogando e, quando perceberam, já estavam perguntando um ao outro: \"Vai entrar hoje?\""
+  },
+  {
+   "id": "n4",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 21.68,
+   "fim": 29.61,
+   "texto": "Vocês criaram piadas que ninguém mais entenderia, enfrentaram partidas impossíveis e até ficaram acordados de madrugada só para jogar mais uma."
+  },
+  {
+   "id": "n5",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 30.11,
+   "fim": 31.69,
+   "texto": "E o mais incrível?"
+  },
+  {
+   "id": "n6",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 32.09,
+   "fim": 38.2,
+   "texto": "Talvez vocês morassem em cidades completamente diferentes, mas, dentro daquele jogo, pareciam estar sempre juntos."
+  },
+  {
+   "id": "n7",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 38.8,
+   "fim": 48.91,
+   "texto": "Só que o tempo passa… alguns param de jogar, outros desaparecem sem avisar e aquele grupo que ficava online todas as noites começa a ficar vazio."
+  },
+  {
+   "id": "n8",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 49.51,
+   "fim": 52.77,
+   "texto": "E um dia você entra naquele jogo novamente…"
+  },
+  {
+   "id": "n9",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 53.37,
+   "fim": 54.94,
+   "texto": "Mas ninguém está lá."
+  },
+  {
+   "id": "n10",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 55.54,
+   "fim": 58.57,
+   "texto": "E talvez você nunca mais encontre aquelas pessoas."
+  },
+  {
+   "id": "n11",
+   "quem": "Narrador",
+   "cena": 6,
+   "inicio": 59.17,
+   "fim": 66.92,
+   "texto": "Mas, por um tempo, desconhecidos do outro lado da tela fizeram parte de alguns dos melhores momentos da sua vida."
+  }
+ ]
+}
