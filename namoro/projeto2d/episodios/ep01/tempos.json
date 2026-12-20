@@ -1,0 +1,135 @@
+{
+ "titulo": "Sem vergonha",
+ "duracao": 70.1,
+ "final": 70.1,
+ "narracao": [
+  {
+   "id": "n1",
+   "quem": "Narrador",
+   "cena": 1,
+   "inicio": 0.6,
+   "fim": 6.08,
+   "texto": "No começo do namoro, tudo é perfeito... mas também é uma vergonha do caramba!"
+  },
+  {
+   "id": "n2",
+   "quem": "Narrador",
+   "cena": 1,
+   "inicio": 6.58,
+   "fim": 10.15,
+   "texto": "Você não consegue nem comer direito na frente da pessoa."
+  },
+  {
+   "id": "n3",
+   "quem": "Narrador",
+   "cena": 1,
+   "inicio": 10.55,
+   "fim": 16.02,
+   "texto": "Segura o arroto, prende o pum e até vai ao banheiro fingindo que não precisa!"
+  },
+  {
+   "id": "n4",
+   "quem": "Narrador",
+   "cena": 2,
+   "inicio": 16.52,
+   "fim": 20.27,
+   "texto": "Se a barriga ronca, você inventa que foi o celular!"
+  },
+  {
+   "id": "n5",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 21.07,
+   "fim": 23.14,
+   "texto": "Mas aí passam alguns meses..."
+  },
+  {
+   "id": "n6",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 23.64,
+   "fim": 26.86,
+   "texto": "E o amor começa a mostrar sua verdadeira face."
+  },
+  {
+   "id": "n7",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 27.46,
+   "fim": 31.63,
+   "texto": "Agora ela peida na frente dele e ainda pergunta: \"Foi alto?\""
+  },
+  {
+   "id": "n8",
+   "quem": "Narrador",
+   "cena": 3,
+   "inicio": 32.33,
+   "fim": 34.17,
+   "texto": "Ele arrota sem pedir desculpa."
+  },
+  {
+   "id": "n9",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 34.77,
+   "fim": 44.38,
+   "texto": "Os dois disputam quem faz a careta mais feia, ficam deitados parecendo dois mendigos e um já entra no banheiro enquanto o outro tá escovando os dentes!"
+  },
+  {
+   "id": "n10",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 44.98,
+   "fim": 47.17,
+   "texto": "E aquela preocupação de estar bonito?"
+  },
+  {
+   "id": "n11",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 47.67,
+   "fim": 48.14,
+   "texto": "Acabou!"
+  },
+  {
+   "id": "n12",
+   "quem": "Narrador",
+   "cena": 4,
+   "inicio": 48.54,
+   "fim": 53.66,
+   "texto": "Agora um vê o outro descabelado, de pijama velho e com bafo de manhã!"
+  },
+  {
+   "id": "n13",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 54.46,
+   "fim": 55.96,
+   "texto": "Mas sabe o pior?"
+  },
+  {
+   "id": "n14",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 56.56,
+   "fim": 59.1,
+   "texto": "Eles estão mais felizes do que nunca."
+  },
+  {
+   "id": "n15",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 59.7,
+   "fim": 62.12,
+   "texto": "Porque no começo você tenta impressionar..."
+  },
+  {
+   "id": "n16",
+   "quem": "Narrador",
+   "cena": 5,
+   "inicio": 62.62,
+   "fim": 66.87,
+   "texto": "Depois você descobre que encontrou alguém com quem pode ser completamente ridículo!"
+  }
+ ]
+}
